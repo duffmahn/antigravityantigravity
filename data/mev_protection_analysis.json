@@ -1,0 +1,74 @@
+{
+  "timestamp": "2025-12-05T14:23:46.418Z",
+  "scenarios": [
+    {
+      "scenario": "Normal Trading",
+      "gasRatio": 1,
+      "recentSandwiches": 0,
+      "recentMEV": 0,
+      "riskLevel": 0,
+      "defensive": {
+        "shouldProceed": true,
+        "delayMs": 0,
+        "gasAdjustment": 1,
+        "slippageTolerance": 0.005
+      },
+      "aggressive": {
+        "gasAdjustment": 1
+      }
+    },
+    {
+      "scenario": "Single Sandwich Attempt",
+      "gasRatio": 2.5,
+      "recentSandwiches": 1,
+      "recentMEV": 1,
+      "riskLevel": 35,
+      "defensive": {
+        "shouldProceed": false,
+        "delayMs": 5000,
+        "gasAdjustment": 0.9,
+        "slippageTolerance": 0.01
+      },
+      "aggressive": {
+        "gasAdjustment": 1.2
+      }
+    },
+    {
+      "scenario": "Active MEV Environment",
+      "gasRatio": 3,
+      "recentSandwiches": 3,
+      "recentMEV": 5,
+      "riskLevel": 100,
+      "defensive": {
+        "shouldProceed": false,
+        "delayMs": 5000,
+        "gasAdjustment": 0.9,
+        "slippageTolerance": 0.01
+      },
+      "aggressive": {
+        "gasAdjustment": 1.2
+      }
+    },
+    {
+      "scenario": "Extreme MEV Activity",
+      "gasRatio": 5,
+      "recentSandwiches": 5,
+      "recentMEV": 10,
+      "riskLevel": 100,
+      "defensive": {
+        "shouldProceed": false,
+        "delayMs": 5000,
+        "gasAdjustment": 0.9,
+        "slippageTolerance": 0.01
+      },
+      "aggressive": {
+        "gasAdjustment": 1.2
+      }
+    }
+  ],
+  "summary": {
+    "totalScenarios": 4,
+    "defensiveBlocks": 3,
+    "avgRiskLevel": 58.75
+  }
+}

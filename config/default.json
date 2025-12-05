@@ -1,0 +1,51 @@
+{
+    "app": {
+        "name": "Antigravity",
+        "version": "1.0.0",
+        "mode": "testnet",
+        "defaultChain": "arbitrum-sepolia"
+    },
+    "trading": {
+        "startCapital": 10000,
+        "compoundThreshold": 5.0,
+        "rebalanceThreshold": 0.05,
+        "maxSlippage": 0.01,
+        "gasBuffer": 1.2
+    },
+    "risk": {
+        "maxPositionSize": 0.5,
+        "stopLossPercent": 0.10,
+        "maxDailyLoss": 500,
+        "pauseOnHighVolatility": true,
+        "volatilityThreshold": 0.05
+    },
+    "resources": {
+        "maxWorkers": 16,
+        "populationSize": 24,
+        "maxMemoryMB": 8192,
+        "maxLoadAverage": 22
+    },
+    "mev": {
+        "flashbots": {
+            "enabled": true,
+            "network": "arbitrum",
+            "rpcUrl": "https://rpc.flashbots.net",
+            "fallbackRpcUrl": "https://arb1.arbitrum.io/rpc",
+            "minTransactionValue": 10000,
+            "minRiskLevel": 60
+        },
+        "protection": {
+            "mode": "DEFENSIVE",
+            "useFlashbotsForHighValue": true,
+            "autoSelectBestRoute": true
+        }
+    },
+    "monitoring": {
+        "webhookUrl": null,
+        "alertThresholds": {
+            "pnlDrop": -100,
+            "gasSpike": 50,
+            "positionOutOfRange": true
+        }
+    }
+}

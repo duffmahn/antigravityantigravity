@@ -1,0 +1,56 @@
+[
+    {
+        "id": "sim_1",
+        "name": "The Chameleon 🦎",
+        "type": "hedged_lp",
+        "status": "active",
+        "entry_timestamp": "2025-12-03T20:00:00Z",
+        "initial_capital_usd": 1000,
+        "positions": {
+            "collateral": {
+                "protocol": "Aave",
+                "asset": "USDC",
+                "amount": 500
+            },
+            "debt": {
+                "protocol": "Aave",
+                "asset": "WETH",
+                "amount": 0.166
+            },
+            "lp": {
+                "protocol": "Uniswap",
+                "asset0": "WETH",
+                "asset1": "USDC",
+                "amount0": 0.166,
+                "amount1": 500
+            }
+        }
+    },
+    {
+        "id": "sim_2",
+        "name": "The Accumulator 🛡️",
+        "type": "accumulation",
+        "status": "active",
+        "entry_timestamp": "2025-12-03T20:05:00Z",
+        "initial_capital_usd": 3000,
+        "positions": {
+            "collateral": {
+                "protocol": "Aave",
+                "asset": "WETH",
+                "amount": 1.0
+            },
+            "debt": {
+                "protocol": "Aave",
+                "asset": "WETH",
+                "amount": 0.5
+            },
+            "lp": {
+                "protocol": "Uniswap",
+                "asset0": "WETH",
+                "asset1": "USDC",
+                "amount0": 0.5,
+                "amount1": 1500
+            }
+        }
+    }
+]

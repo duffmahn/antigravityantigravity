@@ -1,0 +1,207 @@
+{
+  "startCapital": 10000,
+  "currentValue": 7247.556783063697,
+  "positions": {
+    "ETH": 0,
+    "USDC": 0
+  },
+  "performance": {
+    "totalTrades": 12,
+    "pnl": -2752.4432169363026,
+    "pnlPercent": -27.524432169363028
+  },
+  "trades": [
+    {
+      "timestamp": "2025-12-04T04:46:25.882Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 3492.29,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 5.0%",
+        "meta": {
+          "targetWidth": 0.05
+        }
+      },
+      "portfolioValue": 9816.659402739697,
+      "hodlValue": 11640.966666666667,
+      "outperformance": -1824.3072639269703
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.882Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 3492.29,
+      "details": {
+        "newRange": [
+          81060,
+          82080
+        ],
+        "newPosition": {
+          "eth": 1.3792321822845088,
+          "usdc": 4797.412042838885
+        }
+      },
+      "portfolioValue": 9614.090800709251,
+      "hodlValue": 11640.966666666667,
+      "outperformance": -2026.875865957416
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.882Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 3302.76,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 5.0%",
+        "meta": {
+          "targetWidth": 0.05
+        }
+      },
+      "portfolioValue": 9352.684925200869,
+      "hodlValue": 11009.2,
+      "outperformance": -1656.515074799132
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.882Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 3302.76,
+      "details": {
+        "newRange": [
+          80460,
+          81540
+        ],
+        "newPosition": {
+          "eth": 1.3767629297730535,
+          "usdc": 4528.929063801501
+        }
+      },
+      "portfolioValue": 9076.04659773875,
+      "hodlValue": 11009.2,
+      "outperformance": -1933.1534022612504
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.885Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 3506.25,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 5.5%",
+        "meta": {
+          "targetWidth": 0.054628547704895065
+        }
+      },
+      "portfolioValue": 9356.20408631827,
+      "hodlValue": 11687.5,
+      "outperformance": -2331.29591368173
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.885Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 3506.25,
+      "details": {
+        "newRange": [
+          81060,
+          82200
+        ],
+        "newPosition": {
+          "eth": 1.288146569278617,
+          "usdc": 4534.702719410794
+        }
+      },
+      "portfolioValue": 9051.266627943944,
+      "hodlValue": 11687.5,
+      "outperformance": -2636.2333720560564
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.887Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 3254.18,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 12.3%",
+        "meta": {
+          "targetWidth": 0.12314491948047676
+        }
+      },
+      "portfolioValue": 8726.563522225882,
+      "hodlValue": 10847.266666666666,
+      "outperformance": -2120.703144440784
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.887Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 3254.18,
+      "details": {
+        "newRange": [
+          79560,
+          82080
+        ],
+        "newPosition": {
+          "eth": 1.2894973524814808,
+          "usdc": 4179.4714685201925
+        }
+      },
+      "portfolioValue": 8375.727963018377,
+      "hodlValue": 10847.266666666666,
+      "outperformance": -2471.53870364829
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.890Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 2831.14,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 11.4%",
+        "meta": {
+          "targetWidth": 0.11353625103154047
+        }
+      },
+      "portfolioValue": 7830.219003024612,
+      "hodlValue": 9437.133333333333,
+      "outperformance": -1606.9143303087212
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.890Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 2831.14,
+      "details": {
+        "newRange": [
+          78240,
+          80580
+        ],
+        "newPosition": {
+          "eth": 1.285752839008575,
+          "usdc": 3625.585707460214
+        }
+      },
+      "portfolioValue": 7265.732000090951,
+      "hodlValue": 9437.133333333333,
+      "outperformance": -2171.401333242382
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.896Z",
+      "action": "REBALANCE_TRIGGER",
+      "price": 3165.39,
+      "details": {
+        "reason": "VOLATILITY_ADAPTIVE | Width: 6.9%",
+        "meta": {
+          "targetWidth": 0.06872441091068175
+        }
+      },
+      "portfolioValue": 7695.494886529567,
+      "hodlValue": 10551.3,
+      "outperformance": -2855.805113470432
+    },
+    {
+      "timestamp": "2025-12-04T04:46:25.896Z",
+      "action": "REBALANCE_COMPLETE",
+      "price": 3165.39,
+      "details": {
+        "newRange": [
+          79860,
+          81300
+        ],
+        "newPosition": {
+          "eth": 1.142518397602474,
+          "usdc": 3631.0404724768023
+        }
+      },
+      "portfolioValue": 7247.556783063697,
+      "hodlValue": 10551.3,
+      "outperformance": -3303.743216936302
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Antigravity Strategy Configuration",
+    "type": "object",
+    "required": [
+        "_defaults"
+    ],
+    "properties": {
+        "_defaults": {
+            "type": "object",
+            "required": [
+                "baseWidth",
+                "minWidth",
+                "maxWidth"
+            ],
+            "properties": {
+                "baseWidth": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "minWidth": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "maxWidth": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "rebalanceThreshold": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "volatilityMultiplier": {
+                    "type": "number",
+                    "minimum": 0
+                },
+                "compoundThreshold": {
+                    "type": "number",
+                    "minimum": 0
+                },
+                "trendFollow": {
+                    "type": "boolean"
+                },
+                "tickSpacing": {
+                    "type": "integer",
+                    "minimum": 1
+                }
+            }
+        }
+    },
+    "patternProperties": {
+        "^[A-Z][a-zA-Z]+$": {
+            "type": "object",
+            "properties": {
+                "extends": {
+                    "type": "string"
+                },
+                "params": {
+                    "type": "object"
+                }
+            }
+        }
+    }
+}

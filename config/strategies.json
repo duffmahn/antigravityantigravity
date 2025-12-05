@@ -1,0 +1,102 @@
+{
+    "_defaults": {
+        "baseWidth": 0.10,
+        "minWidth": 0.02,
+        "maxWidth": 0.50,
+        "rebalanceThreshold": 0.05,
+        "volatilityMultiplier": 1.0,
+        "compoundThreshold": 5.0,
+        "trendFollow": true,
+        "tickSpacing": 60
+    },
+    "ThetaGammaOptimized": {
+        "extends": "_defaults",
+        "params": {
+            "optimalThetaGamma": 7000,
+            "regimeThresholds": {
+                "OPTIMAL": 7000,
+                "GOOD": 3500,
+                "MODERATE": 1500,
+                "POOR": 0
+            },
+            "widthMultipliers": {
+                "OPTIMAL": 0.8,
+                "GOOD": 1.0,
+                "MODERATE": 1.3,
+                "POOR": 2.0
+            }
+        }
+    },
+    "Hybrid": {
+        "extends": "_defaults",
+        "params": {
+            "useGammaAnalysis": true,
+            "useDynamicFees": true,
+            "feeVolatilityFactor": 1.5
+        }
+    },
+    "VolatilityAdaptive": {
+        "extends": "_defaults",
+        "params": {
+            "volatilityWindow": 24,
+            "volatilityFactor": 1.5,
+            "minVolatility": 0.01,
+            "maxVolatility": 0.20
+        }
+    },
+    "DynamicFee": {
+        "extends": "_defaults",
+        "params": {
+            "feeTiers": [
+                0.0001,
+                0.0005,
+                0.001,
+                0.003,
+                0.01
+            ],
+            "defaultFee": 0.0005,
+            "volatilityFeeMultiplier": 2.0
+        }
+    },
+    "BollingerBand": {
+        "extends": "_defaults",
+        "params": {
+            "period": 20,
+            "stdDev": 2,
+            "bandwidthMultiplier": 1.0
+        }
+    },
+    "RSI_MACD": {
+        "extends": "_defaults",
+        "params": {
+            "rsiPeriod": 14,
+            "rsiOverbought": 70,
+            "rsiOversold": 30,
+            "macdFast": 12,
+            "macdSlow": 26,
+            "macdSignal": 9
+        }
+    },
+    "TrendFollowing": {
+        "extends": "_defaults",
+        "params": {
+            "trendStrengthThreshold": 0.02,
+            "momentumPeriod": 14
+        }
+    },
+    "InventoryManagement": {
+        "extends": "_defaults",
+        "params": {
+            "targetRatio": 0.5,
+            "rebalanceBand": 0.1,
+            "inventorySkewFactor": 1.5
+        }
+    },
+    "QuartersTheory": {
+        "extends": "_defaults",
+        "params": {
+            "quarterSize": 25,
+            "levelStrength": 0.8
+        }
+    }
+}

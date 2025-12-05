@@ -1,0 +1,10 @@
+{
+  "baseWidth": 0.1,
+  "minWidth": 0.02,
+  "maxWidth": 0.5,
+  "rebalanceThreshold": 0.05,
+  "volatilityMultiplier": 1,
+  "compoundThreshold": 5,
+  "trendFollow": true,
+  "tickSpacing": 60
+}

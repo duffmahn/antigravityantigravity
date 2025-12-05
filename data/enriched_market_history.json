@@ -1,0 +1,502 @@
+[
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3219.1,
+    "eth_price": 3219.1,
+    "whaleCount": 1,
+    "whaleVolumeUSD": 202731.09,
+    "volatility": 0,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3215.72,
+    "eth_price": 3215.72,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3212.1,
+    "eth_price": 3212.1,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.027948,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3213.56,
+    "eth_price": 3213.56,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.528527,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3217.48,
+    "eth_price": 3217.48,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.724776,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3213.77,
+    "eth_price": 3213.77,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.713188,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3212.64,
+    "eth_price": 3212.64,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.651071,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3211.91,
+    "eth_price": 3211.91,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.603376,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3211.15,
+    "eth_price": 3211.15,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.564759,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3211.15,
+    "eth_price": 3211.15,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.537103,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3210.72,
+    "eth_price": 3210.72,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.510477,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3203.86,
+    "eth_price": 3203.86,
+    "whaleCount": 1,
+    "whaleVolumeUSD": 175981.14,
+    "volatility": 0.624479,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3203.34,
+    "eth_price": 3203.34,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.600303,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3201.76,
+    "eth_price": 3201.76,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.576991,
+    "rsi": 50,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3201.76,
+    "eth_price": 3201.76,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.561392,
+    "rsi": 19.13,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3202.14,
+    "eth_price": 3202.14,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.550008,
+    "rsi": 22.94,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3202.14,
+    "eth_price": 3202.14,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.536119,
+    "rsi": 26.81,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3199.75,
+    "eth_price": 3199.75,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.524922,
+    "rsi": 19.17,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3199.89,
+    "eth_price": 3199.89,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.514403,
+    "rsi": 2.81,
+    "bbWidth": 0
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3202.3,
+    "eth_price": 3202.3,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.530596,
+    "rsi": 16.91,
+    "bbWidth": 0.007724
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3198.31,
+    "eth_price": 3198.31,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.539383,
+    "rsi": 14.52,
+    "bbWidth": 0.007532
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3197.98,
+    "eth_price": 3197.98,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.520308,
+    "rsi": 14.81,
+    "bbWidth": 0.00753
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3197.85,
+    "eth_price": 3197.85,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.50821,
+    "rsi": 15.3,
+    "bbWidth": 0.007686
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3197.9,
+    "eth_price": 3197.9,
+    "whaleCount": 1,
+    "whaleVolumeUSD": 202224.82,
+    "volatility": 0.445158,
+    "rsi": 15.54,
+    "bbWidth": 0.007616
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3197.6,
+    "eth_price": 3197.6,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.42294,
+    "rsi": 15.64,
+    "bbWidth": 0.006949
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3198.18,
+    "eth_price": 3198.18,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.428683,
+    "rsi": 27.82,
+    "bbWidth": 0.006505
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3198.15,
+    "eth_price": 3198.15,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.430286,
+    "rsi": 28.94,
+    "bbWidth": 0.00603
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3196.49,
+    "eth_price": 3196.49,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.432908,
+    "rsi": 28.76,
+    "bbWidth": 0.005576
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3194.14,
+    "eth_price": 3194.14,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.437928,
+    "rsi": 24.18,
+    "bbWidth": 0.005222
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3194.14,
+    "eth_price": 3194.14,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.439683,
+    "rsi": 22.15,
+    "bbWidth": 0.004601
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3183.12,
+    "eth_price": 3183.12,
+    "whaleCount": 1,
+    "whaleVolumeUSD": 271525.95,
+    "volatility": 0.612357,
+    "rsi": 12.53,
+    "bbWidth": 0.005582
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3181.22,
+    "eth_price": 3181.22,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.612888,
+    "rsi": 12.78,
+    "bbWidth": 0.007102
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3181.22,
+    "eth_price": 3181.22,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.615215,
+    "rsi": 12.29,
+    "bbWidth": 0.008143
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3184.55,
+    "eth_price": 3184.55,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.653209,
+    "rsi": 15.42,
+    "bbWidth": 0.008584
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3184.53,
+    "eth_price": 3184.53,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.651397,
+    "rsi": 18.25,
+    "bbWidth": 0.008875
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3185.12,
+    "eth_price": 3185.12,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.654371,
+    "rsi": 20.72,
+    "bbWidth": 0.008956
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3183.35,
+    "eth_price": 3183.35,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.651371,
+    "rsi": 19.28,
+    "bbWidth": 0.009043
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3184.08,
+    "eth_price": 3184.08,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.654562,
+    "rsi": 21.54,
+    "bbWidth": 0.009111
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3184.42,
+    "eth_price": 3184.42,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.634984,
+    "rsi": 22.91,
+    "bbWidth": 0.009041
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3179.65,
+    "eth_price": 3179.65,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.646716,
+    "rsi": 17.51,
+    "bbWidth": 0.008983
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3179.56,
+    "eth_price": 3179.56,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.647492,
+    "rsi": 17.48,
+    "bbWidth": 0.0091
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3179.31,
+    "eth_price": 3179.31,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.647099,
+    "rsi": 18.38,
+    "bbWidth": 0.00911
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3177.13,
+    "eth_price": 3177.13,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.647416,
+    "rsi": 18.5,
+    "bbWidth": 0.009153
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3177.13,
+    "eth_price": 3177.13,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.648593,
+    "rsi": 18.5,
+    "bbWidth": 0.009005
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3177.13,
+    "eth_price": 3177.13,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.645245,
+    "rsi": 31.25,
+    "bbWidth": 0.008694
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3179.28,
+    "eth_price": 3179.28,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.664428,
+    "rsi": 44.01,
+    "bbWidth": 0.007968
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3182.12,
+    "eth_price": 3182.12,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.691047,
+    "rsi": 52.36,
+    "bbWidth": 0.006888
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3183.99,
+    "eth_price": 3183.99,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.69784,
+    "rsi": 48.43,
+    "bbWidth": 0.005771
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3183.7,
+    "eth_price": 3183.7,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.697393,
+    "rsi": 47.69,
+    "bbWidth": 0.004767
+  },
+  {
+    "timestamp": "2025-12-04T19:24:08.628Z",
+    "price": 3182.28,
+    "eth_price": 3182.28,
+    "whaleCount": 0,
+    "whaleVolumeUSD": 0,
+    "volatility": 0.420613,
+    "rsi": 42.4,
+    "bbWidth": 0.003313
+  }
+]

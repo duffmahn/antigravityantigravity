@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Optimization Results</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f9; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #333; }
+        canvas { margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 30px; }
+        th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Optimization Report</h1>
+        
+        <canvas id="pnlChart"></canvas>
+        
+        <h2>🏆 Top Configurations</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Strategy</th>
+                    <th>PnL ($)</th>
+                    <th>Trades</th>
+                    <th>Width</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>BollingerBand</td><td>-2394.28</td><td>8</td><td>0.005</td></tr><tr><td>2</td><td>BollingerBand</td><td>-2394.49</td><td>8</td><td>0.010</td></tr><tr><td>3</td><td>BollingerBand</td><td>-2395.31</td><td>8</td><td>0.020</td></tr><tr><td>4</td><td>BollingerBand</td><td>-2572.64</td><td>8</td><td>0.050</td></tr><tr><td>5</td><td>VolatilityAdaptive</td><td>-2752.25</td><td>12</td><td>0.005</td></tr><tr><td>6</td><td>VolatilityAdaptive</td><td>-2752.25</td><td>12</td><td>0.005</td></tr><tr><td>7</td><td>VolatilityAdaptive</td><td>-2752.25</td><td>12</td><td>0.005</td></tr><tr><td>8</td><td>VolatilityAdaptive</td><td>-2752.25</td><td>12</td><td>0.005</td></tr><tr><td>9</td><td>VolatilityAdaptive</td><td>-2752.44</td><td>12</td><td>0.010</td></tr><tr><td>10</td><td>VolatilityAdaptive</td><td>-2752.44</td><td>12</td><td>0.010</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('pnlChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'scatter',
+            data: {
+                datasets: [{"label": "BollingerBand", "data": [{"x": 0.005, "y": -2394.28}, {"x": 0.01, "y": -2394.49}, {"x": 0.02, "y": -2395.31}, {"x": 0.05, "y": -2572.64}], "borderColor": "#FF6384", "backgroundColor": "#FF6384", "showLine": true, "fill": false}, {"label": "VolatilityAdaptive", "data": [{"x": 0.005, "y": -2752.25}, {"x": 0.005, "y": -2752.25}, {"x": 0.005, "y": -2752.25}, {"x": 0.005, "y": -2752.25}, {"x": 0.01, "y": -2752.44}, {"x": 0.01, "y": -2752.44}, {"x": 0.01, "y": -2752.44}, {"x": 0.01, "y": -2752.44}], "borderColor": "#36A2EB", "backgroundColor": "#36A2EB", "showLine": true, "fill": false}]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'PnL vs Range Width'
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return context.dataset.label + ': Width ' + context.parsed.x + ', PnL $' + context.parsed.y;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        type: 'linear',
+                        position: 'bottom',
+                        title: { display: true, text: 'Range Width (Base/Min)' }
+                    },
+                    y: {
+                        title: { display: true, text: 'PnL ($)' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+    

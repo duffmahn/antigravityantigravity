@@ -1,0 +1,103 @@
+{
+    "arbitrum": {
+        "chainId": 42161,
+        "name": "Arbitrum One",
+        "rpcUrl": "${ARBITRUM_RPC_URL}",
+        "explorerUrl": "https://arbiscan.io",
+        "tokens": {
+            "WETH": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+            "USDC": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "USDT": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+            "WBTC": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f"
+        },
+        "contracts": {
+            "uniswapV3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+            "uniswapV3Router": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+            "nonfungiblePositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+            "quoter": "0xb27308f9F90D607463bb33eA1BeBb41C27CE5AB6",
+            "aavePool": "0x794a61358D6845594F94dc1DB02A252b5b4814aD",
+            "compoundComet": "0xA5EDBDD9646f8dFF606d7448e414884C7d905dCA"
+        },
+        "pools": {
+            "WETH_USDC_005": "0xC6962004f452bE9203591991D15f6b388e09E8D0",
+            "WETH_USDC_030": "0x17c14D2c404D167802b16C450d3c99F88F2c4F4d",
+            "WETH_USDT_005": "0x641C00A822e8b671738d32a431a4Fb6ECabb8A3F"
+        },
+        "whaleThresholds": {
+            "USDC": 100000,
+            "WETH": 50
+        }
+    },
+    "arbitrum-sepolia": {
+        "chainId": 421614,
+        "name": "Arbitrum Sepolia",
+        "isTestnet": true,
+        "rpcUrl": "${ARBITRUM_SEPOLIA_RPC_URL}",
+        "explorerUrl": "https://sepolia.arbiscan.io",
+        "tokens": {
+            "WETH": "0x980B62Da83eFf3D4576C647993b0c1D7faf17c73",
+            "USDC": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d"
+        },
+        "contracts": {
+            "uniswapV3Factory": "0x0227628f3F023bb0B980b67D528571c95c6DaC1c",
+            "nonfungiblePositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+        },
+        "pools": {
+            "WETH_USDC_005": "0x3289680dd4d6c10bb19b899729cda5eef58aeff1"
+        },
+        "whaleThresholds": {
+            "USDC": 10000,
+            "WETH": 5
+        }
+    },
+    "base": {
+        "chainId": 8453,
+        "name": "Base",
+        "rpcUrl": "${BASE_RPC_URL}",
+        "explorerUrl": "https://basescan.org",
+        "tokens": {
+            "WETH": "0x4200000000000000000000000000000000000006",
+            "USDC": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        },
+        "contracts": {
+            "uniswapV3Factory": "0x33128a8fC17869897dcE68Ed026d694621f6FDfD",
+            "uniswapV3Router": "0x2626664c2603336E57B271c5C0b26F421741e481",
+            "nonfungiblePositionManager": "0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1"
+        },
+        "pools": {
+            "WETH_USDC_005": "0xd0b53D9271640e9776D5Ca2a0C0AE4A32F3e03C3"
+        }
+    },
+    "ethereum": {
+        "chainId": 1,
+        "name": "Ethereum Mainnet",
+        "rpcUrl": "${ETHEREUM_RPC_URL}",
+        "explorerUrl": "https://etherscan.io",
+        "tokens": {
+            "WETH": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+            "USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+            "USDT": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+        },
+        "contracts": {
+            "uniswapV3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+            "uniswapV3Router": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+            "nonfungiblePositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+        }
+    },
+    "polygon": {
+        "chainId": 137,
+        "name": "Polygon",
+        "rpcUrl": "${POLYGON_RPC_URL}",
+        "explorerUrl": "https://polygonscan.com",
+        "tokens": {
+            "WETH": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+            "USDC": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+            "USDT": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F"
+        },
+        "contracts": {
+            "uniswapV3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+            "uniswapV3Router": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+            "nonfungiblePositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+        }
+    }
+}

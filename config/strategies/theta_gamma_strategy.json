@@ -1,0 +1,11 @@
+{
+  "strategyName": "ThetaGammaOptimized",
+  "poolAddress": "0xC6962004f452bE9203591991D15f6b388e09E8D0",
+  "baseWidth": 0.10,
+  "compoundThreshold": 5,
+  "rebalanceThreshold": 0.05,
+  "biasFactor": 1,
+  "volatilityMultiplier": 1,
+  "trendFollow": true,
+  "description": "Strategy optimized using 6-month Theta/Gamma analysis"
+}

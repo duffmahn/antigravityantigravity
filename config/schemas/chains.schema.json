@@ -1,0 +1,71 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Antigravity Chain Configuration",
+    "type": "object",
+    "patternProperties": {
+        "^[a-z-]+$": {
+            "type": "object",
+            "required": [
+                "chainId",
+                "name",
+                "tokens",
+                "contracts"
+            ],
+            "properties": {
+                "chainId": {
+                    "type": "integer",
+                    "minimum": 1
+                },
+                "name": {
+                    "type": "string"
+                },
+                "isTestnet": {
+                    "type": "boolean"
+                },
+                "rpcUrl": {
+                    "type": "string"
+                },
+                "explorerUrl": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "tokens": {
+                    "type": "object",
+                    "patternProperties": {
+                        "^[A-Z]+$": {
+                            "type": "string",
+                            "pattern": "^0x[a-fA-F0-9]{40}$"
+                        }
+                    }
+                },
+                "contracts": {
+                    "type": "object",
+                    "patternProperties": {
+                        "^[a-zA-Z]+$": {
+                            "type": "string",
+                            "pattern": "^0x[a-fA-F0-9]{40}$"
+                        }
+                    }
+                },
+                "pools": {
+                    "type": "object",
+                    "patternProperties": {
+                        "^[A-Z_0-9]+$": {
+                            "type": "string",
+                            "pattern": "^0x[a-fA-F0-9]{40}$"
+                        }
+                    }
+                },
+                "whaleThresholds": {
+                    "type": "object",
+                    "patternProperties": {
+                        "^[A-Z]+$": {
+                            "type": "number",
+                            "minimum": 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "run_1764877124018",
+    "timestamp": "2025-12-04T19:38:44.018Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.08,
+      "maxWidth": 0.25,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124142",
+    "timestamp": "2025-12-04T19:38:44.142Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.14,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 29,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.2124237003882,
+    "pnlPercent": 10.332124237003882,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124176",
+    "timestamp": "2025-12-04T19:38:44.176Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124223",
+    "timestamp": "2025-12-04T19:38:44.223Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.14,
+      "maxWidth": 0.24,
+      "volatilityMultiplier": 1.5,
+      "rsiPeriod": 15,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 928.7705529750529,
+    "pnlPercent": 9.287705529750529,
+    "trades": 14,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124301",
+    "timestamp": "2025-12-04T19:38:44.301Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.09,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 17,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 956.9415051381711,
+    "pnlPercent": 9.56941505138171,
+    "trades": 22,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124375",
+    "timestamp": "2025-12-04T19:38:44.375Z",
+    "config": {
+      "quarterSize": 600,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 6,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.18
+    },
+    "pnl": 1061.820823583439,
+    "pnlPercent": 10.618208235834391,
+    "trades": 16,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124393",
+    "timestamp": "2025-12-04T19:38:44.393Z",
+    "config": {
+      "quarterSize": 700,
+      "minWidth": 0.1,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 28,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877124593",
+    "timestamp": "2025-12-04T19:38:44.593Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.25,
+      "volatilityMultiplier": 1.1,
+      "rsiPeriod": 29,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877126891",
+    "timestamp": "2025-12-04T19:38:46.891Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.13,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 24,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877126925",
+    "timestamp": "2025-12-04T19:38:46.925Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 512.9809494425335,
+    "pnlPercent": 5.129809494425335,
+    "trades": 44,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127021",
+    "timestamp": "2025-12-04T19:38:47.021Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.12,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 11,
+      "bbWidth": 0.1,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.1
+    },
+    "pnl": 1169.2027980201874,
+    "pnlPercent": 11.692027980201875,
+    "trades": 24,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127075",
+    "timestamp": "2025-12-04T19:38:47.075Z",
+    "config": {
+      "quarterSize": 300,
+      "minWidth": 0.08,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 26,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127594",
+    "timestamp": "2025-12-04T19:38:47.594Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.13,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127599",
+    "timestamp": "2025-12-04T19:38:47.599Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.13,
+      "maxWidth": 0.26,
+      "volatilityMultiplier": 1.3,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127655",
+    "timestamp": "2025-12-04T19:38:47.655Z",
+    "config": {
+      "quarterSize": 300,
+      "minWidth": 0.14,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 6,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127679",
+    "timestamp": "2025-12-04T19:38:47.679Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 17,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127786",
+    "timestamp": "2025-12-04T19:38:47.786Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.14,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.18
+    },
+    "pnl": 966.6535723370653,
+    "pnlPercent": 9.666535723370654,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127846",
+    "timestamp": "2025-12-04T19:38:47.846Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.02,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 13,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127942",
+    "timestamp": "2025-12-04T19:38:47.942Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.09,
+      "maxWidth": 0.26,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 30,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1003.9568657364998,
+    "pnlPercent": 10.039568657364999,
+    "trades": 24,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877127999",
+    "timestamp": "2025-12-04T19:38:47.999Z",
+    "config": {
+      "quarterSize": 800,
+      "minWidth": 0.13,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.5,
+      "rsiPeriod": 17,
+      "bbWidth": 0.05,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.05
+    },
+    "pnl": 513.5678805228818,
+    "pnlPercent": 5.135678805228817,
+    "trades": 62,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877128079",
+    "timestamp": "2025-12-04T19:38:48.079Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.08,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 17,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877128123",
+    "timestamp": "2025-12-04T19:38:48.123Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.13,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 1.1,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877128260",
+    "timestamp": "2025-12-04T19:38:48.260Z",
+    "config": {
+      "quarterSize": 550,
+      "minWidth": 0.12,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877128413",
+    "timestamp": "2025-12-04T19:38:48.413Z",
+    "config": {
+      "quarterSize": 300,
+      "minWidth": 0.08,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877130445",
+    "timestamp": "2025-12-04T19:38:50.445Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.09,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.1,
+      "rsiPeriod": 26,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877130468",
+    "timestamp": "2025-12-04T19:38:50.468Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.08,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 28,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877130484",
+    "timestamp": "2025-12-04T19:38:50.484Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.14,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.18,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.18
+    },
+    "pnl": 966.6535723370653,
+    "pnlPercent": 9.666535723370654,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877130602",
+    "timestamp": "2025-12-04T19:38:50.602Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.06,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 17,
+      "bbWidth": 0.2,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131157",
+    "timestamp": "2025-12-04T19:38:51.157Z",
+    "config": {
+      "quarterSize": 300,
+      "minWidth": 0.08,
+      "maxWidth": 0.14,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 11,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131262",
+    "timestamp": "2025-12-04T19:38:51.262Z",
+    "config": {
+      "quarterSize": 700,
+      "minWidth": 0.04,
+      "maxWidth": 0.14,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 28,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131369",
+    "timestamp": "2025-12-04T19:38:51.369Z",
+    "config": {
+      "quarterSize": 750,
+      "minWidth": 0.13,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 18,
+      "bbWidth": 0.04,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.04
+    },
+    "pnl": 965.0490680277726,
+    "pnlPercent": 9.650490680277727,
+    "trades": 24,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131373",
+    "timestamp": "2025-12-04T19:38:51.373Z",
+    "config": {
+      "quarterSize": 500,
+      "minWidth": 0.08,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 1.5,
+      "rsiPeriod": 18,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.18
+    },
+    "pnl": 1040.3963627128487,
+    "pnlPercent": 10.403963627128487,
+    "trades": 26,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131430",
+    "timestamp": "2025-12-04T19:38:51.430Z",
+    "config": {
+      "quarterSize": 300,
+      "minWidth": 0.08,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131518",
+    "timestamp": "2025-12-04T19:38:51.518Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.14,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 1.1,
+      "rsiPeriod": 30,
+      "bbWidth": 0.2,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1199.6468730389606,
+    "pnlPercent": 11.996468730389607,
+    "trades": 12,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131582",
+    "timestamp": "2025-12-04T19:38:51.582Z",
+    "config": {
+      "quarterSize": 200,
+      "minWidth": 0.08,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 1.5,
+      "rsiPeriod": 18,
+      "bbWidth": 0.18,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.18
+    },
+    "pnl": 1040.3963627128487,
+    "pnlPercent": 10.403963627128487,
+    "trades": 26,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131648",
+    "timestamp": "2025-12-04T19:38:51.648Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.08,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 26,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131831",
+    "timestamp": "2025-12-04T19:38:51.831Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.12,
+      "maxWidth": 0.24,
+      "volatilityMultiplier": 2.5,
+      "rsiPeriod": 13,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877131951",
+    "timestamp": "2025-12-04T19:38:51.951Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 6,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1038.1754145960185,
+    "pnlPercent": 10.381754145960185,
+    "trades": 14,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877132247",
+    "timestamp": "2025-12-04T19:38:52.247Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.02,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 26,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877132259",
+    "timestamp": "2025-12-04T19:38:52.259Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.13,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.5,
+      "rsiPeriod": 17,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134143",
+    "timestamp": "2025-12-04T19:38:54.143Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.04,
+      "maxWidth": 0.25,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 29,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134173",
+    "timestamp": "2025-12-04T19:38:54.173Z",
+    "config": {
+      "quarterSize": 400,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.1,
+      "rsiPeriod": 28,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134285",
+    "timestamp": "2025-12-04T19:38:54.285Z",
+    "config": {
+      "quarterSize": 400,
+      "minWidth": 0.14,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1017.6479639073386,
+    "pnlPercent": 10.176479639073387,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134441",
+    "timestamp": "2025-12-04T19:38:54.441Z",
+    "config": {
+      "quarterSize": 800,
+      "minWidth": 0.14,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 18,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1011.6863716311418,
+    "pnlPercent": 10.116863716311418,
+    "trades": 8,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134740",
+    "timestamp": "2025-12-04T19:38:54.740Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.13,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 17,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.18
+    },
+    "pnl": 1068.9998621384148,
+    "pnlPercent": 10.689998621384147,
+    "trades": 20,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134856",
+    "timestamp": "2025-12-04T19:38:54.856Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.14,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 17,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 965.7509854973832,
+    "pnlPercent": 9.657509854973831,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134857",
+    "timestamp": "2025-12-04T19:38:54.857Z",
+    "config": {
+      "quarterSize": 700,
+      "minWidth": 0.11,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 3,
+      "rsiPeriod": 17,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134888",
+    "timestamp": "2025-12-04T19:38:54.888Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.13,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 1.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.2
+    },
+    "pnl": 1162.8322880171072,
+    "pnlPercent": 11.628322880171071,
+    "trades": 12,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877134902",
+    "timestamp": "2025-12-04T19:38:54.902Z",
+    "config": {
+      "quarterSize": 800,
+      "minWidth": 0.14,
+      "maxWidth": 0.24,
+      "volatilityMultiplier": 3,
+      "rsiPeriod": 18,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.18
+    },
+    "pnl": 1073.133279083675,
+    "pnlPercent": 10.73133279083675,
+    "trades": 16,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877135149",
+    "timestamp": "2025-12-04T19:38:55.149Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.25,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 26,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877135227",
+    "timestamp": "2025-12-04T19:38:55.227Z",
+    "config": {
+      "quarterSize": 600,
+      "minWidth": 0.13,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 18,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 1191.7526799061416,
+    "pnlPercent": 11.917526799061417,
+    "trades": 20,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877135332",
+    "timestamp": "2025-12-04T19:38:55.332Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.08,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.5,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877135344",
+    "timestamp": "2025-12-04T19:38:55.344Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.08,
+      "maxWidth": 0.21,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 13,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877135579",
+    "timestamp": "2025-12-04T19:38:55.579Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.08,
+      "maxWidth": 0.28,
+      "volatilityMultiplier": 2.5,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877136707",
+    "timestamp": "2025-12-04T19:38:56.708Z",
+    "config": {
+      "quarterSize": 500,
+      "minWidth": 0.08,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 28,
+      "bbWidth": 0.19,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "VolatilityAdaptive",
+      "baseWidth": 0.19
+    },
+    "pnl": 1048.678368490724,
+    "pnlPercent": 10.486783684907241,
+    "trades": 26,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877136758",
+    "timestamp": "2025-12-04T19:38:56.758Z",
+    "config": {
+      "quarterSize": 400,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.5,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138276",
+    "timestamp": "2025-12-04T19:38:58.276Z",
+    "config": {
+      "quarterSize": 400,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 1.5,
+      "rsiPeriod": 26,
+      "bbWidth": 0.18,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.18
+    },
+    "pnl": 966.6535723370653,
+    "pnlPercent": 9.666535723370654,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138318",
+    "timestamp": "2025-12-04T19:38:58.318Z",
+    "config": {
+      "quarterSize": 150,
+      "minWidth": 0.13,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.8,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 0,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138385",
+    "timestamp": "2025-12-04T19:38:58.385Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.25,
+      "volatilityMultiplier": 1.4,
+      "rsiPeriod": 18,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138458",
+    "timestamp": "2025-12-04T19:38:58.458Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.02,
+      "maxWidth": 0.14,
+      "volatilityMultiplier": 1.9,
+      "rsiPeriod": 10,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138476",
+    "timestamp": "2025-12-04T19:38:58.476Z",
+    "config": {
+      "quarterSize": 50,
+      "minWidth": 0.06,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 29,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 1,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138496",
+    "timestamp": "2025-12-04T19:38:58.496Z",
+    "config": {
+      "quarterSize": 350,
+      "minWidth": 0.09,
+      "maxWidth": 0.18,
+      "volatilityMultiplier": 2.9,
+      "rsiPeriod": 28,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138550",
+    "timestamp": "2025-12-04T19:38:58.550Z",
+    "config": {
+      "quarterSize": 1000,
+      "minWidth": 0.14,
+      "maxWidth": 0.29,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 18,
+      "bbWidth": 0.19,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.19
+    },
+    "pnl": 1033.0863229061179,
+    "pnlPercent": 10.330863229061178,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764877138581",
+    "timestamp": "2025-12-04T19:38:58.581Z",
+    "config": {
+      "quarterSize": 650,
+      "minWidth": 0.14,
+      "maxWidth": 0.23,
+      "volatilityMultiplier": 2.4,
+      "rsiPeriod": 13,
+      "bbWidth": 0.2,
+      "whaleReaction": 1,
+      "btcSensitivity": 0,
+      "strategy": "BollingerBand",
+      "baseWidth": 0.2
+    },
+    "pnl": 1054.2620404499103,
+    "pnlPercent": 10.542620404499104,
+    "trades": 10,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764880256875",
+    "timestamp": "2025-12-04T20:30:56.875Z",
+    "config": {},
+    "pnl": -4621.404424113486,
+    "pnlPercent": -46.21404424113486,
+    "trades": 530,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764880702776",
+    "timestamp": "2025-12-04T20:38:22.776Z",
+    "config": {},
+    "pnl": -4633.645506730635,
+    "pnlPercent": -46.33645506730635,
+    "trades": 530,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764881727713",
+    "timestamp": "2025-12-04T20:55:27.713Z",
+    "config": {},
+    "pnl": -4621.404424113486,
+    "pnlPercent": -46.21404424113486,
+    "trades": 530,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764881740610",
+    "timestamp": "2025-12-04T20:55:40.610Z",
+    "config": {},
+    "pnl": -4628.922984165843,
+    "pnlPercent": -46.28922984165843,
+    "trades": 530,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882332234",
+    "timestamp": "2025-12-04T21:05:32.234Z",
+    "config": {},
+    "pnl": 896.4369621555161,
+    "pnlPercent": 8.96436962155516,
+    "trades": 3920,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882340849",
+    "timestamp": "2025-12-04T21:05:40.849Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 3920,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882350144",
+    "timestamp": "2025-12-04T21:05:50.144Z",
+    "config": {},
+    "pnl": 912.0826941777286,
+    "pnlPercent": 9.120826941777286,
+    "trades": 3920,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882573929",
+    "timestamp": "2025-12-04T21:09:33.929Z",
+    "config": {},
+    "pnl": 912.0826941777286,
+    "pnlPercent": 9.120826941777286,
+    "trades": 3421,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882686975",
+    "timestamp": "2025-12-04T21:11:26.975Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 3421,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882709764",
+    "timestamp": "2025-12-04T21:11:49.764Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 3421,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882750108",
+    "timestamp": "2025-12-04T21:12:30.108Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 3421,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882778234",
+    "timestamp": "2025-12-04T21:12:58.234Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 3750,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882809410",
+    "timestamp": "2025-12-04T21:13:29.410Z",
+    "config": {},
+    "pnl": 936.9917071381151,
+    "pnlPercent": 9.36991707138115,
+    "trades": 16,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764882990780",
+    "timestamp": "2025-12-04T21:16:30.780Z",
+    "config": {},
+    "pnl": 663668.0772504881,
+    "pnlPercent": 6636.680772504881,
+    "trades": 16,
+    "duration": "0s"
+  },
+  {
+    "id": "run_1764883143830",
+    "timestamp": "2025-12-04T21:19:03.830Z",
+    "config": {},
+    "pnl": 153700.71623611313,
+    "pnlPercent": 1537.0071623611313,
+    "trades": 16,
+    "duration": "0s"
+  }
+]

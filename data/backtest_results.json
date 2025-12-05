@@ -1,0 +1,527 @@
+{
+  "timestamp": "2025-12-05T11:39:52.716197",
+  "total_candidates": 20,
+  "approved_strategies": 20,
+  "strategies": [
+    {
+      "chain": "Base",
+      "project": "aerodrome-slipstream",
+      "pool": "WETH-USDC",
+      "pool_id": "10137e20-efbc-4e15-a733-17ecb52c48e8",
+      "tvl": 20695945,
+      "apy": 268.0392,
+      "volume_1d": 172059445.40411,
+      "history_30d_apy": 48.98018,
+      "score": 1728.13,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 90.08,
+        "simulated_30d_return": 21.16,
+        "max_drawdown_daily": 0.42,
+        "greeks": {
+          "theta": 0.00734,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Base",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "b99bcdf5-1350-4269-981e-0e9b5cccb007",
+      "tvl": 10225963,
+      "apy": 91.36582,
+      "volume_1d": 8532452.43838,
+      "history_30d_apy": -15.28987,
+      "score": 1537.08,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 80.8,
+        "simulated_30d_return": 7.86,
+        "max_drawdown_daily": 0.16,
+        "greeks": {
+          "theta": 0.0025,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Polygon",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDT",
+      "pool_id": "b316d495-5e1a-4104-b8fa-a1d9188bb519",
+      "tvl": 2535408,
+      "apy": 91.72955,
+      "volume_1d": 2123943.80428,
+      "history_30d_apy": 13.82236,
+      "score": 1409.85,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 79.8,
+        "simulated_30d_return": 7.25,
+        "max_drawdown_daily": 0.13,
+        "greeks": {
+          "theta": 0.00251,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDT",
+      "pool_id": "49bdce2c-65d0-4bb7-bdc0-dc0d642317e6",
+      "tvl": 12994559,
+      "apy": 74.34409,
+      "volume_1d": 52935269.70329,
+      "history_30d_apy": -29.29983,
+      "score": 1269.29,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 78.69,
+        "simulated_30d_return": 5.98,
+        "max_drawdown_daily": 0.11,
+        "greeks": {
+          "theta": 0.00204,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Base",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "8b3cadb9-b9f1-4539-998c-18c02e9e65a0",
+      "tvl": 22677236,
+      "apy": 66.98414,
+      "volume_1d": 83233705.85478,
+      "history_30d_apy": -47.99283,
+      "score": 1182.5,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 75.72,
+        "simulated_30d_return": 5.64,
+        "max_drawdown_daily": 0.08,
+        "greeks": {
+          "theta": 0.00184,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Base",
+      "project": "pancakeswap-amm-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "42146a39-080e-4af1-8318-ad857f68b565",
+      "tvl": 3354634,
+      "apy": 71.25227,
+      "volume_1d": 13097276.62247,
+      "history_30d_apy": 1.81063,
+      "score": 1115.93,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 83.13,
+        "simulated_30d_return": 5.56,
+        "max_drawdown_daily": 0.08,
+        "greeks": {
+          "theta": 0.00195,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDT",
+      "pool_id": "fc9f488e-8183-416f-a61e-4e5c571d4395",
+      "tvl": 74079716,
+      "apy": 58.92319,
+      "volume_1d": 39863136.00192,
+      "history_30d_apy": -39.66381,
+      "score": 1112.89,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 104.44,
+        "simulated_30d_return": 4.95,
+        "max_drawdown_daily": 0.11,
+        "greeks": {
+          "theta": 0.00161,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "94594b8f-fd0c-48c3-b760-87c8e56b64fa",
+      "tvl": 10551071,
+      "apy": 60.00278,
+      "volume_1d": 5781676.79374,
+      "history_30d_apy": -5.19646,
+      "score": 1011.4,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 81.27,
+        "simulated_30d_return": 4.48,
+        "max_drawdown_daily": 0.1,
+        "greeks": {
+          "theta": 0.00164,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Base",
+      "project": "pancakeswap-amm-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "f6bf9f50-2c82-4dcc-a603-11f9785d88c0",
+      "tvl": 9204929,
+      "apy": 58.10767,
+      "volume_1d": 146541627.31666,
+      "history_30d_apy": -13.38343,
+      "score": 971.19,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 109.28,
+        "simulated_30d_return": 4.91,
+        "max_drawdown_daily": 0.09,
+        "greeks": {
+          "theta": 0.00159,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "a14bd201-764c-40a5-86b8-2928b2461232",
+      "tvl": 75107754,
+      "apy": 48.2754,
+      "volume_1d": 198677081.86543,
+      "history_30d_apy": -53.5824,
+      "score": 912.48,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 73.16,
+        "simulated_30d_return": 3.94,
+        "max_drawdown_daily": 0.07,
+        "greeks": {
+          "theta": 0.00132,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Sui",
+      "project": "cetus-clmm",
+      "pool": "USDC-ETH",
+      "pool_id": "09623b9b-e4f4-4081-8c70-cc8a7b2d7e06",
+      "tvl": 1718765,
+      "apy": 75.52992,
+      "volume_1d": 926640.42146,
+      "history_30d_apy": -454.47719,
+      "score": 826.71,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 99.28,
+        "simulated_30d_return": 6.08,
+        "max_drawdown_daily": 0.12,
+        "greeks": {
+          "theta": 0.00207,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "uniswap-v3",
+      "pool": "WETH-USDT",
+      "pool_id": "3a2f2faf-6423-4569-ad93-821c54cbe702",
+      "tvl": 7181887,
+      "apy": 49.53562,
+      "volume_1d": 97468281.30385,
+      "history_30d_apy": -12.60743,
+      "score": 815.1,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 78.53,
+        "simulated_30d_return": 4.04,
+        "max_drawdown_daily": 0.08,
+        "greeks": {
+          "theta": 0.00136,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "fluid-dex",
+      "pool": "USDC-ETH",
+      "pool_id": "da292ed1-aff5-44e0-8e23-333a1c61ee7f",
+      "tvl": 15132763,
+      "apy": 44.64976,
+      "volume_1d": 18511625.19405,
+      "history_30d_apy": -148.99896,
+      "score": 769.39,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 95.29,
+        "simulated_30d_return": 3.74,
+        "max_drawdown_daily": 0.08,
+        "greeks": {
+          "theta": 0.00122,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "uniswap-v3",
+      "pool": "WBTC-USDT",
+      "pool_id": "af3cd3a9-a9b8-483e-82c6-bf4fceb66584",
+      "tvl": 7450654,
+      "apy": 41.89014,
+      "volume_1d": 17101857.4594,
+      "history_30d_apy": -0.16611,
+      "score": 690.9,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 88.94,
+        "simulated_30d_return": 3.54,
+        "max_drawdown_daily": 0.07,
+        "greeks": {
+          "theta": 0.00115,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "fluid-dex",
+      "pool": "USDC-ETH",
+      "pool_id": "0beabf6c-581f-4eb9-9556-f9d5ba910185",
+      "tvl": 2365603,
+      "apy": 42.42122,
+      "volume_1d": 5498726.98175,
+      "history_30d_apy": -94.77191,
+      "score": 648.93,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 75.17,
+        "simulated_30d_return": 3.33,
+        "max_drawdown_daily": 0.05,
+        "greeks": {
+          "theta": 0.00116,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "pancakeswap-amm-v3",
+      "pool": "WETH-USDT",
+      "pool_id": "3603d576-a4d7-4317-9ae1-bf451b3e637a",
+      "tvl": 1339843,
+      "apy": 42.69246,
+      "volume_1d": 3134312.15879,
+      "history_30d_apy": -28.24097,
+      "score": 627.79,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 90.03,
+        "simulated_30d_return": 3.52,
+        "max_drawdown_daily": 0.07,
+        "greeks": {
+          "theta": 0.00117,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "uniswap-v3",
+      "pool": "USDC-WETH",
+      "pool_id": "49717ee2-9808-4288-b76d-e658195b7979",
+      "tvl": 35983282,
+      "apy": 30.9311,
+      "volume_1d": 10164405.68678,
+      "history_30d_apy": -164.68909,
+      "score": 560.92,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 99.07,
+        "simulated_30d_return": 2.61,
+        "max_drawdown_daily": 0.06,
+        "greeks": {
+          "theta": 0.00085,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "pancakeswap-amm-v3",
+      "pool": "WETH-USDC",
+      "pool_id": "d2cfd403-8760-41ef-aef8-c45e5e0a0508",
+      "tvl": 1287978,
+      "apy": 36.26258,
+      "volume_1d": 12795996.60571,
+      "history_30d_apy": -6.1537,
+      "score": 531.75,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 89.26,
+        "simulated_30d_return": 3.04,
+        "max_drawdown_daily": 0.06,
+        "greeks": {
+          "theta": 0.00099,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "uniswap-v3",
+      "pool": "WBTC-USDT",
+      "pool_id": "3dd2c646-c05a-4483-98f4-d7a924a6d6d3",
+      "tvl": 19121321,
+      "apy": 29.13002,
+      "volume_1d": 30520793.87595,
+      "history_30d_apy": -87.82293,
+      "score": 509.07,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 76.99,
+        "simulated_30d_return": 2.45,
+        "max_drawdown_daily": 0.04,
+        "greeks": {
+          "theta": 0.0008,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    },
+    {
+      "chain": "Ethereum",
+      "project": "uniswap-v3",
+      "pool": "USDC-WETH",
+      "pool_id": "8b3ed515-5e6f-449a-9b64-25113cda7a29",
+      "tvl": 3890094,
+      "apy": 31.91815,
+      "volume_1d": 34017706.10923,
+      "history_30d_apy": -20.9626,
+      "score": 504.81,
+      "type": "Volatile",
+      "is_leveraged": true,
+      "exposure_type": "multi",
+      "learning_note": "Adjusted by 1.50x (Success Rate: 100%)",
+      "backtest_metrics": {
+        "sharpe_ratio": 110.95,
+        "simulated_30d_return": 2.73,
+        "max_drawdown_daily": 0.06,
+        "greeks": {
+          "theta": 0.00087,
+          "vega": -0.2,
+          "gamma": -0.02,
+          "delta": "Neutral (0.0)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "poolMetrics": {
+    "volumePerDay": 30207595.700174406,
+    "feesPerDay": 15103.797850087207
+  },
+  "projections": [
+    {
+      "liquidity": 10000,
+      "poolShare": 0.5268457180406636,
+      "dailyFees": 7957.371223470225,
+      "monthlyFees": 238721.13670410676,
+      "apy": 29044.404965666326
+    },
+    {
+      "liquidity": 50000,
+      "poolShare": 2.6342285902033176,
+      "dailyFees": 39786.85611735112,
+      "monthlyFees": 1193605.6835205336,
+      "apy": 29044.404965666316
+    },
+    {
+      "liquidity": 100000,
+      "poolShare": 5.268457180406635,
+      "dailyFees": 79573.71223470224,
+      "monthlyFees": 2387211.367041067,
+      "apy": 29044.404965666316
+    },
+    {
+      "liquidity": 500000,
+      "poolShare": 26.34228590203318,
+      "dailyFees": 397868.56117351126,
+      "monthlyFees": 11936056.835205337,
+      "apy": 29044.404965666326
+    }
+  ],
+  "impermanentLoss": [
+    {
+      "priceChange": 0.05,
+      "ilPercent": 0.029748624784387
+    },
+    {
+      "priceChange": 0.1,
+      "ilPercent": 0.11344303141413992
+    },
+    {
+      "priceChange": 0.2,
+      "ilPercent": 0.4140804536061804
+    },
+    {
+      "priceChange": 0.5,
+      "ilPercent": 2.0204102886728803
+    }
+  ]
+}

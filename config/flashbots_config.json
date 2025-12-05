@@ -1,0 +1,24 @@
+{
+    "flashbots": {
+        "enabled": true,
+        "network": "arbitrum",
+        "flashbotsRpcUrl": "https://rpc.flashbots.net",
+        "fallbackRpcUrl": "https://arb1.arbitrum.io/rpc",
+        "minTransactionValue": 10000,
+        "minRiskLevel": 60
+    },
+    "timeboost": {
+        "enabled": false,
+        "auctionContract": "0x0000000000000000000000000000000000000000",
+        "expressLaneRpc": "https://timeboost.arbitrum.io",
+        "maxBidAmount": 0.01,
+        "minExpectedProfit": 100,
+        "auctionRoundDuration": 60
+    },
+    "protection": {
+        "mode": "DEFENSIVE",
+        "useFlashbotsForHighValue": true,
+        "useTimeboostForArbitrage": false,
+        "autoSelectBestRoute": true
+    }
+}

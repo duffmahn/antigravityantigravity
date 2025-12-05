@@ -1,0 +1,9 @@
+{
+  "status": "running",
+  "strategy": "pure_market_making",
+  "startTime": 1764804648680,
+  "watchedAddresses": [
+    "0xeeda1b827e47ce5994713a305e699e9f812de44a",
+    "0x86529404440ae8223997bf3e3f0185d7680fb38b"
+  ]
+}

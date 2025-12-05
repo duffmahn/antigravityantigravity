@@ -1,0 +1,15 @@
+# Antigravity Python Dependencies
+
+# Data analysis and numerical computing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Statistical analysis
+scipy>=1.10.0
+simple-statistics>=0.1.0
+
+# Backtesting and trading
+# Note: Most backtesting is done in-house
+
+# Optional: If using external APIs for market data
+# requests>=2.31.0

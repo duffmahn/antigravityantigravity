@@ -1,0 +1,500 @@
+{
+  "timestamp": "2025-12-03T22:59:16.393Z",
+  "summary": {
+    "total_hacks_tracked": 436,
+    "recent_hacks_30d": 8,
+    "protocols_monitored": 50
+  },
+  "recent_exploits": [
+    {
+      "date": "2025-11-11",
+      "protocol": "Impermax V3",
+      "chain": [
+        "Base"
+      ],
+      "classification": "Protocol Logic",
+      "technique": "Zero-Rate Hack",
+      "amountLost": 380000
+    },
+    {
+      "date": "2025-11-07",
+      "protocol": "DIMO",
+      "chain": [
+        "Ethereum"
+      ],
+      "classification": "Protocol Logic",
+      "technique": "Private Key Compromised",
+      "amountLost": 40000
+    },
+    {
+      "date": "2025-11-30",
+      "protocol": "Yearn Ether",
+      "chain": [
+        "Ethereum"
+      ],
+      "classification": "Protocol Logic",
+      "technique": "yETH stablepool Exploit",
+      "amountLost": 9000000
+    },
+    {
+      "date": "2025-11-23",
+      "protocol": "Port3 Network",
+      "chain": [
+        "BSC"
+      ],
+      "classification": "Protocol Logic",
+      "technique": "Infinite Mint and Dump",
+      "amountLost": 166000
+    },
+    {
+      "date": "2025-11-26",
+      "protocol": "Upbit",
+      "chain": [
+        "Solana"
+      ],
+      "classification": "Infrastructure",
+      "technique": "Private Key Compromised",
+      "amountLost": 36000000
+    },
+    {
+      "date": "2025-11-22",
+      "protocol": "Raga Finance",
+      "chain": [
+        "Hyperliquid L1"
+      ],
+      "classification": "Infrastructure",
+      "technique": "HyperEVM Delta Neutral Exploit",
+      "amountLost": 18500
+    },
+    {
+      "date": "2025-11-04",
+      "protocol": "Moonwell Lending",
+      "chain": [
+        "Base",
+        "Optimism"
+      ],
+      "classification": "Protocol Logic",
+      "technique": "Oracle Price Feed Manipulation",
+      "amountLost": 1000000
+    },
+    {
+      "date": "2025-11-20",
+      "protocol": "GANA Payment",
+      "chain": [
+        "BSC"
+      ],
+      "classification": "Infrastructure",
+      "technique": "Private Key Compromised",
+      "amountLost": 3100000
+    }
+  ],
+  "protocol_audits": [
+    {
+      "name": "Binance CEX",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Aave V3",
+      "symbol": "AAVE",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://aave.com/security"
+      ]
+    },
+    {
+      "name": "Lido",
+      "symbol": "LDO",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/lidofinance/audits"
+      ]
+    },
+    {
+      "name": "OKX",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Bitfinex",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Bybit",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Robinhood",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "EigenLayer",
+      "symbol": "EIGEN",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.eigenlayer.xyz/security/audits"
+      ]
+    },
+    {
+      "name": "WBTC",
+      "symbol": "-",
+      "chain": "Bitcoin",
+      "audits": "2",
+      "audit_links": [
+        "https://wbtc.network/dashboard/audit"
+      ]
+    },
+    {
+      "name": "Binance staked ETH",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/peckshield/publications/blob/master/audit_reports/PeckShield-Audit-Report-wBETH-v1.0.pdf"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "ether.fi Stake",
+      "symbol": "ETHFI",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Bitget",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Ethena USDe",
+      "symbol": "ENA",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://ethena-labs.gitbook.io/ethena-labs/resources/audits#quantstamp-audit-on-v2-of-contracts"
+      ]
+    },
+    {
+      "name": "Gate",
+      "symbol": "GT",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Coinbase Bridge",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Sky Lending",
+      "symbol": "SKY",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://security.makerdao.com/"
+      ]
+    },
+    {
+      "name": "HTX",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Binance Bitcoin",
+      "symbol": "-",
+      "chain": "Bitcoin",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Morpho V1",
+      "symbol": "MORPHO",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.morpho.org/morpho-blue/concepts/security/audits/"
+      ]
+    },
+    {
+      "name": "Babylon Protocol",
+      "symbol": "BABY",
+      "chain": "Bitcoin",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "MEXC",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Arbitrum Bridge",
+      "symbol": "ARB",
+      "chain": "Ethereum",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Deribit",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Hyperliquid Bridge",
+      "symbol": "HYPE",
+      "chain": "Arbitrum",
+      "audits": "2",
+      "audit_links": [
+        "https://hyperliquid.gitbook.io/hyperliquid-docs/audits"
+      ]
+    },
+    {
+      "name": "KuCoin",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "JustLend",
+      "symbol": "JST",
+      "chain": "Tron",
+      "audits": "2",
+      "audit_links": [
+        "https://www.justlend.link/docs/justlend_audit_en.pdf"
+      ]
+    },
+    {
+      "name": "USDT0",
+      "symbol": "-",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/Everdawn-Labs/usdt0-audit-reports/blob/main/Guardian/2025-01-14_USDT0.pdf",
+        "https://github.com/Everdawn-Labs/usdt0-audit-reports/blob/main/ChainSecurity/ChainSecurity_USDT0_audit.pdf",
+        "https://github.com/Everdawn-Labs/usdt0-audit-reports/blob/main/Paladin/20250110_Paladin_Everdawn_Final_Report.pdf"
+      ]
+    },
+    {
+      "name": "Pendle",
+      "symbol": "PENDLE",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/pendle-finance/pendle-core-v2-public/tree/main/audits"
+      ]
+    },
+    {
+      "name": "Base Bridge",
+      "symbol": "-",
+      "chain": "Ethereum",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "SparkLend",
+      "symbol": "SPK",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://devs.spark.fi/security/security-and-audits"
+      ]
+    },
+    {
+      "name": "JustCryptos",
+      "symbol": "JST",
+      "chain": "Tron",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Crypto-com",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Maple",
+      "symbol": "SYRUP",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/maple-labs/maple-core#audit-reports"
+      ]
+    },
+    {
+      "name": "Bitmex",
+      "symbol": "BMEX",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Kamino Lend",
+      "symbol": "KMNO",
+      "chain": "Solana",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/hubbleprotocol/kamino-audits"
+      ]
+    },
+    {
+      "name": "Spark Liquidity Layer",
+      "symbol": "SPK",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.spark.fi/dev/security/security-and-audits#spark-liquidity-layer"
+      ]
+    },
+    {
+      "name": "Uniswap V3",
+      "symbol": "UNI",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/Uniswap/uniswap-v3-core/tree/main/audits",
+        "https://github.com/Uniswap/uniswap-v3-periphery/tree/main/audits",
+        "https://github.com/ConsenSys/Uniswap-audit-report-2018-12"
+      ]
+    },
+    {
+      "name": "Polygon Bridge & Staking",
+      "symbol": "POL",
+      "chain": "Polygon",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Tether Gold",
+      "symbol": "XAUt",
+      "chain": "Ethereum",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "PancakeSwap AMM",
+      "symbol": "CAKE",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.pancakeswap.finance/#is-it-safe"
+      ]
+    },
+    {
+      "name": "Curve DEX",
+      "symbol": "CRV",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.curve.finance/references/audits/"
+      ]
+    },
+    {
+      "name": "Falcon Finance",
+      "symbol": "-",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://docs.falcon.finance/resources/audits#smart-contract-audits"
+      ]
+    },
+    {
+      "name": "TriggerX",
+      "symbol": "-",
+      "chain": "Ethereum",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Jito Liquid Staking",
+      "symbol": "JTO",
+      "chain": "Solana",
+      "audits": "2",
+      "audit_links": [
+        "https://spl.solana.com/stake-pool#security-audits",
+        "https://2926710696-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Ffrb9MGTK6eZJlEQJyylq%2Fuploads%2F1jfEDpGcd5YlnHusbKYO%2FNeodymeJito.pdf"
+      ]
+    },
+    {
+      "name": "Veda",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "2",
+      "audit_links": [
+        "https://github.com/Se7en-Seas/boring-vault/tree/main/audit",
+        "https://0xmacro.com/library/audits/sevenSeas-1.html",
+        "https://0xmacro.com/library/audits/sevenSeas-2.html",
+        "https://0xmacro.com/library/audits/sevenSeas-3.html"
+      ]
+    },
+    {
+      "name": "Bitstamp",
+      "symbol": "-",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Obol",
+      "symbol": "OBOL",
+      "chain": "Ethereum",
+      "audits": "0",
+      "audit_links": []
+    },
+    {
+      "name": "Rocket Pool",
+      "symbol": "RPL",
+      "chain": "Ethereum",
+      "audits": "2",
+      "audit_links": [
+        "https://rocketpool.net/files/sigma-prime-audit.pdf",
+        "https://consensys.net/diligence/audits/2021/04/rocketpool",
+        "https://github.com/trailofbits/publications/blob/master/reviews/RocketPool.pdf",
+        "https://immunefi.com/bounty/rocketpool"
+      ]
+    },
+    {
+      "name": "Spark Savings",
+      "symbol": "SPK",
+      "chain": "Multi-Chain",
+      "audits": "0",
+      "audit_links": []
+    }
+  ]
+}

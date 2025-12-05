@@ -1,0 +1,358 @@
+[
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3219.1,
+    "market_summary": {
+      "eth_price": 3219.1
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3215.72,
+    "market_summary": {
+      "eth_price": 3215.72
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3212.1,
+    "market_summary": {
+      "eth_price": 3212.1
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3213.56,
+    "market_summary": {
+      "eth_price": 3213.56
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3217.48,
+    "market_summary": {
+      "eth_price": 3217.48
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3213.77,
+    "market_summary": {
+      "eth_price": 3213.77
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3212.64,
+    "market_summary": {
+      "eth_price": 3212.64
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3211.91,
+    "market_summary": {
+      "eth_price": 3211.91
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3211.15,
+    "market_summary": {
+      "eth_price": 3211.15
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3211.15,
+    "market_summary": {
+      "eth_price": 3211.15
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3210.72,
+    "market_summary": {
+      "eth_price": 3210.72
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3203.86,
+    "market_summary": {
+      "eth_price": 3203.86
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3203.34,
+    "market_summary": {
+      "eth_price": 3203.34
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3201.76,
+    "market_summary": {
+      "eth_price": 3201.76
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3201.76,
+    "market_summary": {
+      "eth_price": 3201.76
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3202.14,
+    "market_summary": {
+      "eth_price": 3202.14
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3202.14,
+    "market_summary": {
+      "eth_price": 3202.14
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3199.75,
+    "market_summary": {
+      "eth_price": 3199.75
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3199.89,
+    "market_summary": {
+      "eth_price": 3199.89
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3202.3,
+    "market_summary": {
+      "eth_price": 3202.3
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3198.31,
+    "market_summary": {
+      "eth_price": 3198.31
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3197.98,
+    "market_summary": {
+      "eth_price": 3197.98
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3197.85,
+    "market_summary": {
+      "eth_price": 3197.85
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3197.9,
+    "market_summary": {
+      "eth_price": 3197.9
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3197.6,
+    "market_summary": {
+      "eth_price": 3197.6
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3198.18,
+    "market_summary": {
+      "eth_price": 3198.18
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3198.15,
+    "market_summary": {
+      "eth_price": 3198.15
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3196.49,
+    "market_summary": {
+      "eth_price": 3196.49
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3194.14,
+    "market_summary": {
+      "eth_price": 3194.14
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3194.14,
+    "market_summary": {
+      "eth_price": 3194.14
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3183.12,
+    "market_summary": {
+      "eth_price": 3183.12
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3181.22,
+    "market_summary": {
+      "eth_price": 3181.22
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3181.22,
+    "market_summary": {
+      "eth_price": 3181.22
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3184.55,
+    "market_summary": {
+      "eth_price": 3184.55
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3184.53,
+    "market_summary": {
+      "eth_price": 3184.53
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3185.12,
+    "market_summary": {
+      "eth_price": 3185.12
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3183.35,
+    "market_summary": {
+      "eth_price": 3183.35
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3184.08,
+    "market_summary": {
+      "eth_price": 3184.08
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3184.42,
+    "market_summary": {
+      "eth_price": 3184.42
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3179.65,
+    "market_summary": {
+      "eth_price": 3179.65
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3179.56,
+    "market_summary": {
+      "eth_price": 3179.56
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3179.31,
+    "market_summary": {
+      "eth_price": 3179.31
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3177.13,
+    "market_summary": {
+      "eth_price": 3177.13
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3177.13,
+    "market_summary": {
+      "eth_price": 3177.13
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3177.13,
+    "market_summary": {
+      "eth_price": 3177.13
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3179.28,
+    "market_summary": {
+      "eth_price": 3179.28
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3182.12,
+    "market_summary": {
+      "eth_price": 3182.12
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3183.99,
+    "market_summary": {
+      "eth_price": 3183.99
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3183.7,
+    "market_summary": {
+      "eth_price": 3183.7
+    }
+  },
+  {
+    "timestamp": "2025-12-04T19:03:26.776Z",
+    "eth_price": 3182.28,
+    "market_summary": {
+      "eth_price": 3182.28
+    }
+  },
+  {
+    "timestamp": "2025-12-05T01:17:35.378Z",
+    "eth_price": 3153.208463222081,
+    "top_tvl_protocol": "Binance CEX",
+    "total_protocols": 6771
+  }
+]

@@ -1,0 +1,150 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Antigravity Default Configuration",
+    "type": "object",
+    "required": [
+        "app",
+        "trading",
+        "risk",
+        "resources"
+    ],
+    "properties": {
+        "app": {
+            "type": "object",
+            "required": [
+                "name",
+                "version",
+                "mode",
+                "defaultChain"
+            ],
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "version": {
+                    "type": "string",
+                    "pattern": "^\\d+\\.\\d+\\.\\d+$"
+                },
+                "mode": {
+                    "type": "string",
+                    "enum": [
+                        "testnet",
+                        "mainnet",
+                        "development"
+                    ]
+                },
+                "defaultChain": {
+                    "type": "string"
+                }
+            }
+        },
+        "trading": {
+            "type": "object",
+            "properties": {
+                "startCapital": {
+                    "type": "number",
+                    "minimum": 0
+                },
+                "compoundThreshold": {
+                    "type": "number",
+                    "minimum": 0
+                },
+                "rebalanceThreshold": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "maxSlippage": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "gasBuffer": {
+                    "type": "number",
+                    "minimum": 1
+                }
+            }
+        },
+        "risk": {
+            "type": "object",
+            "properties": {
+                "maxPositionSize": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "stopLossPercent": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "maxDailyLoss": {
+                    "type": "number",
+                    "minimum": 0
+                },
+                "pauseOnHighVolatility": {
+                    "type": "boolean"
+                },
+                "volatilityThreshold": {
+                    "type": "number",
+                    "minimum": 0
+                }
+            }
+        },
+        "resources": {
+            "type": "object",
+            "properties": {
+                "maxWorkers": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 64
+                },
+                "populationSize": {
+                    "type": "integer",
+                    "minimum": 1
+                },
+                "maxMemoryMB": {
+                    "type": "integer",
+                    "minimum": 512
+                },
+                "maxLoadAverage": {
+                    "type": "number",
+                    "minimum": 0
+                }
+            }
+        },
+        "mev": {
+            "type": "object",
+            "properties": {
+                "flashbots": {
+                    "type": "object",
+                    "properties": {
+                        "enabled": {
+                            "type": "boolean"
+                        },
+                        "network": {
+                            "type": "string"
+                        },
+                        "rpcUrl": {
+                            "type": "string",
+                            "format": "uri"
+                        },
+                        "fallbackRpcUrl": {
+                            "type": "string",
+                            "format": "uri"
+                        },
+                        "minTransactionValue": {
+                            "type": "number",
+                            "minimum": 0
+                        },
+                        "minRiskLevel": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 100
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

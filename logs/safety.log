@@ -1,0 +1,35 @@
+🛡️  Safe Resource Monitor Started
+   Max Load: 22 (of 24 cores)
+   Max Memory: 85%
+   Check interval: 30s
+
+📊 10:40:26 Load: 20 | Mem: 79% | Processes: 28
+⚠️  10:44:56 THROTTLING: High load: 24 (max: 22)
+✅ 10:45:26 THROTTLE RELEASED - Resources normal
+📊 10:45:27 Load: 22 | Mem: 83% | Processes: 28
+⚠️  10:49:57 THROTTLING:  High memory: 86% (max: 85%)
+✅ 10:50:27 THROTTLE RELEASED - Resources normal
+📊 10:50:27 Load: 20 | Mem: 81% | Processes: 28
+⚠️  10:50:57 THROTTLING:  High memory: 86% (max: 85%)
+✅ 10:51:27 THROTTLE RELEASED - Resources normal
+⚠️  10:52:27 THROTTLING:  High memory: 88% (max: 85%)
+✅ 10:53:27 THROTTLE RELEASED - Resources normal
+📊 10:55:28 Load: 21 | Mem: 71% | Processes: 28
+⚠️  10:55:58 THROTTLING: High load: 23 (max: 22)
+✅ 10:56:28 THROTTLE RELEASED - Resources normal
+📊 11:00:28 Load: 15 | Mem: 69% | Processes: 28
+📊 11:05:29 Load: 17 | Mem: 74% | Processes: 30
+📊 11:10:29 Load: 6 | Mem: 36% | Processes: 18
+📊 11:15:00 Load: 2 | Mem: 36% | Processes: 18
+📊 11:20:00 Load: 2 | Mem: 37% | Processes: 18
+📊 11:25:01 Load: 1 | Mem: 37% | Processes: 18
+📊 11:30:01 Load: 2 | Mem: 38% | Processes: 18
+📊 11:35:02 Load: 1 | Mem: 32% | Processes: 18
+📊 11:40:02 Load: 2 | Mem: 33% | Processes: 18
+📊 11:45:03 Load: 3 | Mem: 33% | Processes: 18
+📊 11:50:03 Load: 2 | Mem: 33% | Processes: 18
+📊 11:55:04 Load: 1 | Mem: 31% | Processes: 18
+📊 12:00:04 Load: 2 | Mem: 34% | Processes: 18
+📊 12:05:04 Load: 2 | Mem: 34% | Processes: 18
+📊 12:10:05 Load: 2 | Mem: 34% | Processes: 18
+📊 12:15:05 Load: 1 | Mem: 33% | Processes: 18

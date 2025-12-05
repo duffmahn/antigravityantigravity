@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  arbitrum:
+    image: offchainlabs/nitro-node:v3.9.3-8bc5554
+    container_name: arbitrum-node
+    restart: always
+    stop_grace_period: 30s
+    ports:
+      - "8547:8547" # RPC
+      - "8548:8548" # WebSocket
+    volumes:
+      - ./arbitrum-data:/home/user/.arbitrum
+    command:
+      - --parent-chain.connection.url=https://eth-mainnet.alchemyapi.io/v2/${ALCHEMY_KEY} # L1 RPC (Required)
+      - --chain.id=42161 # Arbitrum One
+      - --http.api=net,web3,eth,debug
+      - --http.corsdomain=*
+      - --http.addr=0.0.0.0
+      - --http.vhosts=*
+    environment:
+      - ALCHEMY_KEY=${ALCHEMY_KEY}
+
+# Note: You need an L1 Ethereum RPC URL (Alchemy/Infura) for the Arbitrum node to sync.
+# Replace ${ALCHEMY_KEY} in .env with your key.

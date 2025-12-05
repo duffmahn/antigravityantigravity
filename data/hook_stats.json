@@ -1,0 +1,26 @@
+{
+  "timestamp": 1733411978000,
+  "volatility": {
+    "regime": "NORMAL",
+    "longTerm": "2.45%",
+    "measurementCount": 42
+  },
+  "accounting": {
+    "cumulativePnL": "1054.26",
+    "totalSwaps": 12,
+    "avgPnLPerSwap": "87.86",
+    "avgSlippageError": "0.12%",
+    "avgFeeEstimationError": "0.03",
+    "totalGasCost": 5.42
+  },
+  "mev": {
+    "protectedSwaps": 7,
+    "protectionRate": "58%",
+    "blockedAttacks": 2
+  },
+  "dynamicFee": {
+    "currentFeePct": "0.10%",
+    "totalFeeChanges": 3,
+    "avgFeePct": "0.08%"
+  }
+}

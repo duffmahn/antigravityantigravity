@@ -1,0 +1,8 @@
+{
+    "baseWidth": 0.10,
+    "compoundThreshold": 5.0,
+    "rebalanceThreshold": 0.05,
+    "biasFactor": 1.0,
+    "volatilityMultiplier": 1.0,
+    "trendFollow": true
+}

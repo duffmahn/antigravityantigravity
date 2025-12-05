@@ -1,0 +1,7212 @@
+[
+  {
+    "timestamp": "2025-11-04T14:00:00",
+    "eth_price": 3229.31,
+    "btc_price": 100488.29,
+    "eth_btc_ratio": 0.03213618223576101,
+    "market_summary": {
+      "eth_price": 3229.31,
+      "btc_price": 100488.29
+    }
+  },
+  {
+    "timestamp": "2025-11-04T15:00:00",
+    "eth_price": 3211.94,
+    "btc_price": 100724.07,
+    "eth_btc_ratio": 0.03188850490255209,
+    "market_summary": {
+      "eth_price": 3211.94,
+      "btc_price": 100724.07
+    }
+  },
+  {
+    "timestamp": "2025-11-04T16:00:00",
+    "eth_price": 3213.27,
+    "btc_price": 100271.36,
+    "eth_btc_ratio": 0.032045740678095916,
+    "market_summary": {
+      "eth_price": 3213.27,
+      "btc_price": 100271.36
+    }
+  },
+  {
+    "timestamp": "2025-11-04T17:00:00",
+    "eth_price": 3246.4,
+    "btc_price": 101274.45,
+    "eth_btc_ratio": 0.032055469074381546,
+    "market_summary": {
+      "eth_price": 3246.4,
+      "btc_price": 101274.45
+    }
+  },
+  {
+    "timestamp": "2025-11-04T18:00:00",
+    "eth_price": 3286.89,
+    "btc_price": 101493.23,
+    "eth_btc_ratio": 0.03238531279376959,
+    "market_summary": {
+      "eth_price": 3286.89,
+      "btc_price": 101493.23
+    }
+  },
+  {
+    "timestamp": "2025-11-04T19:00:00",
+    "eth_price": 3240.09,
+    "btc_price": 100566.28,
+    "eth_btc_ratio": 0.032218453342412585,
+    "market_summary": {
+      "eth_price": 3240.09,
+      "btc_price": 100566.28
+    }
+  },
+  {
+    "timestamp": "2025-11-04T20:00:00",
+    "eth_price": 3243.78,
+    "btc_price": 100742.94,
+    "eth_btc_ratio": 0.03219858384121011,
+    "market_summary": {
+      "eth_price": 3243.78,
+      "btc_price": 100742.94
+    }
+  },
+  {
+    "timestamp": "2025-11-04T21:00:00",
+    "eth_price": 3325.26,
+    "btc_price": 101684.78,
+    "eth_btc_ratio": 0.03270164915536032,
+    "market_summary": {
+      "eth_price": 3325.26,
+      "btc_price": 101684.78
+    }
+  },
+  {
+    "timestamp": "2025-11-04T22:00:00",
+    "eth_price": 3334.62,
+    "btc_price": 102147.74,
+    "eth_btc_ratio": 0.03264506879936844,
+    "market_summary": {
+      "eth_price": 3334.62,
+      "btc_price": 102147.74
+    }
+  },
+  {
+    "timestamp": "2025-11-04T23:00:00",
+    "eth_price": 3329.27,
+    "btc_price": 101998.49,
+    "eth_btc_ratio": 0.032640385166486284,
+    "market_summary": {
+      "eth_price": 3329.27,
+      "btc_price": 101998.49
+    }
+  },
+  {
+    "timestamp": "2025-11-05T00:00:00",
+    "eth_price": 3326.37,
+    "btc_price": 101824.07,
+    "eth_btc_ratio": 0.03266781616566691,
+    "market_summary": {
+      "eth_price": 3326.37,
+      "btc_price": 101824.07
+    }
+  },
+  {
+    "timestamp": "2025-11-05T01:00:00",
+    "eth_price": 3337.36,
+    "btc_price": 102128.03,
+    "eth_btc_ratio": 0.03267819814011883,
+    "market_summary": {
+      "eth_price": 3337.36,
+      "btc_price": 102128.03
+    }
+  },
+  {
+    "timestamp": "2025-11-05T02:00:00",
+    "eth_price": 3331.73,
+    "btc_price": 102017.94,
+    "eth_btc_ratio": 0.03265827559348875,
+    "market_summary": {
+      "eth_price": 3331.73,
+      "btc_price": 102017.94
+    }
+  },
+  {
+    "timestamp": "2025-11-05T03:00:00",
+    "eth_price": 3301.2,
+    "btc_price": 101718.56,
+    "eth_btc_ratio": 0.03245425416954389,
+    "market_summary": {
+      "eth_price": 3301.2,
+      "btc_price": 101718.56
+    }
+  },
+  {
+    "timestamp": "2025-11-05T04:00:00",
+    "eth_price": 3307.88,
+    "btc_price": 101996.88,
+    "eth_btc_ratio": 0.032431188091243575,
+    "market_summary": {
+      "eth_price": 3307.88,
+      "btc_price": 101996.88
+    }
+  },
+  {
+    "timestamp": "2025-11-05T05:00:00",
+    "eth_price": 3277.06,
+    "btc_price": 101405.22,
+    "eth_btc_ratio": 0.03231648232704391,
+    "market_summary": {
+      "eth_price": 3277.06,
+      "btc_price": 101405.22
+    }
+  },
+  {
+    "timestamp": "2025-11-05T06:00:00",
+    "eth_price": 3323.14,
+    "btc_price": 102074.4,
+    "eth_btc_ratio": 0.032556057150470635,
+    "market_summary": {
+      "eth_price": 3323.14,
+      "btc_price": 102074.4
+    }
+  },
+  {
+    "timestamp": "2025-11-05T07:00:00",
+    "eth_price": 3345.18,
+    "btc_price": 102674.82,
+    "eth_btc_ratio": 0.032580334691602084,
+    "market_summary": {
+      "eth_price": 3345.18,
+      "btc_price": 102674.82
+    }
+  },
+  {
+    "timestamp": "2025-11-05T08:00:00",
+    "eth_price": 3360.45,
+    "btc_price": 102990.03,
+    "eth_btc_ratio": 0.032628886504839354,
+    "market_summary": {
+      "eth_price": 3360.45,
+      "btc_price": 102990.03
+    }
+  },
+  {
+    "timestamp": "2025-11-05T09:00:00",
+    "eth_price": 3348.08,
+    "btc_price": 103206.23,
+    "eth_btc_ratio": 0.03244067727306772,
+    "market_summary": {
+      "eth_price": 3348.08,
+      "btc_price": 103206.23
+    }
+  },
+  {
+    "timestamp": "2025-11-05T10:00:00",
+    "eth_price": 3398.01,
+    "btc_price": 103730.23,
+    "eth_btc_ratio": 0.03275814581728008,
+    "market_summary": {
+      "eth_price": 3398.01,
+      "btc_price": 103730.23
+    }
+  },
+  {
+    "timestamp": "2025-11-05T11:00:00",
+    "eth_price": 3437.43,
+    "btc_price": 103933.99,
+    "eth_btc_ratio": 0.033073203482325654,
+    "market_summary": {
+      "eth_price": 3437.43,
+      "btc_price": 103933.99
+    }
+  },
+  {
+    "timestamp": "2025-11-05T12:00:00",
+    "eth_price": 3435.9,
+    "btc_price": 103917.75,
+    "eth_btc_ratio": 0.03306364889540045,
+    "market_summary": {
+      "eth_price": 3435.9,
+      "btc_price": 103917.75
+    }
+  },
+  {
+    "timestamp": "2025-11-05T13:00:00",
+    "eth_price": 3462.17,
+    "btc_price": 104363.24,
+    "eth_btc_ratio": 0.033174228780172024,
+    "market_summary": {
+      "eth_price": 3462.17,
+      "btc_price": 104363.24
+    }
+  },
+  {
+    "timestamp": "2025-11-05T14:00:00",
+    "eth_price": 3455.44,
+    "btc_price": 104026.38,
+    "eth_btc_ratio": 0.03321695900597522,
+    "market_summary": {
+      "eth_price": 3455.44,
+      "btc_price": 104026.38
+    }
+  },
+  {
+    "timestamp": "2025-11-05T15:00:00",
+    "eth_price": 3451.03,
+    "btc_price": 103852.13,
+    "eth_btc_ratio": 0.03323022840263363,
+    "market_summary": {
+      "eth_price": 3451.03,
+      "btc_price": 103852.13
+    }
+  },
+  {
+    "timestamp": "2025-11-05T16:00:00",
+    "eth_price": 3441.99,
+    "btc_price": 103672.61,
+    "eth_btc_ratio": 0.0332005724559264,
+    "market_summary": {
+      "eth_price": 3441.99,
+      "btc_price": 103672.61
+    }
+  },
+  {
+    "timestamp": "2025-11-05T17:00:00",
+    "eth_price": 3424.42,
+    "btc_price": 103717.13,
+    "eth_btc_ratio": 0.033016918227490484,
+    "market_summary": {
+      "eth_price": 3424.42,
+      "btc_price": 103717.13
+    }
+  },
+  {
+    "timestamp": "2025-11-05T18:00:00",
+    "eth_price": 3424.12,
+    "btc_price": 103893.5,
+    "eth_btc_ratio": 0.03295798100939905,
+    "market_summary": {
+      "eth_price": 3424.12,
+      "btc_price": 103893.5
+    }
+  },
+  {
+    "timestamp": "2025-11-05T19:00:00",
+    "eth_price": 3406.96,
+    "btc_price": 103679.64,
+    "eth_btc_ratio": 0.03286045360497008,
+    "market_summary": {
+      "eth_price": 3406.96,
+      "btc_price": 103679.64
+    }
+  },
+  {
+    "timestamp": "2025-11-05T20:00:00",
+    "eth_price": 3405.38,
+    "btc_price": 103370.77,
+    "eth_btc_ratio": 0.032943355263775245,
+    "market_summary": {
+      "eth_price": 3405.38,
+      "btc_price": 103370.77
+    }
+  },
+  {
+    "timestamp": "2025-11-05T21:00:00",
+    "eth_price": 3422.25,
+    "btc_price": 103335.4,
+    "eth_btc_ratio": 0.03311788602937619,
+    "market_summary": {
+      "eth_price": 3422.25,
+      "btc_price": 103335.4
+    }
+  },
+  {
+    "timestamp": "2025-11-05T22:00:00",
+    "eth_price": 3432.82,
+    "btc_price": 103649.5,
+    "eth_btc_ratio": 0.033119503712029486,
+    "market_summary": {
+      "eth_price": 3432.82,
+      "btc_price": 103649.5
+    }
+  },
+  {
+    "timestamp": "2025-11-05T23:00:00",
+    "eth_price": 3453.05,
+    "btc_price": 104046.56,
+    "eth_btc_ratio": 0.033187546037081864,
+    "market_summary": {
+      "eth_price": 3453.05,
+      "btc_price": 104046.56
+    }
+  },
+  {
+    "timestamp": "2025-11-06T00:00:00",
+    "eth_price": 3388.1,
+    "btc_price": 103152.75,
+    "eth_btc_ratio": 0.032845464614370434,
+    "market_summary": {
+      "eth_price": 3388.1,
+      "btc_price": 103152.75
+    }
+  },
+  {
+    "timestamp": "2025-11-06T01:00:00",
+    "eth_price": 3384.77,
+    "btc_price": 103320.78,
+    "eth_btc_ratio": 0.03275981849924091,
+    "market_summary": {
+      "eth_price": 3384.77,
+      "btc_price": 103320.78
+    }
+  },
+  {
+    "timestamp": "2025-11-06T02:00:00",
+    "eth_price": 3380.29,
+    "btc_price": 103200.16,
+    "eth_btc_ratio": 0.0327546972795391,
+    "market_summary": {
+      "eth_price": 3380.29,
+      "btc_price": 103200.16
+    }
+  },
+  {
+    "timestamp": "2025-11-06T03:00:00",
+    "eth_price": 3385.1,
+    "btc_price": 103206.55,
+    "eth_btc_ratio": 0.032799274852225946,
+    "market_summary": {
+      "eth_price": 3385.1,
+      "btc_price": 103206.55
+    }
+  },
+  {
+    "timestamp": "2025-11-06T04:00:00",
+    "eth_price": 3383.09,
+    "btc_price": 102830.56,
+    "eth_btc_ratio": 0.032899655510968726,
+    "market_summary": {
+      "eth_price": 3383.09,
+      "btc_price": 102830.56
+    }
+  },
+  {
+    "timestamp": "2025-11-06T05:00:00",
+    "eth_price": 3393.35,
+    "btc_price": 103127,
+    "eth_btc_ratio": 0.03290457397189873,
+    "market_summary": {
+      "eth_price": 3393.35,
+      "btc_price": 103127
+    }
+  },
+  {
+    "timestamp": "2025-11-06T06:00:00",
+    "eth_price": 3399.3,
+    "btc_price": 103216.93,
+    "eth_btc_ratio": 0.03293355072661045,
+    "market_summary": {
+      "eth_price": 3399.3,
+      "btc_price": 103216.93
+    }
+  },
+  {
+    "timestamp": "2025-11-06T07:00:00",
+    "eth_price": 3349.14,
+    "btc_price": 102543.19,
+    "eth_btc_ratio": 0.03266077445025847,
+    "market_summary": {
+      "eth_price": 3349.14,
+      "btc_price": 102543.19
+    }
+  },
+  {
+    "timestamp": "2025-11-06T08:00:00",
+    "eth_price": 3390.33,
+    "btc_price": 103289.48,
+    "eth_btc_ratio": 0.032823575063017064,
+    "market_summary": {
+      "eth_price": 3390.33,
+      "btc_price": 103289.48
+    }
+  },
+  {
+    "timestamp": "2025-11-06T09:00:00",
+    "eth_price": 3327.75,
+    "btc_price": 102092.3,
+    "eth_btc_ratio": 0.0325955042642785,
+    "market_summary": {
+      "eth_price": 3327.75,
+      "btc_price": 102092.3
+    }
+  },
+  {
+    "timestamp": "2025-11-06T10:00:00",
+    "eth_price": 3299.44,
+    "btc_price": 101978.85,
+    "eth_btc_ratio": 0.03235415971056743,
+    "market_summary": {
+      "eth_price": 3299.44,
+      "btc_price": 101978.85
+    }
+  },
+  {
+    "timestamp": "2025-11-06T11:00:00",
+    "eth_price": 3275.36,
+    "btc_price": 100811.51,
+    "eth_btc_ratio": 0.03248994088075856,
+    "market_summary": {
+      "eth_price": 3275.36,
+      "btc_price": 100811.51
+    }
+  },
+  {
+    "timestamp": "2025-11-06T12:00:00",
+    "eth_price": 3328.24,
+    "btc_price": 101758.43,
+    "eth_btc_ratio": 0.032707265628999976,
+    "market_summary": {
+      "eth_price": 3328.24,
+      "btc_price": 101758.43
+    }
+  },
+  {
+    "timestamp": "2025-11-06T13:00:00",
+    "eth_price": 3328.12,
+    "btc_price": 101688.24,
+    "eth_btc_ratio": 0.03272866164268356,
+    "market_summary": {
+      "eth_price": 3328.12,
+      "btc_price": 101688.24
+    }
+  },
+  {
+    "timestamp": "2025-11-06T14:00:00",
+    "eth_price": 3324.83,
+    "btc_price": 101355.51,
+    "eth_btc_ratio": 0.032803643334240046,
+    "market_summary": {
+      "eth_price": 3324.83,
+      "btc_price": 101355.51
+    }
+  },
+  {
+    "timestamp": "2025-11-06T15:00:00",
+    "eth_price": 3305.38,
+    "btc_price": 100871.71,
+    "eth_btc_ratio": 0.0327681567012198,
+    "market_summary": {
+      "eth_price": 3305.38,
+      "btc_price": 100871.71
+    }
+  },
+  {
+    "timestamp": "2025-11-06T16:00:00",
+    "eth_price": 3325.27,
+    "btc_price": 101073.53,
+    "eth_btc_ratio": 0.032899513848977074,
+    "market_summary": {
+      "eth_price": 3325.27,
+      "btc_price": 101073.53
+    }
+  },
+  {
+    "timestamp": "2025-11-06T17:00:00",
+    "eth_price": 3318.63,
+    "btc_price": 101373.12,
+    "eth_btc_ratio": 0.032736784662443064,
+    "market_summary": {
+      "eth_price": 3318.63,
+      "btc_price": 101373.12
+    }
+  },
+  {
+    "timestamp": "2025-11-06T18:00:00",
+    "eth_price": 3313.99,
+    "btc_price": 101302.75,
+    "eth_btc_ratio": 0.03271372198681674,
+    "market_summary": {
+      "eth_price": 3313.99,
+      "btc_price": 101302.75
+    }
+  },
+  {
+    "timestamp": "2025-11-06T19:00:00",
+    "eth_price": 3323.73,
+    "btc_price": 101440.84,
+    "eth_btc_ratio": 0.03276520580862698,
+    "market_summary": {
+      "eth_price": 3323.73,
+      "btc_price": 101440.84
+    }
+  },
+  {
+    "timestamp": "2025-11-06T20:00:00",
+    "eth_price": 3323.48,
+    "btc_price": 101502.06,
+    "eth_btc_ratio": 0.03274298078285308,
+    "market_summary": {
+      "eth_price": 3323.48,
+      "btc_price": 101502.06
+    }
+  },
+  {
+    "timestamp": "2025-11-06T21:00:00",
+    "eth_price": 3345.44,
+    "btc_price": 101864.08,
+    "eth_btc_ratio": 0.03284219520757464,
+    "market_summary": {
+      "eth_price": 3345.44,
+      "btc_price": 101864.08
+    }
+  },
+  {
+    "timestamp": "2025-11-06T22:00:00",
+    "eth_price": 3344,
+    "btc_price": 101877.6,
+    "eth_btc_ratio": 0.032823702168091905,
+    "market_summary": {
+      "eth_price": 3344,
+      "btc_price": 101877.6
+    }
+  },
+  {
+    "timestamp": "2025-11-06T23:00:00",
+    "eth_price": 3337.26,
+    "btc_price": 101981.34,
+    "eth_btc_ratio": 0.03272422190177145,
+    "market_summary": {
+      "eth_price": 3337.26,
+      "btc_price": 101981.34
+    }
+  },
+  {
+    "timestamp": "2025-11-07T00:00:00",
+    "eth_price": 3365.86,
+    "btc_price": 102413.55,
+    "eth_btc_ratio": 0.03286537767707496,
+    "market_summary": {
+      "eth_price": 3365.86,
+      "btc_price": 102413.55
+    }
+  },
+  {
+    "timestamp": "2025-11-07T01:00:00",
+    "eth_price": 3346.64,
+    "btc_price": 101794.9,
+    "eth_btc_ratio": 0.03287630323326611,
+    "market_summary": {
+      "eth_price": 3346.64,
+      "btc_price": 101794.9
+    }
+  },
+  {
+    "timestamp": "2025-11-07T02:00:00",
+    "eth_price": 3356.79,
+    "btc_price": 101976.04,
+    "eth_btc_ratio": 0.032917438253142604,
+    "market_summary": {
+      "eth_price": 3356.79,
+      "btc_price": 101976.04
+    }
+  },
+  {
+    "timestamp": "2025-11-07T03:00:00",
+    "eth_price": 3340.24,
+    "btc_price": 101464.66,
+    "eth_btc_ratio": 0.032920230551208664,
+    "market_summary": {
+      "eth_price": 3340.24,
+      "btc_price": 101464.66
+    }
+  },
+  {
+    "timestamp": "2025-11-07T04:00:00",
+    "eth_price": 3300.34,
+    "btc_price": 100976.87,
+    "eth_btc_ratio": 0.032684118650142355,
+    "market_summary": {
+      "eth_price": 3300.34,
+      "btc_price": 100976.87
+    }
+  },
+  {
+    "timestamp": "2025-11-07T05:00:00",
+    "eth_price": 3279.24,
+    "btc_price": 100739.84,
+    "eth_btc_ratio": 0.03255157046110059,
+    "market_summary": {
+      "eth_price": 3279.24,
+      "btc_price": 100739.84
+    }
+  },
+  {
+    "timestamp": "2025-11-07T06:00:00",
+    "eth_price": 3258.71,
+    "btc_price": 100376.36,
+    "eth_btc_ratio": 0.03246491504573388,
+    "market_summary": {
+      "eth_price": 3258.71,
+      "btc_price": 100376.36
+    }
+  },
+  {
+    "timestamp": "2025-11-07T07:00:00",
+    "eth_price": 3220.7,
+    "btc_price": 99584.23,
+    "eth_btc_ratio": 0.03234146611366077,
+    "market_summary": {
+      "eth_price": 3220.7,
+      "btc_price": 99584.23
+    }
+  },
+  {
+    "timestamp": "2025-11-07T08:00:00",
+    "eth_price": 3239.15,
+    "btc_price": 100289.2,
+    "eth_btc_ratio": 0.032298093912405325,
+    "market_summary": {
+      "eth_price": 3239.15,
+      "btc_price": 100289.2
+    }
+  },
+  {
+    "timestamp": "2025-11-07T09:00:00",
+    "eth_price": 3285.35,
+    "btc_price": 100729.89,
+    "eth_btc_ratio": 0.03261544314205049,
+    "market_summary": {
+      "eth_price": 3285.35,
+      "btc_price": 100729.89
+    }
+  },
+  {
+    "timestamp": "2025-11-07T10:00:00",
+    "eth_price": 3295.37,
+    "btc_price": 100750.46,
+    "eth_btc_ratio": 0.032708237758914446,
+    "market_summary": {
+      "eth_price": 3295.37,
+      "btc_price": 100750.46
+    }
+  },
+  {
+    "timestamp": "2025-11-07T11:00:00",
+    "eth_price": 3307.68,
+    "btc_price": 101111.34,
+    "eth_btc_ratio": 0.03271324462716051,
+    "market_summary": {
+      "eth_price": 3307.68,
+      "btc_price": 101111.34
+    }
+  },
+  {
+    "timestamp": "2025-11-07T12:00:00",
+    "eth_price": 3384.09,
+    "btc_price": 102340.87,
+    "eth_btc_ratio": 0.03306684807350182,
+    "market_summary": {
+      "eth_price": 3384.09,
+      "btc_price": 102340.87
+    }
+  },
+  {
+    "timestamp": "2025-11-07T13:00:00",
+    "eth_price": 3424.68,
+    "btc_price": 102571.18,
+    "eth_btc_ratio": 0.03338832603856171,
+    "market_summary": {
+      "eth_price": 3424.68,
+      "btc_price": 102571.18
+    }
+  },
+  {
+    "timestamp": "2025-11-07T14:00:00",
+    "eth_price": 3442.28,
+    "btc_price": 103353.82,
+    "eth_btc_ratio": 0.03330578395650979,
+    "market_summary": {
+      "eth_price": 3442.28,
+      "btc_price": 103353.82
+    }
+  },
+  {
+    "timestamp": "2025-11-07T15:00:00",
+    "eth_price": 3464.5,
+    "btc_price": 103754.92,
+    "eth_btc_ratio": 0.03339118761789803,
+    "market_summary": {
+      "eth_price": 3464.5,
+      "btc_price": 103754.92
+    }
+  },
+  {
+    "timestamp": "2025-11-07T16:00:00",
+    "eth_price": 3467.84,
+    "btc_price": 103853.09,
+    "eth_btc_ratio": 0.03339178449095737,
+    "market_summary": {
+      "eth_price": 3467.84,
+      "btc_price": 103853.09
+    }
+  },
+  {
+    "timestamp": "2025-11-07T17:00:00",
+    "eth_price": 3444.84,
+    "btc_price": 103603.01,
+    "eth_btc_ratio": 0.03325038529285974,
+    "market_summary": {
+      "eth_price": 3444.84,
+      "btc_price": 103603.01
+    }
+  },
+  {
+    "timestamp": "2025-11-07T18:00:00",
+    "eth_price": 3434.31,
+    "btc_price": 103301.61,
+    "eth_btc_ratio": 0.03324546442209371,
+    "market_summary": {
+      "eth_price": 3434.31,
+      "btc_price": 103301.61
+    }
+  },
+  {
+    "timestamp": "2025-11-07T19:00:00",
+    "eth_price": 3422.18,
+    "btc_price": 102656.17,
+    "eth_btc_ratio": 0.03333633039300025,
+    "market_summary": {
+      "eth_price": 3422.18,
+      "btc_price": 102656.17
+    }
+  },
+  {
+    "timestamp": "2025-11-07T20:00:00",
+    "eth_price": 3434.93,
+    "btc_price": 102946.24,
+    "eth_btc_ratio": 0.033366250190390634,
+    "market_summary": {
+      "eth_price": 3434.93,
+      "btc_price": 102946.24
+    }
+  },
+  {
+    "timestamp": "2025-11-07T21:00:00",
+    "eth_price": 3439.66,
+    "btc_price": 102810.09,
+    "eth_btc_ratio": 0.03345644381791709,
+    "market_summary": {
+      "eth_price": 3439.66,
+      "btc_price": 102810.09
+    }
+  },
+  {
+    "timestamp": "2025-11-07T22:00:00",
+    "eth_price": 3452.62,
+    "btc_price": 102566.94,
+    "eth_btc_ratio": 0.03366211373762345,
+    "market_summary": {
+      "eth_price": 3452.62,
+      "btc_price": 102566.94
+    }
+  },
+  {
+    "timestamp": "2025-11-07T23:00:00",
+    "eth_price": 3457.25,
+    "btc_price": 102516.39,
+    "eth_btc_ratio": 0.033723875762695116,
+    "market_summary": {
+      "eth_price": 3457.25,
+      "btc_price": 102516.39
+    }
+  },
+  {
+    "timestamp": "2025-11-08T00:00:00",
+    "eth_price": 3429.65,
+    "btc_price": 102269.32,
+    "eth_btc_ratio": 0.03353547280846299,
+    "market_summary": {
+      "eth_price": 3429.65,
+      "btc_price": 102269.32
+    }
+  },
+  {
+    "timestamp": "2025-11-08T01:00:00",
+    "eth_price": 3443.79,
+    "btc_price": 102196.69,
+    "eth_btc_ratio": 0.033697666724822495,
+    "market_summary": {
+      "eth_price": 3443.79,
+      "btc_price": 102196.69
+    }
+  },
+  {
+    "timestamp": "2025-11-08T02:00:00",
+    "eth_price": 3446.67,
+    "btc_price": 102318.96,
+    "eth_btc_ratio": 0.033685545670128,
+    "market_summary": {
+      "eth_price": 3446.67,
+      "btc_price": 102318.96
+    }
+  },
+  {
+    "timestamp": "2025-11-08T03:00:00",
+    "eth_price": 3453.89,
+    "btc_price": 102409.63,
+    "eth_btc_ratio": 0.03372622281713155,
+    "market_summary": {
+      "eth_price": 3453.89,
+      "btc_price": 102409.63
+    }
+  },
+  {
+    "timestamp": "2025-11-08T04:00:00",
+    "eth_price": 3438.71,
+    "btc_price": 102359.04,
+    "eth_btc_ratio": 0.03359459017982193,
+    "market_summary": {
+      "eth_price": 3438.71,
+      "btc_price": 102359.04
+    }
+  },
+  {
+    "timestamp": "2025-11-08T05:00:00",
+    "eth_price": 3444.74,
+    "btc_price": 102464.24,
+    "eth_btc_ratio": 0.0336189484253238,
+    "market_summary": {
+      "eth_price": 3444.74,
+      "btc_price": 102464.24
+    }
+  },
+  {
+    "timestamp": "2025-11-08T06:00:00",
+    "eth_price": 3411.88,
+    "btc_price": 101832.25,
+    "eth_btc_ratio": 0.03350490635334091,
+    "market_summary": {
+      "eth_price": 3411.88,
+      "btc_price": 101832.25
+    }
+  },
+  {
+    "timestamp": "2025-11-08T07:00:00",
+    "eth_price": 3407.63,
+    "btc_price": 102025.16,
+    "eth_btc_ratio": 0.03339989861324403,
+    "market_summary": {
+      "eth_price": 3407.63,
+      "btc_price": 102025.16
+    }
+  },
+  {
+    "timestamp": "2025-11-08T08:00:00",
+    "eth_price": 3395.69,
+    "btc_price": 101785.38,
+    "eth_btc_ratio": 0.03336127447772951,
+    "market_summary": {
+      "eth_price": 3395.69,
+      "btc_price": 101785.38
+    }
+  },
+  {
+    "timestamp": "2025-11-08T09:00:00",
+    "eth_price": 3399.17,
+    "btc_price": 101824.31,
+    "eth_btc_ratio": 0.03338269613611917,
+    "market_summary": {
+      "eth_price": 3399.17,
+      "btc_price": 101824.31
+    }
+  },
+  {
+    "timestamp": "2025-11-08T10:00:00",
+    "eth_price": 3376.04,
+    "btc_price": 101700.94,
+    "eth_btc_ratio": 0.03319576003918941,
+    "market_summary": {
+      "eth_price": 3376.04,
+      "btc_price": 101700.94
+    }
+  },
+  {
+    "timestamp": "2025-11-08T11:00:00",
+    "eth_price": 3367.4,
+    "btc_price": 101836.68,
+    "eth_btc_ratio": 0.03306667106586743,
+    "market_summary": {
+      "eth_price": 3367.4,
+      "btc_price": 101836.68
+    }
+  },
+  {
+    "timestamp": "2025-11-08T12:00:00",
+    "eth_price": 3398.64,
+    "btc_price": 101982.52,
+    "eth_btc_ratio": 0.03332571111206116,
+    "market_summary": {
+      "eth_price": 3398.64,
+      "btc_price": 101982.52
+    }
+  },
+  {
+    "timestamp": "2025-11-08T13:00:00",
+    "eth_price": 3402.48,
+    "btc_price": 102135.96,
+    "eth_btc_ratio": 0.03331324246621856,
+    "market_summary": {
+      "eth_price": 3402.48,
+      "btc_price": 102135.96
+    }
+  },
+  {
+    "timestamp": "2025-11-08T14:00:00",
+    "eth_price": 3388.69,
+    "btc_price": 101971.8,
+    "eth_btc_ratio": 0.03323163855105039,
+    "market_summary": {
+      "eth_price": 3388.69,
+      "btc_price": 101971.8
+    }
+  },
+  {
+    "timestamp": "2025-11-08T15:00:00",
+    "eth_price": 3396.89,
+    "btc_price": 102061.35,
+    "eth_btc_ratio": 0.03328282449722642,
+    "market_summary": {
+      "eth_price": 3396.89,
+      "btc_price": 102061.35
+    }
+  },
+  {
+    "timestamp": "2025-11-08T16:00:00",
+    "eth_price": 3405.64,
+    "btc_price": 102275.78,
+    "eth_btc_ratio": 0.03329859718498358,
+    "market_summary": {
+      "eth_price": 3405.64,
+      "btc_price": 102275.78
+    }
+  },
+  {
+    "timestamp": "2025-11-08T17:00:00",
+    "eth_price": 3408.68,
+    "btc_price": 102372.74,
+    "eth_btc_ratio": 0.03329675458525384,
+    "market_summary": {
+      "eth_price": 3408.68,
+      "btc_price": 102372.74
+    }
+  },
+  {
+    "timestamp": "2025-11-08T18:00:00",
+    "eth_price": 3400.93,
+    "btc_price": 102304.79,
+    "eth_btc_ratio": 0.03324311598704225,
+    "market_summary": {
+      "eth_price": 3400.93,
+      "btc_price": 102304.79
+    }
+  },
+  {
+    "timestamp": "2025-11-08T19:00:00",
+    "eth_price": 3383.84,
+    "btc_price": 101779.82,
+    "eth_btc_ratio": 0.0332466691334294,
+    "market_summary": {
+      "eth_price": 3383.84,
+      "btc_price": 101779.82
+    }
+  },
+  {
+    "timestamp": "2025-11-08T20:00:00",
+    "eth_price": 3400.07,
+    "btc_price": 102032.28,
+    "eth_btc_ratio": 0.033323473708516564,
+    "market_summary": {
+      "eth_price": 3400.07,
+      "btc_price": 102032.28
+    }
+  },
+  {
+    "timestamp": "2025-11-08T21:00:00",
+    "eth_price": 3367.4,
+    "btc_price": 101631.03,
+    "eth_btc_ratio": 0.03313358134813747,
+    "market_summary": {
+      "eth_price": 3367.4,
+      "btc_price": 101631.03
+    }
+  },
+  {
+    "timestamp": "2025-11-08T22:00:00",
+    "eth_price": 3375.17,
+    "btc_price": 101657.61,
+    "eth_btc_ratio": 0.033201351084291675,
+    "market_summary": {
+      "eth_price": 3375.17,
+      "btc_price": 101657.61
+    }
+  },
+  {
+    "timestamp": "2025-11-08T23:00:00",
+    "eth_price": 3373.79,
+    "btc_price": 101722.22,
+    "eth_btc_ratio": 0.033166696519206916,
+    "market_summary": {
+      "eth_price": 3373.79,
+      "btc_price": 101722.22
+    }
+  },
+  {
+    "timestamp": "2025-11-09T00:00:00",
+    "eth_price": 3404.9,
+    "btc_price": 101918.75,
+    "eth_btc_ratio": 0.033407984301220335,
+    "market_summary": {
+      "eth_price": 3404.9,
+      "btc_price": 101918.75
+    }
+  },
+  {
+    "timestamp": "2025-11-09T01:00:00",
+    "eth_price": 3404.46,
+    "btc_price": 101744,
+    "eth_btc_ratio": 0.03346103947161504,
+    "market_summary": {
+      "eth_price": 3404.46,
+      "btc_price": 101744
+    }
+  },
+  {
+    "timestamp": "2025-11-09T02:00:00",
+    "eth_price": 3422.34,
+    "btc_price": 101936.35,
+    "eth_btc_ratio": 0.03357330334076117,
+    "market_summary": {
+      "eth_price": 3422.34,
+      "btc_price": 101936.35
+    }
+  },
+  {
+    "timestamp": "2025-11-09T03:00:00",
+    "eth_price": 3421.01,
+    "btc_price": 101972.72,
+    "eth_btc_ratio": 0.03354828624753758,
+    "market_summary": {
+      "eth_price": 3421.01,
+      "btc_price": 101972.72
+    }
+  },
+  {
+    "timestamp": "2025-11-09T04:00:00",
+    "eth_price": 3400.74,
+    "btc_price": 101662.31,
+    "eth_btc_ratio": 0.03345133511131116,
+    "market_summary": {
+      "eth_price": 3400.74,
+      "btc_price": 101662.31
+    }
+  },
+  {
+    "timestamp": "2025-11-09T05:00:00",
+    "eth_price": 3401.28,
+    "btc_price": 101877.28,
+    "eth_btc_ratio": 0.03338605035391601,
+    "market_summary": {
+      "eth_price": 3401.28,
+      "btc_price": 101877.28
+    }
+  },
+  {
+    "timestamp": "2025-11-09T06:00:00",
+    "eth_price": 3428.22,
+    "btc_price": 102243.51,
+    "eth_btc_ratio": 0.03352995217006928,
+    "market_summary": {
+      "eth_price": 3428.22,
+      "btc_price": 102243.51
+    }
+  },
+  {
+    "timestamp": "2025-11-09T07:00:00",
+    "eth_price": 3441.41,
+    "btc_price": 102087.25,
+    "eth_btc_ratio": 0.033710478046964726,
+    "market_summary": {
+      "eth_price": 3441.41,
+      "btc_price": 102087.25
+    }
+  },
+  {
+    "timestamp": "2025-11-09T08:00:00",
+    "eth_price": 3458.5,
+    "btc_price": 102914.12,
+    "eth_btc_ratio": 0.033605689870350154,
+    "market_summary": {
+      "eth_price": 3458.5,
+      "btc_price": 102914.12
+    }
+  },
+  {
+    "timestamp": "2025-11-09T09:00:00",
+    "eth_price": 3506.25,
+    "btc_price": 103022.64,
+    "eth_btc_ratio": 0.034033781312534796,
+    "market_summary": {
+      "eth_price": 3506.25,
+      "btc_price": 103022.64
+    }
+  },
+  {
+    "timestamp": "2025-11-09T10:00:00",
+    "eth_price": 3515.3,
+    "btc_price": 103758.63,
+    "eth_btc_ratio": 0.03387959150964118,
+    "market_summary": {
+      "eth_price": 3515.3,
+      "btc_price": 103758.63
+    }
+  },
+  {
+    "timestamp": "2025-11-09T11:00:00",
+    "eth_price": 3527.8,
+    "btc_price": 103839.28,
+    "eth_btc_ratio": 0.033973656211791915,
+    "market_summary": {
+      "eth_price": 3527.8,
+      "btc_price": 103839.28
+    }
+  },
+  {
+    "timestamp": "2025-11-09T12:00:00",
+    "eth_price": 3514.96,
+    "btc_price": 103628.8,
+    "eth_btc_ratio": 0.033918756175889325,
+    "market_summary": {
+      "eth_price": 3514.96,
+      "btc_price": 103628.8
+    }
+  },
+  {
+    "timestamp": "2025-11-09T13:00:00",
+    "eth_price": 3541.54,
+    "btc_price": 104517.95,
+    "eth_btc_ratio": 0.03388451457381244,
+    "market_summary": {
+      "eth_price": 3541.54,
+      "btc_price": 104517.95
+    }
+  },
+  {
+    "timestamp": "2025-11-09T14:00:00",
+    "eth_price": 3579.76,
+    "btc_price": 104807.32,
+    "eth_btc_ratio": 0.03415562958770437,
+    "market_summary": {
+      "eth_price": 3579.76,
+      "btc_price": 104807.32
+    }
+  },
+  {
+    "timestamp": "2025-11-09T15:00:00",
+    "eth_price": 3578.72,
+    "btc_price": 104630.36,
+    "eth_btc_ratio": 0.03420345681693153,
+    "market_summary": {
+      "eth_price": 3578.72,
+      "btc_price": 104630.36
+    }
+  },
+  {
+    "timestamp": "2025-11-09T16:00:00",
+    "eth_price": 3580.58,
+    "btc_price": 104522.49,
+    "eth_btc_ratio": 0.03425655091071787,
+    "market_summary": {
+      "eth_price": 3580.58,
+      "btc_price": 104522.49
+    }
+  },
+  {
+    "timestamp": "2025-11-09T17:00:00",
+    "eth_price": 3587.25,
+    "btc_price": 104717.6,
+    "eth_btc_ratio": 0.0342564191692705,
+    "market_summary": {
+      "eth_price": 3587.25,
+      "btc_price": 104717.6
+    }
+  },
+  {
+    "timestamp": "2025-11-09T18:00:00",
+    "eth_price": 3583.12,
+    "btc_price": 104721.32,
+    "eth_btc_ratio": 0.03421576427799038,
+    "market_summary": {
+      "eth_price": 3583.12,
+      "btc_price": 104721.32
+    }
+  },
+  {
+    "timestamp": "2025-11-09T19:00:00",
+    "eth_price": 3635.47,
+    "btc_price": 106291.52,
+    "eth_btc_ratio": 0.03420282257700332,
+    "market_summary": {
+      "eth_price": 3635.47,
+      "btc_price": 106291.52
+    }
+  },
+  {
+    "timestamp": "2025-11-09T20:00:00",
+    "eth_price": 3629.19,
+    "btc_price": 105723.53,
+    "eth_btc_ratio": 0.034327173903482035,
+    "market_summary": {
+      "eth_price": 3629.19,
+      "btc_price": 105723.53
+    }
+  },
+  {
+    "timestamp": "2025-11-09T21:00:00",
+    "eth_price": 3627.92,
+    "btc_price": 105990.68,
+    "eth_btc_ratio": 0.03422866991701535,
+    "market_summary": {
+      "eth_price": 3627.92,
+      "btc_price": 105990.68
+    }
+  },
+  {
+    "timestamp": "2025-11-09T22:00:00",
+    "eth_price": 3627.36,
+    "btc_price": 106027.67,
+    "eth_btc_ratio": 0.03421144687985693,
+    "market_summary": {
+      "eth_price": 3627.36,
+      "btc_price": 106027.67
+    }
+  },
+  {
+    "timestamp": "2025-11-09T23:00:00",
+    "eth_price": 3617.25,
+    "btc_price": 106157.23,
+    "eth_btc_ratio": 0.03407445729320556,
+    "market_summary": {
+      "eth_price": 3617.25,
+      "btc_price": 106157.23
+    }
+  },
+  {
+    "timestamp": "2025-11-10T00:00:00",
+    "eth_price": 3607.7,
+    "btc_price": 106091.49,
+    "eth_btc_ratio": 0.03400555501671246,
+    "market_summary": {
+      "eth_price": 3607.7,
+      "btc_price": 106091.49
+    }
+  },
+  {
+    "timestamp": "2025-11-10T01:00:00",
+    "eth_price": 3605.2,
+    "btc_price": 106216.23,
+    "eth_btc_ratio": 0.03394208210929723,
+    "market_summary": {
+      "eth_price": 3605.2,
+      "btc_price": 106216.23
+    }
+  },
+  {
+    "timestamp": "2025-11-10T02:00:00",
+    "eth_price": 3608.83,
+    "btc_price": 106451.46,
+    "eth_btc_ratio": 0.03390117899745104,
+    "market_summary": {
+      "eth_price": 3608.83,
+      "btc_price": 106451.46
+    }
+  },
+  {
+    "timestamp": "2025-11-10T03:00:00",
+    "eth_price": 3593.57,
+    "btc_price": 105964.14,
+    "eth_btc_ratio": 0.03391307663139625,
+    "market_summary": {
+      "eth_price": 3593.57,
+      "btc_price": 105964.14
+    }
+  },
+  {
+    "timestamp": "2025-11-10T04:00:00",
+    "eth_price": 3624.27,
+    "btc_price": 106442.36,
+    "eth_btc_ratio": 0.03404913231912558,
+    "market_summary": {
+      "eth_price": 3624.27,
+      "btc_price": 106442.36
+    }
+  },
+  {
+    "timestamp": "2025-11-10T05:00:00",
+    "eth_price": 3605.79,
+    "btc_price": 105996.14,
+    "eth_btc_ratio": 0.03401812556570456,
+    "market_summary": {
+      "eth_price": 3605.79,
+      "btc_price": 105996.14
+    }
+  },
+  {
+    "timestamp": "2025-11-10T06:00:00",
+    "eth_price": 3609.66,
+    "btc_price": 106178.46,
+    "eth_btc_ratio": 0.03399616080323636,
+    "market_summary": {
+      "eth_price": 3609.66,
+      "btc_price": 106178.46
+    }
+  },
+  {
+    "timestamp": "2025-11-10T07:00:00",
+    "eth_price": 3591.3,
+    "btc_price": 105940.41,
+    "eth_btc_ratio": 0.033899245811867255,
+    "market_summary": {
+      "eth_price": 3591.3,
+      "btc_price": 105940.41
+    }
+  },
+  {
+    "timestamp": "2025-11-10T08:00:00",
+    "eth_price": 3615.35,
+    "btc_price": 106539.66,
+    "eth_btc_ratio": 0.033934311410417486,
+    "market_summary": {
+      "eth_price": 3615.35,
+      "btc_price": 106539.66
+    }
+  },
+  {
+    "timestamp": "2025-11-10T09:00:00",
+    "eth_price": 3541.03,
+    "btc_price": 104886.12,
+    "eth_btc_ratio": 0.033760711140806816,
+    "market_summary": {
+      "eth_price": 3541.03,
+      "btc_price": 104886.12
+    }
+  },
+  {
+    "timestamp": "2025-11-10T10:00:00",
+    "eth_price": 3519.17,
+    "btc_price": 105060.82,
+    "eth_btc_ratio": 0.03349650231170859,
+    "market_summary": {
+      "eth_price": 3519.17,
+      "btc_price": 105060.82
+    }
+  },
+  {
+    "timestamp": "2025-11-10T11:00:00",
+    "eth_price": 3528.86,
+    "btc_price": 105223.39,
+    "eth_btc_ratio": 0.03353684005048688,
+    "market_summary": {
+      "eth_price": 3528.86,
+      "btc_price": 105223.39
+    }
+  },
+  {
+    "timestamp": "2025-11-10T12:00:00",
+    "eth_price": 3554.85,
+    "btc_price": 105939.01,
+    "eth_btc_ratio": 0.033555627903262455,
+    "market_summary": {
+      "eth_price": 3554.85,
+      "btc_price": 105939.01
+    }
+  },
+  {
+    "timestamp": "2025-11-10T13:00:00",
+    "eth_price": 3532.13,
+    "btc_price": 105468,
+    "eth_btc_ratio": 0.033490063336746694,
+    "market_summary": {
+      "eth_price": 3532.13,
+      "btc_price": 105468
+    }
+  },
+  {
+    "timestamp": "2025-11-10T14:00:00",
+    "eth_price": 3558.12,
+    "btc_price": 105808.8,
+    "eth_btc_ratio": 0.03362782679701499,
+    "market_summary": {
+      "eth_price": 3558.12,
+      "btc_price": 105808.8
+    }
+  },
+  {
+    "timestamp": "2025-11-10T15:00:00",
+    "eth_price": 3571.57,
+    "btc_price": 106000.96,
+    "eth_btc_ratio": 0.03369375145281703,
+    "market_summary": {
+      "eth_price": 3571.57,
+      "btc_price": 106000.96
+    }
+  },
+  {
+    "timestamp": "2025-11-10T16:00:00",
+    "eth_price": 3541.05,
+    "btc_price": 105613.88,
+    "eth_btc_ratio": 0.033528263519908556,
+    "market_summary": {
+      "eth_price": 3541.05,
+      "btc_price": 105613.88
+    }
+  },
+  {
+    "timestamp": "2025-11-10T17:00:00",
+    "eth_price": 3575.28,
+    "btc_price": 106037.28,
+    "eth_btc_ratio": 0.03371719832873873,
+    "market_summary": {
+      "eth_price": 3575.28,
+      "btc_price": 106037.28
+    }
+  },
+  {
+    "timestamp": "2025-11-10T18:00:00",
+    "eth_price": 3566.73,
+    "btc_price": 105988.36,
+    "eth_btc_ratio": 0.03365209160704062,
+    "market_summary": {
+      "eth_price": 3566.73,
+      "btc_price": 105988.36
+    }
+  },
+  {
+    "timestamp": "2025-11-10T19:00:00",
+    "eth_price": 3585.38,
+    "btc_price": 106119.05,
+    "eth_btc_ratio": 0.03378639367766673,
+    "market_summary": {
+      "eth_price": 3585.38,
+      "btc_price": 106119.05
+    }
+  },
+  {
+    "timestamp": "2025-11-10T20:00:00",
+    "eth_price": 3580.22,
+    "btc_price": 106081.06,
+    "eth_btc_ratio": 0.033749851292964074,
+    "market_summary": {
+      "eth_price": 3580.22,
+      "btc_price": 106081.06
+    }
+  },
+  {
+    "timestamp": "2025-11-10T21:00:00",
+    "eth_price": 3614.77,
+    "btc_price": 106633.71,
+    "eth_btc_ratio": 0.03389894246387939,
+    "market_summary": {
+      "eth_price": 3614.77,
+      "btc_price": 106633.71
+    }
+  },
+  {
+    "timestamp": "2025-11-10T22:00:00",
+    "eth_price": 3605.33,
+    "btc_price": 106455.7,
+    "eth_btc_ratio": 0.033866951229478554,
+    "market_summary": {
+      "eth_price": 3605.33,
+      "btc_price": 106455.7
+    }
+  },
+  {
+    "timestamp": "2025-11-10T23:00:00",
+    "eth_price": 3574.45,
+    "btc_price": 105734.91,
+    "eth_btc_ratio": 0.033805769541961114,
+    "market_summary": {
+      "eth_price": 3574.45,
+      "btc_price": 105734.91
+    }
+  },
+  {
+    "timestamp": "2025-11-11T00:00:00",
+    "eth_price": 3548.05,
+    "btc_price": 105240.39,
+    "eth_btc_ratio": 0.03371376711925906,
+    "market_summary": {
+      "eth_price": 3548.05,
+      "btc_price": 105240.39
+    }
+  },
+  {
+    "timestamp": "2025-11-11T01:00:00",
+    "eth_price": 3556.97,
+    "btc_price": 105246.07,
+    "eth_btc_ratio": 0.03379670138751974,
+    "market_summary": {
+      "eth_price": 3556.97,
+      "btc_price": 105246.07
+    }
+  },
+  {
+    "timestamp": "2025-11-11T02:00:00",
+    "eth_price": 3543.93,
+    "btc_price": 104770.29,
+    "eth_btc_ratio": 0.03382571528627056,
+    "market_summary": {
+      "eth_price": 3543.93,
+      "btc_price": 104770.29
+    }
+  },
+  {
+    "timestamp": "2025-11-11T03:00:00",
+    "eth_price": 3562.64,
+    "btc_price": 105143.12,
+    "eth_btc_ratio": 0.03388371963852699,
+    "market_summary": {
+      "eth_price": 3562.64,
+      "btc_price": 105143.12
+    }
+  },
+  {
+    "timestamp": "2025-11-11T04:00:00",
+    "eth_price": 3555.69,
+    "btc_price": 104968.33,
+    "eth_btc_ratio": 0.033873931308614706,
+    "market_summary": {
+      "eth_price": 3555.69,
+      "btc_price": 104968.33
+    }
+  },
+  {
+    "timestamp": "2025-11-11T05:00:00",
+    "eth_price": 3560.54,
+    "btc_price": 105165.16,
+    "eth_btc_ratio": 0.03385664986389028,
+    "market_summary": {
+      "eth_price": 3560.54,
+      "btc_price": 105165.16
+    }
+  },
+  {
+    "timestamp": "2025-11-11T06:00:00",
+    "eth_price": 3574.02,
+    "btc_price": 105304.91,
+    "eth_btc_ratio": 0.03393972797659672,
+    "market_summary": {
+      "eth_price": 3574.02,
+      "btc_price": 105304.91
+    }
+  },
+  {
+    "timestamp": "2025-11-11T07:00:00",
+    "eth_price": 3541.11,
+    "btc_price": 104543.6,
+    "eth_btc_ratio": 0.03387208781790564,
+    "market_summary": {
+      "eth_price": 3541.11,
+      "btc_price": 104543.6
+    }
+  },
+  {
+    "timestamp": "2025-11-11T08:00:00",
+    "eth_price": 3532.3,
+    "btc_price": 104395.79,
+    "eth_btc_ratio": 0.03383565563323962,
+    "market_summary": {
+      "eth_price": 3532.3,
+      "btc_price": 104395.79
+    }
+  },
+  {
+    "timestamp": "2025-11-11T09:00:00",
+    "eth_price": 3529.95,
+    "btc_price": 104568.24,
+    "eth_btc_ratio": 0.033757381782460905,
+    "market_summary": {
+      "eth_price": 3529.95,
+      "btc_price": 104568.24
+    }
+  },
+  {
+    "timestamp": "2025-11-11T10:00:00",
+    "eth_price": 3481.2,
+    "btc_price": 103461.58,
+    "eth_btc_ratio": 0.033647272736410945,
+    "market_summary": {
+      "eth_price": 3481.2,
+      "btc_price": 103461.58
+    }
+  },
+  {
+    "timestamp": "2025-11-11T11:00:00",
+    "eth_price": 3484.8,
+    "btc_price": 103393.37,
+    "eth_btc_ratio": 0.033704288775963105,
+    "market_summary": {
+      "eth_price": 3484.8,
+      "btc_price": 103393.37
+    }
+  },
+  {
+    "timestamp": "2025-11-11T12:00:00",
+    "eth_price": 3473.05,
+    "btc_price": 103320.48,
+    "eth_btc_ratio": 0.033614342480793744,
+    "market_summary": {
+      "eth_price": 3473.05,
+      "btc_price": 103320.48
+    }
+  },
+  {
+    "timestamp": "2025-11-11T13:00:00",
+    "eth_price": 3468.36,
+    "btc_price": 103388.73,
+    "eth_btc_ratio": 0.03354678986771576,
+    "market_summary": {
+      "eth_price": 3468.36,
+      "btc_price": 103388.73
+    }
+  },
+  {
+    "timestamp": "2025-11-11T14:00:00",
+    "eth_price": 3456.13,
+    "btc_price": 103123.55,
+    "eth_btc_ratio": 0.03351445911239479,
+    "market_summary": {
+      "eth_price": 3456.13,
+      "btc_price": 103123.55
+    }
+  },
+  {
+    "timestamp": "2025-11-11T15:00:00",
+    "eth_price": 3437.33,
+    "btc_price": 102779.51,
+    "eth_btc_ratio": 0.033443728229488545,
+    "market_summary": {
+      "eth_price": 3437.33,
+      "btc_price": 102779.51
+    }
+  },
+  {
+    "timestamp": "2025-11-11T16:00:00",
+    "eth_price": 3416.96,
+    "btc_price": 102627.6,
+    "eth_btc_ratio": 0.03329474722199486,
+    "market_summary": {
+      "eth_price": 3416.96,
+      "btc_price": 102627.6
+    }
+  },
+  {
+    "timestamp": "2025-11-11T17:00:00",
+    "eth_price": 3429.12,
+    "btc_price": 102978.17,
+    "eth_btc_ratio": 0.033299484735454125,
+    "market_summary": {
+      "eth_price": 3429.12,
+      "btc_price": 102978.17
+    }
+  },
+  {
+    "timestamp": "2025-11-11T18:00:00",
+    "eth_price": 3416.51,
+    "btc_price": 103033.54,
+    "eth_btc_ratio": 0.033159202333531396,
+    "market_summary": {
+      "eth_price": 3416.51,
+      "btc_price": 103033.54
+    }
+  },
+  {
+    "timestamp": "2025-11-11T19:00:00",
+    "eth_price": 3417.07,
+    "btc_price": 102863.62,
+    "eth_btc_ratio": 0.033219421988065365,
+    "market_summary": {
+      "eth_price": 3417.07,
+      "btc_price": 102863.62
+    }
+  },
+  {
+    "timestamp": "2025-11-11T20:00:00",
+    "eth_price": 3446.76,
+    "btc_price": 103236.7,
+    "eth_btc_ratio": 0.033386964131941456,
+    "market_summary": {
+      "eth_price": 3446.76,
+      "btc_price": 103236.7
+    }
+  },
+  {
+    "timestamp": "2025-11-11T21:00:00",
+    "eth_price": 3426.51,
+    "btc_price": 103130.41,
+    "eth_btc_ratio": 0.033225020631644925,
+    "market_summary": {
+      "eth_price": 3426.51,
+      "btc_price": 103130.41
+    }
+  },
+  {
+    "timestamp": "2025-11-11T22:00:00",
+    "eth_price": 3438.37,
+    "btc_price": 103297.59,
+    "eth_btc_ratio": 0.03328606214336656,
+    "market_summary": {
+      "eth_price": 3438.37,
+      "btc_price": 103297.59
+    }
+  },
+  {
+    "timestamp": "2025-11-11T23:00:00",
+    "eth_price": 3444.02,
+    "btc_price": 103225.34,
+    "eth_btc_ratio": 0.03336409451400209,
+    "market_summary": {
+      "eth_price": 3444.02,
+      "btc_price": 103225.34
+    }
+  },
+  {
+    "timestamp": "2025-11-12T00:00:00",
+    "eth_price": 3449,
+    "btc_price": 103394.36,
+    "eth_btc_ratio": 0.033357718931670936,
+    "market_summary": {
+      "eth_price": 3449,
+      "btc_price": 103394.36
+    }
+  },
+  {
+    "timestamp": "2025-11-12T01:00:00",
+    "eth_price": 3438.61,
+    "btc_price": 103365.51,
+    "eth_btc_ratio": 0.03326651220508659,
+    "market_summary": {
+      "eth_price": 3438.61,
+      "btc_price": 103365.51
+    }
+  },
+  {
+    "timestamp": "2025-11-12T02:00:00",
+    "eth_price": 3428.08,
+    "btc_price": 103122.83,
+    "eth_btc_ratio": 0.033242687385518804,
+    "market_summary": {
+      "eth_price": 3428.08,
+      "btc_price": 103122.83
+    }
+  },
+  {
+    "timestamp": "2025-11-12T03:00:00",
+    "eth_price": 3468.97,
+    "btc_price": 104154.23,
+    "eth_btc_ratio": 0.03330608848051587,
+    "market_summary": {
+      "eth_price": 3468.97,
+      "btc_price": 104154.23
+    }
+  },
+  {
+    "timestamp": "2025-11-12T04:00:00",
+    "eth_price": 3483.95,
+    "btc_price": 104522.13,
+    "eth_btc_ratio": 0.033332175683752324,
+    "market_summary": {
+      "eth_price": 3483.95,
+      "btc_price": 104522.13
+    }
+  },
+  {
+    "timestamp": "2025-11-12T05:00:00",
+    "eth_price": 3534.03,
+    "btc_price": 104894.03,
+    "eth_btc_ratio": 0.03369143124732647,
+    "market_summary": {
+      "eth_price": 3534.03,
+      "btc_price": 104894.03
+    }
+  },
+  {
+    "timestamp": "2025-11-12T06:00:00",
+    "eth_price": 3549.56,
+    "btc_price": 105029.72,
+    "eth_btc_ratio": 0.0337957675218024,
+    "market_summary": {
+      "eth_price": 3549.56,
+      "btc_price": 105029.72
+    }
+  },
+  {
+    "timestamp": "2025-11-12T07:00:00",
+    "eth_price": 3552.43,
+    "btc_price": 105003.19,
+    "eth_btc_ratio": 0.03383163882925842,
+    "market_summary": {
+      "eth_price": 3552.43,
+      "btc_price": 105003.19
+    }
+  },
+  {
+    "timestamp": "2025-11-12T08:00:00",
+    "eth_price": 3577.01,
+    "btc_price": 105046.37,
+    "eth_btc_ratio": 0.03405172401483269,
+    "market_summary": {
+      "eth_price": 3577.01,
+      "btc_price": 105046.37
+    }
+  },
+  {
+    "timestamp": "2025-11-12T09:00:00",
+    "eth_price": 3502.55,
+    "btc_price": 103984.96,
+    "eth_btc_ratio": 0.03368323649881675,
+    "market_summary": {
+      "eth_price": 3502.55,
+      "btc_price": 103984.96
+    }
+  },
+  {
+    "timestamp": "2025-11-12T10:00:00",
+    "eth_price": 3427.74,
+    "btc_price": 102182.07,
+    "eth_btc_ratio": 0.03354541555088872,
+    "market_summary": {
+      "eth_price": 3427.74,
+      "btc_price": 102182.07
+    }
+  },
+  {
+    "timestamp": "2025-11-12T11:00:00",
+    "eth_price": 3399.08,
+    "btc_price": 101437.24,
+    "eth_btc_ratio": 0.0335091924819721,
+    "market_summary": {
+      "eth_price": 3399.08,
+      "btc_price": 101437.24
+    }
+  },
+  {
+    "timestamp": "2025-11-12T12:00:00",
+    "eth_price": 3429.45,
+    "btc_price": 101753.39,
+    "eth_btc_ratio": 0.03370354540521942,
+    "market_summary": {
+      "eth_price": 3429.45,
+      "btc_price": 101753.39
+    }
+  },
+  {
+    "timestamp": "2025-11-12T13:00:00",
+    "eth_price": 3424.06,
+    "btc_price": 101547.04,
+    "eth_btc_ratio": 0.03371895428955881,
+    "market_summary": {
+      "eth_price": 3424.06,
+      "btc_price": 101547.04
+    }
+  },
+  {
+    "timestamp": "2025-11-12T14:00:00",
+    "eth_price": 3407.8,
+    "btc_price": 101291.33,
+    "eth_btc_ratio": 0.033643550736277235,
+    "market_summary": {
+      "eth_price": 3407.8,
+      "btc_price": 101291.33
+    }
+  },
+  {
+    "timestamp": "2025-11-12T15:00:00",
+    "eth_price": 3415.81,
+    "btc_price": 101530.15,
+    "eth_btc_ratio": 0.03364330693887481,
+    "market_summary": {
+      "eth_price": 3415.81,
+      "btc_price": 101530.15
+    }
+  },
+  {
+    "timestamp": "2025-11-12T16:00:00",
+    "eth_price": 3422.72,
+    "btc_price": 101915.19,
+    "eth_btc_ratio": 0.033584002541721204,
+    "market_summary": {
+      "eth_price": 3422.72,
+      "btc_price": 101915.19
+    }
+  },
+  {
+    "timestamp": "2025-11-12T17:00:00",
+    "eth_price": 3421.38,
+    "btc_price": 101975.01,
+    "eth_btc_ratio": 0.03355116121096728,
+    "market_summary": {
+      "eth_price": 3421.38,
+      "btc_price": 101975.01
+    }
+  },
+  {
+    "timestamp": "2025-11-12T18:00:00",
+    "eth_price": 3414.45,
+    "btc_price": 101660.22,
+    "eth_btc_ratio": 0.03358688383715872,
+    "market_summary": {
+      "eth_price": 3414.45,
+      "btc_price": 101660.22
+    }
+  },
+  {
+    "timestamp": "2025-11-12T19:00:00",
+    "eth_price": 3412.13,
+    "btc_price": 101868.74,
+    "eth_btc_ratio": 0.03349535883137457,
+    "market_summary": {
+      "eth_price": 3412.13,
+      "btc_price": 101868.74
+    }
+  },
+  {
+    "timestamp": "2025-11-12T20:00:00",
+    "eth_price": 3423.97,
+    "btc_price": 102008.22,
+    "eth_btc_ratio": 0.033565628338578984,
+    "market_summary": {
+      "eth_price": 3423.97,
+      "btc_price": 102008.22
+    }
+  },
+  {
+    "timestamp": "2025-11-12T21:00:00",
+    "eth_price": 3434,
+    "btc_price": 102071.82,
+    "eth_btc_ratio": 0.033642978052120555,
+    "market_summary": {
+      "eth_price": 3434,
+      "btc_price": 102071.82
+    }
+  },
+  {
+    "timestamp": "2025-11-12T22:00:00",
+    "eth_price": 3452.71,
+    "btc_price": 102154.29,
+    "eth_btc_ratio": 0.033798972123441906,
+    "market_summary": {
+      "eth_price": 3452.71,
+      "btc_price": 102154.29
+    }
+  },
+  {
+    "timestamp": "2025-11-12T23:00:00",
+    "eth_price": 3482.34,
+    "btc_price": 102130.9,
+    "eth_btc_ratio": 0.03409683063597795,
+    "market_summary": {
+      "eth_price": 3482.34,
+      "btc_price": 102130.9
+    }
+  },
+  {
+    "timestamp": "2025-11-13T00:00:00",
+    "eth_price": 3528.25,
+    "btc_price": 103138.34,
+    "eth_btc_ratio": 0.03420890815190549,
+    "market_summary": {
+      "eth_price": 3528.25,
+      "btc_price": 103138.34
+    }
+  },
+  {
+    "timestamp": "2025-11-13T01:00:00",
+    "eth_price": 3540.46,
+    "btc_price": 103586.01,
+    "eth_btc_ratio": 0.03417893980084762,
+    "market_summary": {
+      "eth_price": 3540.46,
+      "btc_price": 103586.01
+    }
+  },
+  {
+    "timestamp": "2025-11-13T02:00:00",
+    "eth_price": 3537.94,
+    "btc_price": 103467.13,
+    "eth_btc_ratio": 0.0341938546087052,
+    "market_summary": {
+      "eth_price": 3537.94,
+      "btc_price": 103467.13
+    }
+  },
+  {
+    "timestamp": "2025-11-13T03:00:00",
+    "eth_price": 3523.32,
+    "btc_price": 103668.23,
+    "eth_btc_ratio": 0.033986497116811974,
+    "market_summary": {
+      "eth_price": 3523.32,
+      "btc_price": 103668.23
+    }
+  },
+  {
+    "timestamp": "2025-11-13T04:00:00",
+    "eth_price": 3485.88,
+    "btc_price": 102811.62,
+    "eth_btc_ratio": 0.03390550601186909,
+    "market_summary": {
+      "eth_price": 3485.88,
+      "btc_price": 102811.62
+    }
+  },
+  {
+    "timestamp": "2025-11-13T05:00:00",
+    "eth_price": 3505.02,
+    "btc_price": 102981,
+    "eth_btc_ratio": 0.0340355987997786,
+    "market_summary": {
+      "eth_price": 3505.02,
+      "btc_price": 102981
+    }
+  },
+  {
+    "timestamp": "2025-11-13T06:00:00",
+    "eth_price": 3501.04,
+    "btc_price": 102929.37,
+    "eth_btc_ratio": 0.034014003971849824,
+    "market_summary": {
+      "eth_price": 3501.04,
+      "btc_price": 102929.37
+    }
+  },
+  {
+    "timestamp": "2025-11-13T07:00:00",
+    "eth_price": 3500.94,
+    "btc_price": 103131.24,
+    "eth_btc_ratio": 0.03394645502177614,
+    "market_summary": {
+      "eth_price": 3500.94,
+      "btc_price": 103131.24
+    }
+  },
+  {
+    "timestamp": "2025-11-13T08:00:00",
+    "eth_price": 3437.3,
+    "btc_price": 102319.7,
+    "eth_btc_ratio": 0.03359372633031567,
+    "market_summary": {
+      "eth_price": 3437.3,
+      "btc_price": 102319.7
+    }
+  },
+  {
+    "timestamp": "2025-11-13T09:00:00",
+    "eth_price": 3443.59,
+    "btc_price": 102876.95,
+    "eth_btc_ratio": 0.03347290136420258,
+    "market_summary": {
+      "eth_price": 3443.59,
+      "btc_price": 102876.95
+    }
+  },
+  {
+    "timestamp": "2025-11-13T10:00:00",
+    "eth_price": 3386.41,
+    "btc_price": 101374.72,
+    "eth_btc_ratio": 0.03340487648202629,
+    "market_summary": {
+      "eth_price": 3386.41,
+      "btc_price": 101374.72
+    }
+  },
+  {
+    "timestamp": "2025-11-13T11:00:00",
+    "eth_price": 3326.34,
+    "btc_price": 100601.83,
+    "eth_btc_ratio": 0.03306440847050198,
+    "market_summary": {
+      "eth_price": 3326.34,
+      "btc_price": 100601.83
+    }
+  },
+  {
+    "timestamp": "2025-11-13T12:00:00",
+    "eth_price": 3254.18,
+    "btc_price": 99617.02,
+    "eth_btc_ratio": 0.0326669077231983,
+    "market_summary": {
+      "eth_price": 3254.18,
+      "btc_price": 99617.02
+    }
+  },
+  {
+    "timestamp": "2025-11-13T13:00:00",
+    "eth_price": 3212.22,
+    "btc_price": 98548.01,
+    "eth_btc_ratio": 0.03259548315587499,
+    "market_summary": {
+      "eth_price": 3212.22,
+      "btc_price": 98548.01
+    }
+  },
+  {
+    "timestamp": "2025-11-13T14:00:00",
+    "eth_price": 3196.27,
+    "btc_price": 98648.18,
+    "eth_btc_ratio": 0.03240069913099258,
+    "market_summary": {
+      "eth_price": 3196.27,
+      "btc_price": 98648.18
+    }
+  },
+  {
+    "timestamp": "2025-11-13T15:00:00",
+    "eth_price": 3169.52,
+    "btc_price": 98107.13,
+    "eth_btc_ratio": 0.03230672429210802,
+    "market_summary": {
+      "eth_price": 3169.52,
+      "btc_price": 98107.13
+    }
+  },
+  {
+    "timestamp": "2025-11-13T16:00:00",
+    "eth_price": 3177.96,
+    "btc_price": 98772.02,
+    "eth_btc_ratio": 0.03217469886714881,
+    "market_summary": {
+      "eth_price": 3177.96,
+      "btc_price": 98772.02
+    }
+  },
+  {
+    "timestamp": "2025-11-13T17:00:00",
+    "eth_price": 3227.73,
+    "btc_price": 99809.61,
+    "eth_btc_ratio": 0.032338869974544535,
+    "market_summary": {
+      "eth_price": 3227.73,
+      "btc_price": 99809.61
+    }
+  },
+  {
+    "timestamp": "2025-11-13T18:00:00",
+    "eth_price": 3230.03,
+    "btc_price": 99644.14,
+    "eth_btc_ratio": 0.03241565434756123,
+    "market_summary": {
+      "eth_price": 3230.03,
+      "btc_price": 99644.14
+    }
+  },
+  {
+    "timestamp": "2025-11-13T19:00:00",
+    "eth_price": 3199.31,
+    "btc_price": 98945.63,
+    "eth_btc_ratio": 0.032334020208876324,
+    "market_summary": {
+      "eth_price": 3199.31,
+      "btc_price": 98945.63
+    }
+  },
+  {
+    "timestamp": "2025-11-13T20:00:00",
+    "eth_price": 3205.83,
+    "btc_price": 99226.72,
+    "eth_btc_ratio": 0.03230813232564777,
+    "market_summary": {
+      "eth_price": 3205.83,
+      "btc_price": 99226.72
+    }
+  },
+  {
+    "timestamp": "2025-11-13T21:00:00",
+    "eth_price": 3236.89,
+    "btc_price": 99596.11,
+    "eth_btc_ratio": 0.03250016491607955,
+    "market_summary": {
+      "eth_price": 3236.89,
+      "btc_price": 99596.11
+    }
+  },
+  {
+    "timestamp": "2025-11-13T22:00:00",
+    "eth_price": 3226.69,
+    "btc_price": 99108.27,
+    "eth_btc_ratio": 0.03255722252038099,
+    "market_summary": {
+      "eth_price": 3226.69,
+      "btc_price": 99108.27
+    }
+  },
+  {
+    "timestamp": "2025-11-13T23:00:00",
+    "eth_price": 3162.03,
+    "btc_price": 97797.37,
+    "eth_btc_ratio": 0.032332464564231125,
+    "market_summary": {
+      "eth_price": 3162.03,
+      "btc_price": 97797.37
+    }
+  },
+  {
+    "timestamp": "2025-11-14T00:00:00",
+    "eth_price": 3191.8,
+    "btc_price": 97494.07,
+    "eth_btc_ratio": 0.03273840142277371,
+    "market_summary": {
+      "eth_price": 3191.8,
+      "btc_price": 97494.07
+    }
+  },
+  {
+    "timestamp": "2025-11-14T01:00:00",
+    "eth_price": 3221.06,
+    "btc_price": 97522.21,
+    "eth_btc_ratio": 0.03302898898620119,
+    "market_summary": {
+      "eth_price": 3221.06,
+      "btc_price": 97522.21
+    }
+  },
+  {
+    "timestamp": "2025-11-14T02:00:00",
+    "eth_price": 3213.98,
+    "btc_price": 97109.77,
+    "eth_btc_ratio": 0.03309636095317701,
+    "market_summary": {
+      "eth_price": 3213.98,
+      "btc_price": 97109.77
+    }
+  },
+  {
+    "timestamp": "2025-11-14T03:00:00",
+    "eth_price": 3203.79,
+    "btc_price": 97332.75,
+    "eth_btc_ratio": 0.03291584795456822,
+    "market_summary": {
+      "eth_price": 3203.79,
+      "btc_price": 97332.75
+    }
+  },
+  {
+    "timestamp": "2025-11-14T04:00:00",
+    "eth_price": 3155.31,
+    "btc_price": 96816.68,
+    "eth_btc_ratio": 0.032590561874255554,
+    "market_summary": {
+      "eth_price": 3155.31,
+      "btc_price": 96816.68
+    }
+  },
+  {
+    "timestamp": "2025-11-14T05:00:00",
+    "eth_price": 3175.1,
+    "btc_price": 96720.84,
+    "eth_btc_ratio": 0.032827465104728205,
+    "market_summary": {
+      "eth_price": 3175.1,
+      "btc_price": 96720.84
+    }
+  },
+  {
+    "timestamp": "2025-11-14T06:00:00",
+    "eth_price": 3143.38,
+    "btc_price": 96143.04,
+    "eth_btc_ratio": 0.03269482637536737,
+    "market_summary": {
+      "eth_price": 3143.38,
+      "btc_price": 96143.04
+    }
+  },
+  {
+    "timestamp": "2025-11-14T07:00:00",
+    "eth_price": 3124.86,
+    "btc_price": 95300.92,
+    "eth_btc_ratio": 0.03278940014430081,
+    "market_summary": {
+      "eth_price": 3124.86,
+      "btc_price": 95300.92
+    }
+  },
+  {
+    "timestamp": "2025-11-14T08:00:00",
+    "eth_price": 3119.29,
+    "btc_price": 95168.39,
+    "eth_btc_ratio": 0.03277653430934368,
+    "market_summary": {
+      "eth_price": 3119.29,
+      "btc_price": 95168.39
+    }
+  },
+  {
+    "timestamp": "2025-11-14T09:00:00",
+    "eth_price": 3197.23,
+    "btc_price": 96480.35,
+    "eth_btc_ratio": 0.0331386650234996,
+    "market_summary": {
+      "eth_price": 3197.23,
+      "btc_price": 96480.35
+    }
+  },
+  {
+    "timestamp": "2025-11-14T10:00:00",
+    "eth_price": 3194.33,
+    "btc_price": 96740.61,
+    "eth_btc_ratio": 0.03301953543604904,
+    "market_summary": {
+      "eth_price": 3194.33,
+      "btc_price": 96740.61
+    }
+  },
+  {
+    "timestamp": "2025-11-14T11:00:00",
+    "eth_price": 3229.97,
+    "btc_price": 96968.42,
+    "eth_btc_ratio": 0.03330950426953435,
+    "market_summary": {
+      "eth_price": 3229.97,
+      "btc_price": 96968.42
+    }
+  },
+  {
+    "timestamp": "2025-11-14T12:00:00",
+    "eth_price": 3177.91,
+    "btc_price": 95798.04,
+    "eth_btc_ratio": 0.03317301690097209,
+    "market_summary": {
+      "eth_price": 3177.91,
+      "btc_price": 95798.04
+    }
+  },
+  {
+    "timestamp": "2025-11-14T13:00:00",
+    "eth_price": 3167.41,
+    "btc_price": 95024.73,
+    "eth_btc_ratio": 0.033332480923650085,
+    "market_summary": {
+      "eth_price": 3167.41,
+      "btc_price": 95024.73
+    }
+  },
+  {
+    "timestamp": "2025-11-14T14:00:00",
+    "eth_price": 3206.08,
+    "btc_price": 95727.17,
+    "eth_btc_ratio": 0.03349184980606864,
+    "market_summary": {
+      "eth_price": 3206.08,
+      "btc_price": 95727.17
+    }
+  },
+  {
+    "timestamp": "2025-11-14T15:00:00",
+    "eth_price": 3135.4,
+    "btc_price": 94318.28,
+    "eth_btc_ratio": 0.03324276057621068,
+    "market_summary": {
+      "eth_price": 3135.4,
+      "btc_price": 94318.28
+    }
+  },
+  {
+    "timestamp": "2025-11-14T16:00:00",
+    "eth_price": 3165.24,
+    "btc_price": 94992.83,
+    "eth_btc_ratio": 0.033320830635322686,
+    "market_summary": {
+      "eth_price": 3165.24,
+      "btc_price": 94992.83
+    }
+  },
+  {
+    "timestamp": "2025-11-14T17:00:00",
+    "eth_price": 3156.7,
+    "btc_price": 95116.15,
+    "eth_btc_ratio": 0.03318784454585262,
+    "market_summary": {
+      "eth_price": 3156.7,
+      "btc_price": 95116.15
+    }
+  },
+  {
+    "timestamp": "2025-11-14T18:00:00",
+    "eth_price": 3110.38,
+    "btc_price": 94531.81,
+    "eth_btc_ratio": 0.032902998472154506,
+    "market_summary": {
+      "eth_price": 3110.38,
+      "btc_price": 94531.81
+    }
+  },
+  {
+    "timestamp": "2025-11-14T19:00:00",
+    "eth_price": 3139.2,
+    "btc_price": 95094.42,
+    "eth_btc_ratio": 0.03301140066893515,
+    "market_summary": {
+      "eth_price": 3139.2,
+      "btc_price": 95094.42
+    }
+  },
+  {
+    "timestamp": "2025-11-14T20:00:00",
+    "eth_price": 3171.72,
+    "btc_price": 95607.66,
+    "eth_btc_ratio": 0.033174329337210005,
+    "market_summary": {
+      "eth_price": 3171.72,
+      "btc_price": 95607.66
+    }
+  },
+  {
+    "timestamp": "2025-11-14T21:00:00",
+    "eth_price": 3191.37,
+    "btc_price": 96403.12,
+    "eth_btc_ratio": 0.03310442649573997,
+    "market_summary": {
+      "eth_price": 3191.37,
+      "btc_price": 96403.12
+    }
+  },
+  {
+    "timestamp": "2025-11-14T22:00:00",
+    "eth_price": 3177.72,
+    "btc_price": 96369.63,
+    "eth_btc_ratio": 0.032974288684100996,
+    "market_summary": {
+      "eth_price": 3177.72,
+      "btc_price": 96369.63
+    }
+  },
+  {
+    "timestamp": "2025-11-14T23:00:00",
+    "eth_price": 3170.61,
+    "btc_price": 96079.36,
+    "eth_btc_ratio": 0.03299990757640351,
+    "market_summary": {
+      "eth_price": 3170.61,
+      "btc_price": 96079.36
+    }
+  },
+  {
+    "timestamp": "2025-11-15T00:00:00",
+    "eth_price": 3177.63,
+    "btc_price": 96304.8,
+    "eth_btc_ratio": 0.03299555162359508,
+    "market_summary": {
+      "eth_price": 3177.63,
+      "btc_price": 96304.8
+    }
+  },
+  {
+    "timestamp": "2025-11-15T01:00:00",
+    "eth_price": 3174.27,
+    "btc_price": 96083.94,
+    "eth_btc_ratio": 0.033036426274775994,
+    "market_summary": {
+      "eth_price": 3174.27,
+      "btc_price": 96083.94
+    }
+  },
+  {
+    "timestamp": "2025-11-15T02:00:00",
+    "eth_price": 3175.1,
+    "btc_price": 96289.86,
+    "eth_btc_ratio": 0.03297439626560886,
+    "market_summary": {
+      "eth_price": 3175.1,
+      "btc_price": 96289.86
+    }
+  },
+  {
+    "timestamp": "2025-11-15T03:00:00",
+    "eth_price": 3141.48,
+    "btc_price": 95861.32,
+    "eth_btc_ratio": 0.03277109057125439,
+    "market_summary": {
+      "eth_price": 3141.48,
+      "btc_price": 95861.32
+    }
+  },
+  {
+    "timestamp": "2025-11-15T04:00:00",
+    "eth_price": 3151.18,
+    "btc_price": 95775.05,
+    "eth_btc_ratio": 0.03290188833104237,
+    "market_summary": {
+      "eth_price": 3151.18,
+      "btc_price": 95775.05
+    }
+  },
+  {
+    "timestamp": "2025-11-15T05:00:00",
+    "eth_price": 3167.39,
+    "btc_price": 95909,
+    "eth_btc_ratio": 0.03302495073455046,
+    "market_summary": {
+      "eth_price": 3167.39,
+      "btc_price": 95909
+    }
+  },
+  {
+    "timestamp": "2025-11-15T06:00:00",
+    "eth_price": 3150.76,
+    "btc_price": 95648.14,
+    "eth_btc_ratio": 0.03294115285461902,
+    "market_summary": {
+      "eth_price": 3150.76,
+      "btc_price": 95648.14
+    }
+  },
+  {
+    "timestamp": "2025-11-15T07:00:00",
+    "eth_price": 3160.91,
+    "btc_price": 95767.16,
+    "eth_btc_ratio": 0.03300619961999499,
+    "market_summary": {
+      "eth_price": 3160.91,
+      "btc_price": 95767.16
+    }
+  },
+  {
+    "timestamp": "2025-11-15T08:00:00",
+    "eth_price": 3191.16,
+    "btc_price": 96329.58,
+    "eth_btc_ratio": 0.03312751908603775,
+    "market_summary": {
+      "eth_price": 3191.16,
+      "btc_price": 96329.58
+    }
+  },
+  {
+    "timestamp": "2025-11-15T09:00:00",
+    "eth_price": 3176.53,
+    "btc_price": 96213.76,
+    "eth_btc_ratio": 0.033015340009578675,
+    "market_summary": {
+      "eth_price": 3176.53,
+      "btc_price": 96213.76
+    }
+  },
+  {
+    "timestamp": "2025-11-15T10:00:00",
+    "eth_price": 3184.66,
+    "btc_price": 96229.01,
+    "eth_btc_ratio": 0.03309459382362969,
+    "market_summary": {
+      "eth_price": 3184.66,
+      "btc_price": 96229.01
+    }
+  },
+  {
+    "timestamp": "2025-11-15T11:00:00",
+    "eth_price": 3184.44,
+    "btc_price": 96111.01,
+    "eth_btc_ratio": 0.03313293659071942,
+    "market_summary": {
+      "eth_price": 3184.44,
+      "btc_price": 96111.01
+    }
+  },
+  {
+    "timestamp": "2025-11-15T12:00:00",
+    "eth_price": 3213.29,
+    "btc_price": 96187.64,
+    "eth_btc_ratio": 0.0334064750938894,
+    "market_summary": {
+      "eth_price": 3213.29,
+      "btc_price": 96187.64
+    }
+  },
+  {
+    "timestamp": "2025-11-15T13:00:00",
+    "eth_price": 3206.41,
+    "btc_price": 96006.35,
+    "eth_btc_ratio": 0.03339789503506799,
+    "market_summary": {
+      "eth_price": 3206.41,
+      "btc_price": 96006.35
+    }
+  },
+  {
+    "timestamp": "2025-11-15T14:00:00",
+    "eth_price": 3196.23,
+    "btc_price": 95967.55,
+    "eth_btc_ratio": 0.033305320392153386,
+    "market_summary": {
+      "eth_price": 3196.23,
+      "btc_price": 95967.55
+    }
+  },
+  {
+    "timestamp": "2025-11-15T15:00:00",
+    "eth_price": 3172.86,
+    "btc_price": 95229.73,
+    "eth_btc_ratio": 0.03331795648270766,
+    "market_summary": {
+      "eth_price": 3172.86,
+      "btc_price": 95229.73
+    }
+  },
+  {
+    "timestamp": "2025-11-15T16:00:00",
+    "eth_price": 3156.04,
+    "btc_price": 95230.64,
+    "eth_btc_ratio": 0.03314101427859773,
+    "market_summary": {
+      "eth_price": 3156.04,
+      "btc_price": 95230.64
+    }
+  },
+  {
+    "timestamp": "2025-11-15T17:00:00",
+    "eth_price": 3169.78,
+    "btc_price": 95569.7,
+    "eth_btc_ratio": 0.03316720676113873,
+    "market_summary": {
+      "eth_price": 3169.78,
+      "btc_price": 95569.7
+    }
+  },
+  {
+    "timestamp": "2025-11-15T18:00:00",
+    "eth_price": 3166.61,
+    "btc_price": 95555.28,
+    "eth_btc_ratio": 0.03313903742420095,
+    "market_summary": {
+      "eth_price": 3166.61,
+      "btc_price": 95555.28
+    }
+  },
+  {
+    "timestamp": "2025-11-15T19:00:00",
+    "eth_price": 3151.51,
+    "btc_price": 95341.08,
+    "eth_btc_ratio": 0.03305511118607005,
+    "market_summary": {
+      "eth_price": 3151.51,
+      "btc_price": 95341.08
+    }
+  },
+  {
+    "timestamp": "2025-11-15T20:00:00",
+    "eth_price": 3149.08,
+    "btc_price": 95238.07,
+    "eth_btc_ratio": 0.03306534876231742,
+    "market_summary": {
+      "eth_price": 3149.08,
+      "btc_price": 95238.07
+    }
+  },
+  {
+    "timestamp": "2025-11-15T21:00:00",
+    "eth_price": 3201.03,
+    "btc_price": 95919.68,
+    "eth_btc_ratio": 0.03337198372638441,
+    "market_summary": {
+      "eth_price": 3201.03,
+      "btc_price": 95919.68
+    }
+  },
+  {
+    "timestamp": "2025-11-15T22:00:00",
+    "eth_price": 3201.21,
+    "btc_price": 95775.32,
+    "eth_btc_ratio": 0.03342416397042578,
+    "market_summary": {
+      "eth_price": 3201.21,
+      "btc_price": 95775.32
+    }
+  },
+  {
+    "timestamp": "2025-11-15T23:00:00",
+    "eth_price": 3192.46,
+    "btc_price": 95777.1,
+    "eth_btc_ratio": 0.03333218483332655,
+    "market_summary": {
+      "eth_price": 3192.46,
+      "btc_price": 95777.1
+    }
+  },
+  {
+    "timestamp": "2025-11-16T00:00:00",
+    "eth_price": 3202.98,
+    "btc_price": 95843.22,
+    "eth_btc_ratio": 0.033418952326518245,
+    "market_summary": {
+      "eth_price": 3202.98,
+      "btc_price": 95843.22
+    }
+  },
+  {
+    "timestamp": "2025-11-16T01:00:00",
+    "eth_price": 3199.21,
+    "btc_price": 95758.57,
+    "eth_btc_ratio": 0.03340912463500656,
+    "market_summary": {
+      "eth_price": 3199.21,
+      "btc_price": 95758.57
+    }
+  },
+  {
+    "timestamp": "2025-11-16T02:00:00",
+    "eth_price": 3217.54,
+    "btc_price": 96041.07,
+    "eth_btc_ratio": 0.0335017092166924,
+    "market_summary": {
+      "eth_price": 3217.54,
+      "btc_price": 96041.07
+    }
+  },
+  {
+    "timestamp": "2025-11-16T03:00:00",
+    "eth_price": 3217.23,
+    "btc_price": 96064.36,
+    "eth_btc_ratio": 0.03349036000448033,
+    "market_summary": {
+      "eth_price": 3217.23,
+      "btc_price": 96064.36
+    }
+  },
+  {
+    "timestamp": "2025-11-16T04:00:00",
+    "eth_price": 3246.01,
+    "btc_price": 96569.95,
+    "eth_btc_ratio": 0.033613044223384195,
+    "market_summary": {
+      "eth_price": 3246.01,
+      "btc_price": 96569.95
+    }
+  },
+  {
+    "timestamp": "2025-11-16T05:00:00",
+    "eth_price": 3234.09,
+    "btc_price": 96393.96,
+    "eth_btc_ratio": 0.033550753594934785,
+    "market_summary": {
+      "eth_price": 3234.09,
+      "btc_price": 96393.96
+    }
+  },
+  {
+    "timestamp": "2025-11-16T06:00:00",
+    "eth_price": 3167.01,
+    "btc_price": 95593.83,
+    "eth_btc_ratio": 0.033129857857981004,
+    "market_summary": {
+      "eth_price": 3167.01,
+      "btc_price": 95593.83
+    }
+  },
+  {
+    "timestamp": "2025-11-16T07:00:00",
+    "eth_price": 3167.64,
+    "btc_price": 95709.52,
+    "eth_btc_ratio": 0.033096394172700896,
+    "market_summary": {
+      "eth_price": 3167.64,
+      "btc_price": 95709.52
+    }
+  },
+  {
+    "timestamp": "2025-11-16T08:00:00",
+    "eth_price": 3152.4,
+    "btc_price": 95386.66,
+    "eth_btc_ratio": 0.03304864642498228,
+    "market_summary": {
+      "eth_price": 3152.4,
+      "btc_price": 95386.66
+    }
+  },
+  {
+    "timestamp": "2025-11-16T09:00:00",
+    "eth_price": 3170.45,
+    "btc_price": 95498.74,
+    "eth_btc_ratio": 0.033198867335841285,
+    "market_summary": {
+      "eth_price": 3170.45,
+      "btc_price": 95498.74
+    }
+  },
+  {
+    "timestamp": "2025-11-16T10:00:00",
+    "eth_price": 3103.76,
+    "btc_price": 94522.55,
+    "eth_btc_ratio": 0.032836185650937266,
+    "market_summary": {
+      "eth_price": 3103.76,
+      "btc_price": 94522.55
+    }
+  },
+  {
+    "timestamp": "2025-11-16T11:00:00",
+    "eth_price": 3060.53,
+    "btc_price": 94183.06,
+    "eth_btc_ratio": 0.03249554643903055,
+    "market_summary": {
+      "eth_price": 3060.53,
+      "btc_price": 94183.06
+    }
+  },
+  {
+    "timestamp": "2025-11-16T12:00:00",
+    "eth_price": 3078.43,
+    "btc_price": 94335.27,
+    "eth_btc_ratio": 0.032632863615061465,
+    "market_summary": {
+      "eth_price": 3078.43,
+      "btc_price": 94335.27
+    }
+  },
+  {
+    "timestamp": "2025-11-16T13:00:00",
+    "eth_price": 3059.12,
+    "btc_price": 94022.52,
+    "eth_btc_ratio": 0.03253603498395916,
+    "market_summary": {
+      "eth_price": 3059.12,
+      "btc_price": 94022.52
+    }
+  },
+  {
+    "timestamp": "2025-11-16T14:00:00",
+    "eth_price": 3089.46,
+    "btc_price": 94001.86,
+    "eth_btc_ratio": 0.032865945418526825,
+    "market_summary": {
+      "eth_price": 3089.46,
+      "btc_price": 94001.86
+    }
+  },
+  {
+    "timestamp": "2025-11-16T15:00:00",
+    "eth_price": 3088.13,
+    "btc_price": 94084.75,
+    "eth_btc_ratio": 0.03282285386313935,
+    "market_summary": {
+      "eth_price": 3088.13,
+      "btc_price": 94084.75
+    }
+  },
+  {
+    "timestamp": "2025-11-16T16:00:00",
+    "eth_price": 3072.28,
+    "btc_price": 93484.59,
+    "eth_btc_ratio": 0.032864026038943964,
+    "market_summary": {
+      "eth_price": 3072.28,
+      "btc_price": 93484.59
+    }
+  },
+  {
+    "timestamp": "2025-11-16T17:00:00",
+    "eth_price": 3089.89,
+    "btc_price": 94173.86,
+    "eth_btc_ratio": 0.03281048477783537,
+    "market_summary": {
+      "eth_price": 3089.89,
+      "btc_price": 94173.86
+    }
+  },
+  {
+    "timestamp": "2025-11-16T18:00:00",
+    "eth_price": 3093.43,
+    "btc_price": 94244.44,
+    "eth_btc_ratio": 0.032823474785356035,
+    "market_summary": {
+      "eth_price": 3093.43,
+      "btc_price": 94244.44
+    }
+  },
+  {
+    "timestamp": "2025-11-16T19:00:00",
+    "eth_price": 3134.96,
+    "btc_price": 95280.53,
+    "eth_btc_ratio": 0.032902419833306974,
+    "market_summary": {
+      "eth_price": 3134.96,
+      "btc_price": 95280.53
+    }
+  },
+  {
+    "timestamp": "2025-11-16T20:00:00",
+    "eth_price": 3113.41,
+    "btc_price": 94757.72,
+    "eth_btc_ratio": 0.032856531372852785,
+    "market_summary": {
+      "eth_price": 3113.41,
+      "btc_price": 94757.72
+    }
+  },
+  {
+    "timestamp": "2025-11-16T21:00:00",
+    "eth_price": 3147.39,
+    "btc_price": 94946.16,
+    "eth_btc_ratio": 0.033149207930052146,
+    "market_summary": {
+      "eth_price": 3147.39,
+      "btc_price": 94946.16
+    }
+  },
+  {
+    "timestamp": "2025-11-16T22:00:00",
+    "eth_price": 3174.94,
+    "btc_price": 95468.15,
+    "eth_btc_ratio": 0.03325653634222513,
+    "market_summary": {
+      "eth_price": 3174.94,
+      "btc_price": 95468.15
+    }
+  },
+  {
+    "timestamp": "2025-11-16T23:00:00",
+    "eth_price": 3183.58,
+    "btc_price": 95084.95,
+    "eth_btc_ratio": 0.03348142897482725,
+    "market_summary": {
+      "eth_price": 3183.58,
+      "btc_price": 95084.95
+    }
+  },
+  {
+    "timestamp": "2025-11-17T00:00:00",
+    "eth_price": 3184.73,
+    "btc_price": 95105.52,
+    "eth_btc_ratio": 0.03348627924015346,
+    "market_summary": {
+      "eth_price": 3184.73,
+      "btc_price": 95105.52
+    }
+  },
+  {
+    "timestamp": "2025-11-17T01:00:00",
+    "eth_price": 3192.33,
+    "btc_price": 95246.31,
+    "eth_btc_ratio": 0.033516574027907226,
+    "market_summary": {
+      "eth_price": 3192.33,
+      "btc_price": 95246.31
+    }
+  },
+  {
+    "timestamp": "2025-11-17T02:00:00",
+    "eth_price": 3196.71,
+    "btc_price": 95618.34,
+    "eth_btc_ratio": 0.0334319754975876,
+    "market_summary": {
+      "eth_price": 3196.71,
+      "btc_price": 95618.34
+    }
+  },
+  {
+    "timestamp": "2025-11-17T03:00:00",
+    "eth_price": 3188.29,
+    "btc_price": 95586.67,
+    "eth_btc_ratio": 0.033354964661913636,
+    "market_summary": {
+      "eth_price": 3188.29,
+      "btc_price": 95586.67
+    }
+  },
+  {
+    "timestamp": "2025-11-17T04:00:00",
+    "eth_price": 3192.99,
+    "btc_price": 95618.6,
+    "eth_btc_ratio": 0.03339298002689853,
+    "market_summary": {
+      "eth_price": 3192.99,
+      "btc_price": 95618.6
+    }
+  },
+  {
+    "timestamp": "2025-11-17T05:00:00",
+    "eth_price": 3194.71,
+    "btc_price": 95613.74,
+    "eth_btc_ratio": 0.033412666422210864,
+    "market_summary": {
+      "eth_price": 3194.71,
+      "btc_price": 95613.74
+    }
+  },
+  {
+    "timestamp": "2025-11-17T06:00:00",
+    "eth_price": 3202.2,
+    "btc_price": 95525.35,
+    "eth_btc_ratio": 0.033521991806363435,
+    "market_summary": {
+      "eth_price": 3202.2,
+      "btc_price": 95525.35
+    }
+  },
+  {
+    "timestamp": "2025-11-17T07:00:00",
+    "eth_price": 3182.06,
+    "btc_price": 95279.29,
+    "eth_btc_ratio": 0.033397184214953746,
+    "market_summary": {
+      "eth_price": 3182.06,
+      "btc_price": 95279.29
+    }
+  },
+  {
+    "timestamp": "2025-11-17T08:00:00",
+    "eth_price": 3119.41,
+    "btc_price": 93912.56,
+    "eth_btc_ratio": 0.0332161108162742,
+    "market_summary": {
+      "eth_price": 3119.41,
+      "btc_price": 93912.56
+    }
+  },
+  {
+    "timestamp": "2025-11-17T09:00:00",
+    "eth_price": 3150.07,
+    "btc_price": 94718.37,
+    "eth_btc_ratio": 0.033257223493183004,
+    "market_summary": {
+      "eth_price": 3150.07,
+      "btc_price": 94718.37
+    }
+  },
+  {
+    "timestamp": "2025-11-17T10:00:00",
+    "eth_price": 3118.36,
+    "btc_price": 93902.53,
+    "eth_btc_ratio": 0.03320847691750158,
+    "market_summary": {
+      "eth_price": 3118.36,
+      "btc_price": 93902.53
+    }
+  },
+  {
+    "timestamp": "2025-11-17T11:00:00",
+    "eth_price": 3132.35,
+    "btc_price": 94253.69,
+    "eth_btc_ratio": 0.03323318163989123,
+    "market_summary": {
+      "eth_price": 3132.35,
+      "btc_price": 94253.69
+    }
+  },
+  {
+    "timestamp": "2025-11-17T12:00:00",
+    "eth_price": 3056.27,
+    "btc_price": 92718.29,
+    "eth_btc_ratio": 0.032962967716509875,
+    "market_summary": {
+      "eth_price": 3056.27,
+      "btc_price": 92718.29
+    }
+  },
+  {
+    "timestamp": "2025-11-17T13:00:00",
+    "eth_price": 3022.5,
+    "btc_price": 92489.59,
+    "eth_btc_ratio": 0.032679353427774956,
+    "market_summary": {
+      "eth_price": 3022.5,
+      "btc_price": 92489.59
+    }
+  },
+  {
+    "timestamp": "2025-11-17T14:00:00",
+    "eth_price": 2978.96,
+    "btc_price": 91614.43,
+    "eth_btc_ratio": 0.0325162750016564,
+    "market_summary": {
+      "eth_price": 2978.96,
+      "btc_price": 91614.43
+    }
+  },
+  {
+    "timestamp": "2025-11-17T15:00:00",
+    "eth_price": 3003.54,
+    "btc_price": 91908.42,
+    "eth_btc_ratio": 0.032679704427516,
+    "market_summary": {
+      "eth_price": 3003.54,
+      "btc_price": 91908.42
+    }
+  },
+  {
+    "timestamp": "2025-11-17T16:00:00",
+    "eth_price": 3005.86,
+    "btc_price": 91874.37,
+    "eth_btc_ratio": 0.03271706788302331,
+    "market_summary": {
+      "eth_price": 3005.86,
+      "btc_price": 91874.37
+    }
+  },
+  {
+    "timestamp": "2025-11-17T17:00:00",
+    "eth_price": 3020.54,
+    "btc_price": 92187.61,
+    "eth_btc_ratio": 0.032765140564984814,
+    "market_summary": {
+      "eth_price": 3020.54,
+      "btc_price": 92187.61
+    }
+  },
+  {
+    "timestamp": "2025-11-17T18:00:00",
+    "eth_price": 3028.29,
+    "btc_price": 92141.25,
+    "eth_btc_ratio": 0.0328657360302796,
+    "market_summary": {
+      "eth_price": 3028.29,
+      "btc_price": 92141.25
+    }
+  },
+  {
+    "timestamp": "2025-11-17T19:00:00",
+    "eth_price": 3029.75,
+    "btc_price": 92097.46,
+    "eth_btc_ratio": 0.032897215623536195,
+    "market_summary": {
+      "eth_price": 3029.75,
+      "btc_price": 92097.46
+    }
+  },
+  {
+    "timestamp": "2025-11-17T20:00:00",
+    "eth_price": 3015.22,
+    "btc_price": 91671.8,
+    "eth_btc_ratio": 0.032891467168747635,
+    "market_summary": {
+      "eth_price": 3015.22,
+      "btc_price": 91671.8
+    }
+  },
+  {
+    "timestamp": "2025-11-17T21:00:00",
+    "eth_price": 2982.62,
+    "btc_price": 90808.97,
+    "eth_btc_ratio": 0.032844993176334894,
+    "market_summary": {
+      "eth_price": 2982.62,
+      "btc_price": 90808.97
+    }
+  },
+  {
+    "timestamp": "2025-11-17T22:00:00",
+    "eth_price": 3021.35,
+    "btc_price": 90787.41,
+    "eth_btc_ratio": 0.03327939413625744,
+    "market_summary": {
+      "eth_price": 3021.35,
+      "btc_price": 90787.41
+    }
+  },
+  {
+    "timestamp": "2025-11-17T23:00:00",
+    "eth_price": 3003.06,
+    "btc_price": 90033.41,
+    "eth_btc_ratio": 0.03335495123421405,
+    "market_summary": {
+      "eth_price": 3003.06,
+      "btc_price": 90033.41
+    }
+  },
+  {
+    "timestamp": "2025-11-18T00:00:00",
+    "eth_price": 3009.06,
+    "btc_price": 90157.5,
+    "eth_btc_ratio": 0.03337559271275268,
+    "market_summary": {
+      "eth_price": 3009.06,
+      "btc_price": 90157.5
+    }
+  },
+  {
+    "timestamp": "2025-11-18T01:00:00",
+    "eth_price": 2986.78,
+    "btc_price": 89581.54,
+    "eth_btc_ratio": 0.03334146744965537,
+    "market_summary": {
+      "eth_price": 2986.78,
+      "btc_price": 89581.54
+    }
+  },
+  {
+    "timestamp": "2025-11-18T02:00:00",
+    "eth_price": 3021.54,
+    "btc_price": 90433.97,
+    "eth_btc_ratio": 0.03341155983752565,
+    "market_summary": {
+      "eth_price": 3021.54,
+      "btc_price": 90433.97
+    }
+  },
+  {
+    "timestamp": "2025-11-18T03:00:00",
+    "eth_price": 3057.58,
+    "btc_price": 91165.22,
+    "eth_btc_ratio": 0.033538886869356535,
+    "market_summary": {
+      "eth_price": 3057.58,
+      "btc_price": 91165.22
+    }
+  },
+  {
+    "timestamp": "2025-11-18T04:00:00",
+    "eth_price": 3057.65,
+    "btc_price": 91343.86,
+    "eth_btc_ratio": 0.033474061639173124,
+    "market_summary": {
+      "eth_price": 3057.65,
+      "btc_price": 91343.86
+    }
+  },
+  {
+    "timestamp": "2025-11-18T05:00:00",
+    "eth_price": 3063.08,
+    "btc_price": 91519.46,
+    "eth_btc_ratio": 0.0334691660112505,
+    "market_summary": {
+      "eth_price": 3063.08,
+      "btc_price": 91519.46
+    }
+  },
+  {
+    "timestamp": "2025-11-18T06:00:00",
+    "eth_price": 3054.48,
+    "btc_price": 91457.55,
+    "eth_btc_ratio": 0.033397789466260576,
+    "market_summary": {
+      "eth_price": 3054.48,
+      "btc_price": 91457.55
+    }
+  },
+  {
+    "timestamp": "2025-11-18T07:00:00",
+    "eth_price": 3046.45,
+    "btc_price": 91450.82,
+    "eth_btc_ratio": 0.033312440500806874,
+    "market_summary": {
+      "eth_price": 3046.45,
+      "btc_price": 91450.82
+    }
+  },
+  {
+    "timestamp": "2025-11-18T08:00:00",
+    "eth_price": 3045.48,
+    "btc_price": 91417.42,
+    "eth_btc_ratio": 0.03331400076703105,
+    "market_summary": {
+      "eth_price": 3045.48,
+      "btc_price": 91417.42
+    }
+  },
+  {
+    "timestamp": "2025-11-18T09:00:00",
+    "eth_price": 3055.36,
+    "btc_price": 91312.1,
+    "eth_btc_ratio": 0.033460625700208406,
+    "market_summary": {
+      "eth_price": 3055.36,
+      "btc_price": 91312.1
+    }
+  },
+  {
+    "timestamp": "2025-11-18T10:00:00",
+    "eth_price": 3104.68,
+    "btc_price": 92870.39,
+    "eth_btc_ratio": 0.033430246174265016,
+    "market_summary": {
+      "eth_price": 3104.68,
+      "btc_price": 92870.39
+    }
+  },
+  {
+    "timestamp": "2025-11-18T11:00:00",
+    "eth_price": 3150.64,
+    "btc_price": 93465.16,
+    "eth_btc_ratio": 0.03370924524175639,
+    "market_summary": {
+      "eth_price": 3150.64,
+      "btc_price": 93465.16
+    }
+  },
+  {
+    "timestamp": "2025-11-18T12:00:00",
+    "eth_price": 3134.2,
+    "btc_price": 93230.73,
+    "eth_btc_ratio": 0.03361767091172621,
+    "market_summary": {
+      "eth_price": 3134.2,
+      "btc_price": 93230.73
+    }
+  },
+  {
+    "timestamp": "2025-11-18T13:00:00",
+    "eth_price": 3159.26,
+    "btc_price": 93302.38,
+    "eth_btc_ratio": 0.03386044386006016,
+    "market_summary": {
+      "eth_price": 3159.26,
+      "btc_price": 93302.38
+    }
+  },
+  {
+    "timestamp": "2025-11-18T14:00:00",
+    "eth_price": 3144.38,
+    "btc_price": 93148.27,
+    "eth_btc_ratio": 0.03375671926059389,
+    "market_summary": {
+      "eth_price": 3144.38,
+      "btc_price": 93148.27
+    }
+  },
+  {
+    "timestamp": "2025-11-18T15:00:00",
+    "eth_price": 3121.39,
+    "btc_price": 92772.62,
+    "eth_btc_ratio": 0.033645595004215684,
+    "market_summary": {
+      "eth_price": 3121.39,
+      "btc_price": 92772.62
+    }
+  },
+  {
+    "timestamp": "2025-11-18T16:00:00",
+    "eth_price": 3097.13,
+    "btc_price": 92469.43,
+    "eth_btc_ratio": 0.033493555654014524,
+    "market_summary": {
+      "eth_price": 3097.13,
+      "btc_price": 92469.43
+    }
+  },
+  {
+    "timestamp": "2025-11-18T17:00:00",
+    "eth_price": 3124.15,
+    "btc_price": 93136.8,
+    "eth_btc_ratio": 0.03354366909749959,
+    "market_summary": {
+      "eth_price": 3124.15,
+      "btc_price": 93136.8
+    }
+  },
+  {
+    "timestamp": "2025-11-18T18:00:00",
+    "eth_price": 3122.36,
+    "btc_price": 92946.24,
+    "eth_btc_ratio": 0.0335931824676286,
+    "market_summary": {
+      "eth_price": 3122.36,
+      "btc_price": 92946.24
+    }
+  },
+  {
+    "timestamp": "2025-11-18T19:00:00",
+    "eth_price": 3099.08,
+    "btc_price": 92389.69,
+    "eth_btc_ratio": 0.03354356963423083,
+    "market_summary": {
+      "eth_price": 3099.08,
+      "btc_price": 92389.69
+    }
+  },
+  {
+    "timestamp": "2025-11-18T20:00:00",
+    "eth_price": 3103.57,
+    "btc_price": 92412.73,
+    "eth_btc_ratio": 0.03358379305535071,
+    "market_summary": {
+      "eth_price": 3103.57,
+      "btc_price": 92412.73
+    }
+  },
+  {
+    "timestamp": "2025-11-18T21:00:00",
+    "eth_price": 3112.27,
+    "btc_price": 92529.08,
+    "eth_btc_ratio": 0.03363558786059474,
+    "market_summary": {
+      "eth_price": 3112.27,
+      "btc_price": 92529.08
+    }
+  },
+  {
+    "timestamp": "2025-11-18T22:00:00",
+    "eth_price": 3071.2,
+    "btc_price": 91840.04,
+    "eth_btc_ratio": 0.0334407519857352,
+    "market_summary": {
+      "eth_price": 3071.2,
+      "btc_price": 91840.04
+    }
+  },
+  {
+    "timestamp": "2025-11-18T23:00:00",
+    "eth_price": 3046.76,
+    "btc_price": 91119.49,
+    "eth_btc_ratio": 0.033436973802201925,
+    "market_summary": {
+      "eth_price": 3046.76,
+      "btc_price": 91119.49
+    }
+  },
+  {
+    "timestamp": "2025-11-19T00:00:00",
+    "eth_price": 3015.69,
+    "btc_price": 90409.08,
+    "eth_btc_ratio": 0.033356052290323054,
+    "market_summary": {
+      "eth_price": 3015.69,
+      "btc_price": 90409.08
+    }
+  },
+  {
+    "timestamp": "2025-11-19T01:00:00",
+    "eth_price": 3039.55,
+    "btc_price": 90934.95,
+    "eth_btc_ratio": 0.033425542104548366,
+    "market_summary": {
+      "eth_price": 3039.55,
+      "btc_price": 90934.95
+    }
+  },
+  {
+    "timestamp": "2025-11-19T02:00:00",
+    "eth_price": 3084.06,
+    "btc_price": 91830.14,
+    "eth_btc_ratio": 0.03358439832499439,
+    "market_summary": {
+      "eth_price": 3084.06,
+      "btc_price": 91830.14
+    }
+  },
+  {
+    "timestamp": "2025-11-19T03:00:00",
+    "eth_price": 3078.75,
+    "btc_price": 91433.82,
+    "eth_btc_ratio": 0.03367189514776917,
+    "market_summary": {
+      "eth_price": 3078.75,
+      "btc_price": 91433.82
+    }
+  },
+  {
+    "timestamp": "2025-11-19T04:00:00",
+    "eth_price": 3086.57,
+    "btc_price": 91472.75,
+    "eth_btc_ratio": 0.033743054625557885,
+    "market_summary": {
+      "eth_price": 3086.57,
+      "btc_price": 91472.75
+    }
+  },
+  {
+    "timestamp": "2025-11-19T05:00:00",
+    "eth_price": 3089.84,
+    "btc_price": 91261.88,
+    "eth_btc_ratio": 0.033856852390066916,
+    "market_summary": {
+      "eth_price": 3089.84,
+      "btc_price": 91261.88
+    }
+  },
+  {
+    "timestamp": "2025-11-19T06:00:00",
+    "eth_price": 3081.69,
+    "btc_price": 91367.9,
+    "eth_btc_ratio": 0.03372836630807975,
+    "market_summary": {
+      "eth_price": 3081.69,
+      "btc_price": 91367.9
+    }
+  },
+  {
+    "timestamp": "2025-11-19T07:00:00",
+    "eth_price": 3098.68,
+    "btc_price": 91731.7,
+    "eth_btc_ratio": 0.03377981657376894,
+    "market_summary": {
+      "eth_price": 3098.68,
+      "btc_price": 91731.7
+    }
+  },
+  {
+    "timestamp": "2025-11-19T08:00:00",
+    "eth_price": 3065.55,
+    "btc_price": 91353.42,
+    "eth_btc_ratio": 0.03355703595990167,
+    "market_summary": {
+      "eth_price": 3065.55,
+      "btc_price": 91353.42
+    }
+  },
+  {
+    "timestamp": "2025-11-19T09:00:00",
+    "eth_price": 3059.4,
+    "btc_price": 91678.89,
+    "eth_btc_ratio": 0.03337082287972728,
+    "market_summary": {
+      "eth_price": 3059.4,
+      "btc_price": 91678.89
+    }
+  },
+  {
+    "timestamp": "2025-11-19T10:00:00",
+    "eth_price": 2971.13,
+    "btc_price": 89895.82,
+    "eth_btc_ratio": 0.033050813708579554,
+    "market_summary": {
+      "eth_price": 2971.13,
+      "btc_price": 89895.82
+    }
+  },
+  {
+    "timestamp": "2025-11-19T11:00:00",
+    "eth_price": 2948.11,
+    "btc_price": 89850.73,
+    "eth_btc_ratio": 0.03281119697079812,
+    "market_summary": {
+      "eth_price": 2948.11,
+      "btc_price": 89850.73
+    }
+  },
+  {
+    "timestamp": "2025-11-19T12:00:00",
+    "eth_price": 2920.87,
+    "btc_price": 89436.52,
+    "eth_btc_ratio": 0.03265858286972704,
+    "market_summary": {
+      "eth_price": 2920.87,
+      "btc_price": 89436.52
+    }
+  },
+  {
+    "timestamp": "2025-11-19T13:00:00",
+    "eth_price": 2896.48,
+    "btc_price": 89152.41,
+    "eth_btc_ratio": 0.03248908246002548,
+    "market_summary": {
+      "eth_price": 2896.48,
+      "btc_price": 89152.41
+    }
+  },
+  {
+    "timestamp": "2025-11-19T14:00:00",
+    "eth_price": 2878.23,
+    "btc_price": 88798.23,
+    "eth_btc_ratio": 0.03241314607284402,
+    "market_summary": {
+      "eth_price": 2878.23,
+      "btc_price": 88798.23
+    }
+  },
+  {
+    "timestamp": "2025-11-19T15:00:00",
+    "eth_price": 2942.44,
+    "btc_price": 89471.4,
+    "eth_btc_ratio": 0.03288693370171921,
+    "market_summary": {
+      "eth_price": 2942.44,
+      "btc_price": 89471.4
+    }
+  },
+  {
+    "timestamp": "2025-11-19T16:00:00",
+    "eth_price": 2988.98,
+    "btc_price": 90534.38,
+    "eth_btc_ratio": 0.033014861315668144,
+    "market_summary": {
+      "eth_price": 2988.98,
+      "btc_price": 90534.38
+    }
+  },
+  {
+    "timestamp": "2025-11-19T17:00:00",
+    "eth_price": 2982.18,
+    "btc_price": 90409.12,
+    "eth_btc_ratio": 0.03298538908464102,
+    "market_summary": {
+      "eth_price": 2982.18,
+      "btc_price": 90409.12
+    }
+  },
+  {
+    "timestamp": "2025-11-19T18:00:00",
+    "eth_price": 3023.23,
+    "btc_price": 91483.02,
+    "eth_btc_ratio": 0.0330468976647251,
+    "market_summary": {
+      "eth_price": 3023.23,
+      "btc_price": 91483.02
+    }
+  },
+  {
+    "timestamp": "2025-11-19T19:00:00",
+    "eth_price": 3017.11,
+    "btc_price": 91823.43,
+    "eth_btc_ratio": 0.03285773576526166,
+    "market_summary": {
+      "eth_price": 3017.11,
+      "btc_price": 91823.43
+    }
+  },
+  {
+    "timestamp": "2025-11-19T20:00:00",
+    "eth_price": 3045.37,
+    "btc_price": 92521.1,
+    "eth_btc_ratio": 0.032915410646868655,
+    "market_summary": {
+      "eth_price": 3045.37,
+      "btc_price": 92521.1
+    }
+  },
+  {
+    "timestamp": "2025-11-19T21:00:00",
+    "eth_price": 3041.57,
+    "btc_price": 92523.35,
+    "eth_btc_ratio": 0.03287353949030164,
+    "market_summary": {
+      "eth_price": 3041.57,
+      "btc_price": 92523.35
+    }
+  },
+  {
+    "timestamp": "2025-11-19T22:00:00",
+    "eth_price": 3036.74,
+    "btc_price": 92382.66,
+    "eth_btc_ratio": 0.03287132022394679,
+    "market_summary": {
+      "eth_price": 3036.74,
+      "btc_price": 92382.66
+    }
+  },
+  {
+    "timestamp": "2025-11-19T23:00:00",
+    "eth_price": 3051.93,
+    "btc_price": 92891.62,
+    "eth_btc_ratio": 0.03285473974939828,
+    "market_summary": {
+      "eth_price": 3051.93,
+      "btc_price": 92891.62
+    }
+  },
+  {
+    "timestamp": "2025-11-20T00:00:00",
+    "eth_price": 3033.21,
+    "btc_price": 92555.4,
+    "eth_btc_ratio": 0.03277183178939316,
+    "market_summary": {
+      "eth_price": 3033.21,
+      "btc_price": 92555.4
+    }
+  },
+  {
+    "timestamp": "2025-11-20T01:00:00",
+    "eth_price": 3018.4,
+    "btc_price": 91905.74,
+    "eth_btc_ratio": 0.03284234477628927,
+    "market_summary": {
+      "eth_price": 3018.4,
+      "btc_price": 91905.74
+    }
+  },
+  {
+    "timestamp": "2025-11-20T02:00:00",
+    "eth_price": 3036.88,
+    "btc_price": 92245.69,
+    "eth_btc_ratio": 0.032921646528959785,
+    "market_summary": {
+      "eth_price": 3036.88,
+      "btc_price": 92245.69
+    }
+  },
+  {
+    "timestamp": "2025-11-20T03:00:00",
+    "eth_price": 3028.69,
+    "btc_price": 92053.5,
+    "eth_btc_ratio": 0.03290141059275313,
+    "market_summary": {
+      "eth_price": 3028.69,
+      "btc_price": 92053.5
+    }
+  },
+  {
+    "timestamp": "2025-11-20T04:00:00",
+    "eth_price": 3008.73,
+    "btc_price": 91821.95,
+    "eth_btc_ratio": 0.03276700178987704,
+    "market_summary": {
+      "eth_price": 3008.73,
+      "btc_price": 91821.95
+    }
+  },
+  {
+    "timestamp": "2025-11-20T05:00:00",
+    "eth_price": 3012.6,
+    "btc_price": 91729.47,
+    "eth_btc_ratio": 0.03284222616788258,
+    "market_summary": {
+      "eth_price": 3012.6,
+      "btc_price": 91729.47
+    }
+  },
+  {
+    "timestamp": "2025-11-20T06:00:00",
+    "eth_price": 3020.99,
+    "btc_price": 91867.03,
+    "eth_btc_ratio": 0.03288437647325705,
+    "market_summary": {
+      "eth_price": 3020.99,
+      "btc_price": 91867.03
+    }
+  },
+  {
+    "timestamp": "2025-11-20T07:00:00",
+    "eth_price": 3026,
+    "btc_price": 91763.99,
+    "eth_btc_ratio": 0.0329758982799244,
+    "market_summary": {
+      "eth_price": 3026,
+      "btc_price": 91763.99
+    }
+  },
+  {
+    "timestamp": "2025-11-20T08:00:00",
+    "eth_price": 2997.47,
+    "btc_price": 91465.21,
+    "eth_btc_ratio": 0.03277169538013415,
+    "market_summary": {
+      "eth_price": 2997.47,
+      "btc_price": 91465.21
+    }
+  },
+  {
+    "timestamp": "2025-11-20T09:00:00",
+    "eth_price": 2998.59,
+    "btc_price": 91023.32,
+    "eth_btc_ratio": 0.03294309634058613,
+    "market_summary": {
+      "eth_price": 2998.59,
+      "btc_price": 91023.32
+    }
+  },
+  {
+    "timestamp": "2025-11-20T10:00:00",
+    "eth_price": 2952.46,
+    "btc_price": 89779.12,
+    "eth_btc_ratio": 0.03288582022189569,
+    "market_summary": {
+      "eth_price": 2952.46,
+      "btc_price": 89779.12
+    }
+  },
+  {
+    "timestamp": "2025-11-20T11:00:00",
+    "eth_price": 2859.34,
+    "btc_price": 87804.87,
+    "eth_btc_ratio": 0.03256470854065384,
+    "market_summary": {
+      "eth_price": 2859.34,
+      "btc_price": 87804.87
+    }
+  },
+  {
+    "timestamp": "2025-11-20T12:00:00",
+    "eth_price": 2831.14,
+    "btc_price": 87160.09,
+    "eth_btc_ratio": 0.032482068341141,
+    "market_summary": {
+      "eth_price": 2831.14,
+      "btc_price": 87160.09
+    }
+  },
+  {
+    "timestamp": "2025-11-20T13:00:00",
+    "eth_price": 2811.23,
+    "btc_price": 86415.74,
+    "eth_btc_ratio": 0.032531457810810856,
+    "market_summary": {
+      "eth_price": 2811.23,
+      "btc_price": 86415.74
+    }
+  },
+  {
+    "timestamp": "2025-11-20T14:00:00",
+    "eth_price": 2844.57,
+    "btc_price": 86821.93,
+    "eth_btc_ratio": 0.03276326614715891,
+    "market_summary": {
+      "eth_price": 2844.57,
+      "btc_price": 86821.93
+    }
+  },
+  {
+    "timestamp": "2025-11-20T15:00:00",
+    "eth_price": 2831.79,
+    "btc_price": 86352.37,
+    "eth_btc_ratio": 0.03279342535705737,
+    "market_summary": {
+      "eth_price": 2831.79,
+      "btc_price": 86352.37
+    }
+  },
+  {
+    "timestamp": "2025-11-20T16:00:00",
+    "eth_price": 2876.48,
+    "btc_price": 87218.18,
+    "eth_btc_ratio": 0.03298028002877382,
+    "market_summary": {
+      "eth_price": 2876.48,
+      "btc_price": 87218.18
+    }
+  },
+  {
+    "timestamp": "2025-11-20T17:00:00",
+    "eth_price": 2883.33,
+    "btc_price": 87988.42,
+    "eth_btc_ratio": 0.03276942579489437,
+    "market_summary": {
+      "eth_price": 2883.33,
+      "btc_price": 87988.42
+    }
+  },
+  {
+    "timestamp": "2025-11-20T18:00:00",
+    "eth_price": 2830.93,
+    "btc_price": 86553.58,
+    "eth_btc_ratio": 0.032707254858782266,
+    "market_summary": {
+      "eth_price": 2830.93,
+      "btc_price": 86553.58
+    }
+  },
+  {
+    "timestamp": "2025-11-20T19:00:00",
+    "eth_price": 2857.96,
+    "btc_price": 87188.48,
+    "eth_btc_ratio": 0.03277910109225439,
+    "market_summary": {
+      "eth_price": 2857.96,
+      "btc_price": 87188.48
+    }
+  },
+  {
+    "timestamp": "2025-11-20T20:00:00",
+    "eth_price": 2858.71,
+    "btc_price": 86973.59,
+    "eth_btc_ratio": 0.032868713364597235,
+    "market_summary": {
+      "eth_price": 2858.71,
+      "btc_price": 86973.59
+    }
+  },
+  {
+    "timestamp": "2025-11-20T21:00:00",
+    "eth_price": 2782.77,
+    "btc_price": 85380.09,
+    "eth_btc_ratio": 0.03259272741455297,
+    "market_summary": {
+      "eth_price": 2782.77,
+      "btc_price": 85380.09
+    }
+  },
+  {
+    "timestamp": "2025-11-20T22:00:00",
+    "eth_price": 2806.26,
+    "btc_price": 85745.68,
+    "eth_btc_ratio": 0.032727712929677626,
+    "market_summary": {
+      "eth_price": 2806.26,
+      "btc_price": 85745.68
+    }
+  },
+  {
+    "timestamp": "2025-11-20T23:00:00",
+    "eth_price": 2816.07,
+    "btc_price": 85966.95,
+    "eth_btc_ratio": 0.03275758881756303,
+    "market_summary": {
+      "eth_price": 2816.07,
+      "btc_price": 85966.95
+    }
+  },
+  {
+    "timestamp": "2025-11-21T00:00:00",
+    "eth_price": 2806.23,
+    "btc_price": 86095.11,
+    "eth_btc_ratio": 0.032594534114655294,
+    "market_summary": {
+      "eth_price": 2806.23,
+      "btc_price": 86095.11
+    }
+  },
+  {
+    "timestamp": "2025-11-21T01:00:00",
+    "eth_price": 2787.28,
+    "btc_price": 85491.56,
+    "eth_btc_ratio": 0.032602984434954754,
+    "market_summary": {
+      "eth_price": 2787.28,
+      "btc_price": 85491.56
+    }
+  },
+  {
+    "timestamp": "2025-11-21T02:00:00",
+    "eth_price": 2716.83,
+    "btc_price": 83939.76,
+    "eth_btc_ratio": 0.03236642563667087,
+    "market_summary": {
+      "eth_price": 2716.83,
+      "btc_price": 83939.76
+    }
+  },
+  {
+    "timestamp": "2025-11-21T03:00:00",
+    "eth_price": 2735.3,
+    "btc_price": 83554.98,
+    "eth_btc_ratio": 0.032736528690450295,
+    "market_summary": {
+      "eth_price": 2735.3,
+      "btc_price": 83554.98
+    }
+  },
+  {
+    "timestamp": "2025-11-21T04:00:00",
+    "eth_price": 2678.53,
+    "btc_price": 82124.28,
+    "eth_btc_ratio": 0.03261556752765443,
+    "market_summary": {
+      "eth_price": 2678.53,
+      "btc_price": 82124.28
+    }
+  },
+  {
+    "timestamp": "2025-11-21T05:00:00",
+    "eth_price": 2694.02,
+    "btc_price": 82625.26,
+    "eth_btc_ratio": 0.03260528317853403,
+    "market_summary": {
+      "eth_price": 2694.02,
+      "btc_price": 82625.26
+    }
+  },
+  {
+    "timestamp": "2025-11-21T06:00:00",
+    "eth_price": 2685.44,
+    "btc_price": 82226.99,
+    "eth_btc_ratio": 0.032658862984039666,
+    "market_summary": {
+      "eth_price": 2685.44,
+      "btc_price": 82226.99
+    }
+  },
+  {
+    "timestamp": "2025-11-21T07:00:00",
+    "eth_price": 2724.52,
+    "btc_price": 83192.89,
+    "eth_btc_ratio": 0.03274943327488683,
+    "market_summary": {
+      "eth_price": 2724.52,
+      "btc_price": 83192.89
+    }
+  },
+  {
+    "timestamp": "2025-11-21T08:00:00",
+    "eth_price": 2739.24,
+    "btc_price": 84037.64,
+    "eth_btc_ratio": 0.03259539415909347,
+    "market_summary": {
+      "eth_price": 2739.24,
+      "btc_price": 84037.64
+    }
+  },
+  {
+    "timestamp": "2025-11-21T09:00:00",
+    "eth_price": 2768.05,
+    "btc_price": 84791.57,
+    "eth_btc_ratio": 0.03264534434260387,
+    "market_summary": {
+      "eth_price": 2768.05,
+      "btc_price": 84791.57
+    }
+  },
+  {
+    "timestamp": "2025-11-21T10:00:00",
+    "eth_price": 2703.21,
+    "btc_price": 82864.05,
+    "eth_btc_ratio": 0.03262222881937342,
+    "market_summary": {
+      "eth_price": 2703.21,
+      "btc_price": 82864.05
+    }
+  },
+  {
+    "timestamp": "2025-11-21T11:00:00",
+    "eth_price": 2760.86,
+    "btc_price": 84838.26,
+    "eth_btc_ratio": 0.03254262876207033,
+    "market_summary": {
+      "eth_price": 2760.86,
+      "btc_price": 84838.26
+    }
+  },
+  {
+    "timestamp": "2025-11-21T12:00:00",
+    "eth_price": 2778.71,
+    "btc_price": 84821.59,
+    "eth_btc_ratio": 0.03275946607461615,
+    "market_summary": {
+      "eth_price": 2778.71,
+      "btc_price": 84821.59
+    }
+  },
+  {
+    "timestamp": "2025-11-21T13:00:00",
+    "eth_price": 2777.49,
+    "btc_price": 84531.79,
+    "eth_btc_ratio": 0.03285734278192855,
+    "market_summary": {
+      "eth_price": 2777.49,
+      "btc_price": 84531.79
+    }
+  },
+  {
+    "timestamp": "2025-11-21T14:00:00",
+    "eth_price": 2750.27,
+    "btc_price": 84157.3,
+    "eth_btc_ratio": 0.03268011212336898,
+    "market_summary": {
+      "eth_price": 2750.27,
+      "btc_price": 84157.3
+    }
+  },
+  {
+    "timestamp": "2025-11-21T15:00:00",
+    "eth_price": 2736.62,
+    "btc_price": 84514.58,
+    "eth_btc_ratio": 0.03238044843860077,
+    "market_summary": {
+      "eth_price": 2736.62,
+      "btc_price": 84514.58
+    }
+  },
+  {
+    "timestamp": "2025-11-21T16:00:00",
+    "eth_price": 2765.57,
+    "btc_price": 85137.95,
+    "eth_btc_ratio": 0.03248339900126795,
+    "market_summary": {
+      "eth_price": 2765.57,
+      "btc_price": 85137.95
+    }
+  },
+  {
+    "timestamp": "2025-11-21T17:00:00",
+    "eth_price": 2720.71,
+    "btc_price": 84246,
+    "eth_btc_ratio": 0.032294827054103456,
+    "market_summary": {
+      "eth_price": 2720.71,
+      "btc_price": 84246
+    }
+  },
+  {
+    "timestamp": "2025-11-21T18:00:00",
+    "eth_price": 2764.76,
+    "btc_price": 85087.62,
+    "eth_btc_ratio": 0.0324930935898783,
+    "market_summary": {
+      "eth_price": 2764.76,
+      "btc_price": 85087.62
+    }
+  },
+  {
+    "timestamp": "2025-11-21T19:00:00",
+    "eth_price": 2764.8,
+    "btc_price": 84690.55,
+    "eth_btc_ratio": 0.032645909136261364,
+    "market_summary": {
+      "eth_price": 2764.8,
+      "btc_price": 84690.55
+    }
+  },
+  {
+    "timestamp": "2025-11-21T20:00:00",
+    "eth_price": 2773.17,
+    "btc_price": 85117.08,
+    "eth_btc_ratio": 0.03258065243779509,
+    "market_summary": {
+      "eth_price": 2773.17,
+      "btc_price": 85117.08
+    }
+  },
+  {
+    "timestamp": "2025-11-21T21:00:00",
+    "eth_price": 2751.62,
+    "btc_price": 84476.6,
+    "eth_btc_ratio": 0.032572570392274305,
+    "market_summary": {
+      "eth_price": 2751.62,
+      "btc_price": 84476.6
+    }
+  },
+  {
+    "timestamp": "2025-11-21T22:00:00",
+    "eth_price": 2751.18,
+    "btc_price": 84395.73,
+    "eth_btc_ratio": 0.03259856867166147,
+    "market_summary": {
+      "eth_price": 2751.18,
+      "btc_price": 84395.73
+    }
+  },
+  {
+    "timestamp": "2025-11-21T23:00:00",
+    "eth_price": 2745.6,
+    "btc_price": 84193.56,
+    "eth_btc_ratio": 0.032610570214633997,
+    "market_summary": {
+      "eth_price": 2745.6,
+      "btc_price": 84193.56
+    }
+  },
+  {
+    "timestamp": "2025-11-22T00:00:00",
+    "eth_price": 2742.87,
+    "btc_price": 84231.81,
+    "eth_btc_ratio": 0.032563351066538876,
+    "market_summary": {
+      "eth_price": 2742.87,
+      "btc_price": 84231.81
+    }
+  },
+  {
+    "timestamp": "2025-11-22T01:00:00",
+    "eth_price": 2764.69,
+    "btc_price": 84592.79,
+    "eth_btc_ratio": 0.03268233616600186,
+    "market_summary": {
+      "eth_price": 2764.69,
+      "btc_price": 84592.79
+    }
+  },
+  {
+    "timestamp": "2025-11-22T02:00:00",
+    "eth_price": 2754.86,
+    "btc_price": 84535.47,
+    "eth_btc_ratio": 0.03258821415436621,
+    "market_summary": {
+      "eth_price": 2754.86,
+      "btc_price": 84535.47
+    }
+  },
+  {
+    "timestamp": "2025-11-22T03:00:00",
+    "eth_price": 2728.7,
+    "btc_price": 83978.08,
+    "eth_btc_ratio": 0.032493002936004246,
+    "market_summary": {
+      "eth_price": 2728.7,
+      "btc_price": 83978.08
+    }
+  },
+  {
+    "timestamp": "2025-11-22T04:00:00",
+    "eth_price": 2724.37,
+    "btc_price": 83879.12,
+    "eth_btc_ratio": 0.03247971604852316,
+    "market_summary": {
+      "eth_price": 2724.37,
+      "btc_price": 83879.12
+    }
+  },
+  {
+    "timestamp": "2025-11-22T05:00:00",
+    "eth_price": 2711.57,
+    "btc_price": 83654.61,
+    "eth_btc_ratio": 0.032413874142740016,
+    "market_summary": {
+      "eth_price": 2711.57,
+      "btc_price": 83654.61
+    }
+  },
+  {
+    "timestamp": "2025-11-22T06:00:00",
+    "eth_price": 2733.79,
+    "btc_price": 84051.6,
+    "eth_btc_ratio": 0.03252513931918012,
+    "market_summary": {
+      "eth_price": 2733.79,
+      "btc_price": 84051.6
+    }
+  },
+  {
+    "timestamp": "2025-11-22T07:00:00",
+    "eth_price": 2719.87,
+    "btc_price": 83844.35,
+    "eth_btc_ratio": 0.03243951440973661,
+    "market_summary": {
+      "eth_price": 2719.87,
+      "btc_price": 83844.35
+    }
+  },
+  {
+    "timestamp": "2025-11-22T08:00:00",
+    "eth_price": 2718.24,
+    "btc_price": 83903.88,
+    "eth_btc_ratio": 0.032397071506109126,
+    "market_summary": {
+      "eth_price": 2718.24,
+      "btc_price": 83903.88
+    }
+  },
+  {
+    "timestamp": "2025-11-22T09:00:00",
+    "eth_price": 2744.84,
+    "btc_price": 84445.78,
+    "eth_btc_ratio": 0.0325041701314145,
+    "market_summary": {
+      "eth_price": 2744.84,
+      "btc_price": 84445.78
+    }
+  },
+  {
+    "timestamp": "2025-11-22T10:00:00",
+    "eth_price": 2737.78,
+    "btc_price": 84239.59,
+    "eth_btc_ratio": 0.03249992076172261,
+    "market_summary": {
+      "eth_price": 2737.78,
+      "btc_price": 84239.59
+    }
+  },
+  {
+    "timestamp": "2025-11-22T11:00:00",
+    "eth_price": 2754.24,
+    "btc_price": 84659.85,
+    "eth_btc_ratio": 0.03253301299258148,
+    "market_summary": {
+      "eth_price": 2754.24,
+      "btc_price": 84659.85
+    }
+  },
+  {
+    "timestamp": "2025-11-22T12:00:00",
+    "eth_price": 2748.81,
+    "btc_price": 84516.66,
+    "eth_btc_ratio": 0.03252388345682378,
+    "market_summary": {
+      "eth_price": 2748.81,
+      "btc_price": 84516.66
+    }
+  },
+  {
+    "timestamp": "2025-11-22T13:00:00",
+    "eth_price": 2751.31,
+    "btc_price": 84616.08,
+    "eth_btc_ratio": 0.03251521460223636,
+    "market_summary": {
+      "eth_price": 2751.31,
+      "btc_price": 84616.08
+    }
+  },
+  {
+    "timestamp": "2025-11-22T14:00:00",
+    "eth_price": 2749.54,
+    "btc_price": 84567.26,
+    "eth_btc_ratio": 0.03251305528877251,
+    "market_summary": {
+      "eth_price": 2749.54,
+      "btc_price": 84567.26
+    }
+  },
+  {
+    "timestamp": "2025-11-22T15:00:00",
+    "eth_price": 2739.97,
+    "btc_price": 84427.92,
+    "eth_btc_ratio": 0.03245336376876275,
+    "market_summary": {
+      "eth_price": 2739.97,
+      "btc_price": 84427.92
+    }
+  },
+  {
+    "timestamp": "2025-11-22T16:00:00",
+    "eth_price": 2746.37,
+    "btc_price": 84370.56,
+    "eth_btc_ratio": 0.032551283291233336,
+    "market_summary": {
+      "eth_price": 2746.37,
+      "btc_price": 84370.56
+    }
+  },
+  {
+    "timestamp": "2025-11-22T17:00:00",
+    "eth_price": 2787.6,
+    "btc_price": 85040.38,
+    "eth_btc_ratio": 0.032779721821562885,
+    "market_summary": {
+      "eth_price": 2787.6,
+      "btc_price": 85040.38
+    }
+  },
+  {
+    "timestamp": "2025-11-22T18:00:00",
+    "eth_price": 2768.91,
+    "btc_price": 84696.98,
+    "eth_btc_ratio": 0.032691956667168065,
+    "market_summary": {
+      "eth_price": 2768.91,
+      "btc_price": 84696.98
+    }
+  },
+  {
+    "timestamp": "2025-11-22T19:00:00",
+    "eth_price": 2771.74,
+    "btc_price": 84924.62,
+    "eth_btc_ratio": 0.032637649718067624,
+    "market_summary": {
+      "eth_price": 2771.74,
+      "btc_price": 84924.62
+    }
+  },
+  {
+    "timestamp": "2025-11-22T20:00:00",
+    "eth_price": 2807.35,
+    "btc_price": 85838.99,
+    "eth_btc_ratio": 0.0327048349473823,
+    "market_summary": {
+      "eth_price": 2807.35,
+      "btc_price": 85838.99
+    }
+  },
+  {
+    "timestamp": "2025-11-22T21:00:00",
+    "eth_price": 2819.93,
+    "btc_price": 85960.98,
+    "eth_btc_ratio": 0.032804767930751835,
+    "market_summary": {
+      "eth_price": 2819.93,
+      "btc_price": 85960.98
+    }
+  },
+  {
+    "timestamp": "2025-11-22T22:00:00",
+    "eth_price": 2823.52,
+    "btc_price": 86274.71,
+    "eth_btc_ratio": 0.03272708769464423,
+    "market_summary": {
+      "eth_price": 2823.52,
+      "btc_price": 86274.71
+    }
+  },
+  {
+    "timestamp": "2025-11-22T23:00:00",
+    "eth_price": 2826.66,
+    "btc_price": 86519.08,
+    "eth_btc_ratio": 0.03267094379644351,
+    "market_summary": {
+      "eth_price": 2826.66,
+      "btc_price": 86519.08
+    }
+  },
+  {
+    "timestamp": "2025-11-23T00:00:00",
+    "eth_price": 2824.19,
+    "btc_price": 86318.52,
+    "eth_btc_ratio": 0.032718239376671426,
+    "market_summary": {
+      "eth_price": 2824.19,
+      "btc_price": 86318.52
+    }
+  },
+  {
+    "timestamp": "2025-11-23T01:00:00",
+    "eth_price": 2809.23,
+    "btc_price": 85832.93,
+    "eth_btc_ratio": 0.032729046998628615,
+    "market_summary": {
+      "eth_price": 2809.23,
+      "btc_price": 85832.93
+    }
+  },
+  {
+    "timestamp": "2025-11-23T02:00:00",
+    "eth_price": 2792.71,
+    "btc_price": 85740.7,
+    "eth_btc_ratio": 0.0325715791916791,
+    "market_summary": {
+      "eth_price": 2792.71,
+      "btc_price": 85740.7
+    }
+  },
+  {
+    "timestamp": "2025-11-23T03:00:00",
+    "eth_price": 2810.44,
+    "btc_price": 86106.69,
+    "eth_btc_ratio": 0.032639043493600785,
+    "market_summary": {
+      "eth_price": 2810.44,
+      "btc_price": 86106.69
+    }
+  },
+  {
+    "timestamp": "2025-11-23T04:00:00",
+    "eth_price": 2815.48,
+    "btc_price": 86377.26,
+    "eth_btc_ratio": 0.03259515293724297,
+    "market_summary": {
+      "eth_price": 2815.48,
+      "btc_price": 86377.26
+    }
+  },
+  {
+    "timestamp": "2025-11-23T05:00:00",
+    "eth_price": 2807.54,
+    "btc_price": 86038.42,
+    "eth_btc_ratio": 0.03263123613846,
+    "market_summary": {
+      "eth_price": 2807.54,
+      "btc_price": 86038.42
+    }
+  },
+  {
+    "timestamp": "2025-11-23T06:00:00",
+    "eth_price": 2814.61,
+    "btc_price": 86298.34,
+    "eth_btc_ratio": 0.03261487996176984,
+    "market_summary": {
+      "eth_price": 2814.61,
+      "btc_price": 86298.34
+    }
+  },
+  {
+    "timestamp": "2025-11-23T07:00:00",
+    "eth_price": 2833.98,
+    "btc_price": 86501.08,
+    "eth_btc_ratio": 0.032762365510349695,
+    "market_summary": {
+      "eth_price": 2833.98,
+      "btc_price": 86501.08
+    }
+  },
+  {
+    "timestamp": "2025-11-23T08:00:00",
+    "eth_price": 2843.11,
+    "btc_price": 86900.95,
+    "eth_btc_ratio": 0.032716673408058256,
+    "market_summary": {
+      "eth_price": 2843.11,
+      "btc_price": 86900.95
+    }
+  },
+  {
+    "timestamp": "2025-11-23T09:00:00",
+    "eth_price": 2813.85,
+    "btc_price": 86531.77,
+    "eth_btc_ratio": 0.03251811444513385,
+    "market_summary": {
+      "eth_price": 2813.85,
+      "btc_price": 86531.77
+    }
+  },
+  {
+    "timestamp": "2025-11-23T10:00:00",
+    "eth_price": 2835.62,
+    "btc_price": 87071.93,
+    "eth_btc_ratio": 0.0325664080260998,
+    "market_summary": {
+      "eth_price": 2835.62,
+      "btc_price": 87071.93
+    }
+  },
+  {
+    "timestamp": "2025-11-23T11:00:00",
+    "eth_price": 2799.21,
+    "btc_price": 86670.81,
+    "eth_btc_ratio": 0.032297032876466715,
+    "market_summary": {
+      "eth_price": 2799.21,
+      "btc_price": 86670.81
+    }
+  },
+  {
+    "timestamp": "2025-11-23T12:00:00",
+    "eth_price": 2791.88,
+    "btc_price": 86730.42,
+    "eth_btc_ratio": 0.03219032030514784,
+    "market_summary": {
+      "eth_price": 2791.88,
+      "btc_price": 86730.42
+    }
+  },
+  {
+    "timestamp": "2025-11-23T13:00:00",
+    "eth_price": 2807.91,
+    "btc_price": 86979.37,
+    "eth_btc_ratio": 0.03228248261628016,
+    "market_summary": {
+      "eth_price": 2807.91,
+      "btc_price": 86979.37
+    }
+  },
+  {
+    "timestamp": "2025-11-23T14:00:00",
+    "eth_price": 2821.93,
+    "btc_price": 87315.39,
+    "eth_btc_ratio": 0.032318815732255216,
+    "market_summary": {
+      "eth_price": 2821.93,
+      "btc_price": 87315.39
+    }
+  },
+  {
+    "timestamp": "2025-11-23T15:00:00",
+    "eth_price": 2827.96,
+    "btc_price": 87472.01,
+    "eth_btc_ratio": 0.03232988472541102,
+    "market_summary": {
+      "eth_price": 2827.96,
+      "btc_price": 87472.01
+    }
+  },
+  {
+    "timestamp": "2025-11-23T16:00:00",
+    "eth_price": 2841.2,
+    "btc_price": 87987.1,
+    "eth_btc_ratio": 0.03229109721766031,
+    "market_summary": {
+      "eth_price": 2841.2,
+      "btc_price": 87987.1
+    }
+  },
+  {
+    "timestamp": "2025-11-23T17:00:00",
+    "eth_price": 2838.18,
+    "btc_price": 88001.62,
+    "eth_btc_ratio": 0.032251451734638524,
+    "market_summary": {
+      "eth_price": 2838.18,
+      "btc_price": 88001.62
+    }
+  },
+  {
+    "timestamp": "2025-11-23T18:00:00",
+    "eth_price": 2801.51,
+    "btc_price": 86823.45,
+    "eth_btc_ratio": 0.032266743604406414,
+    "market_summary": {
+      "eth_price": 2801.51,
+      "btc_price": 86823.45
+    }
+  },
+  {
+    "timestamp": "2025-11-23T19:00:00",
+    "eth_price": 2787.47,
+    "btc_price": 86723.88,
+    "eth_btc_ratio": 0.032141896787828216,
+    "market_summary": {
+      "eth_price": 2787.47,
+      "btc_price": 86723.88
+    }
+  },
+  {
+    "timestamp": "2025-11-23T20:00:00",
+    "eth_price": 2805.25,
+    "btc_price": 87048.68,
+    "eth_btc_ratio": 0.03222622100645294,
+    "market_summary": {
+      "eth_price": 2805.25,
+      "btc_price": 87048.68
+    }
+  },
+  {
+    "timestamp": "2025-11-23T21:00:00",
+    "eth_price": 2839.47,
+    "btc_price": 87500.01,
+    "eth_btc_ratio": 0.032451082005590624,
+    "market_summary": {
+      "eth_price": 2839.47,
+      "btc_price": 87500.01
+    }
+  },
+  {
+    "timestamp": "2025-11-23T22:00:00",
+    "eth_price": 2855.76,
+    "btc_price": 87435.62,
+    "eth_btc_ratio": 0.03266128838567166,
+    "market_summary": {
+      "eth_price": 2855.76,
+      "btc_price": 87435.62
+    }
+  },
+  {
+    "timestamp": "2025-11-23T23:00:00",
+    "eth_price": 2823.95,
+    "btc_price": 86712.12,
+    "eth_btc_ratio": 0.03256695834446211,
+    "market_summary": {
+      "eth_price": 2823.95,
+      "btc_price": 86712.12
+    }
+  },
+  {
+    "timestamp": "2025-11-24T00:00:00",
+    "eth_price": 2866.1,
+    "btc_price": 87443.9,
+    "eth_btc_ratio": 0.0327764429537109,
+    "market_summary": {
+      "eth_price": 2866.1,
+      "btc_price": 87443.9
+    }
+  },
+  {
+    "timestamp": "2025-11-24T01:00:00",
+    "eth_price": 2838.36,
+    "btc_price": 86883.93,
+    "eth_btc_ratio": 0.03266841175347386,
+    "market_summary": {
+      "eth_price": 2838.36,
+      "btc_price": 86883.93
+    }
+  },
+  {
+    "timestamp": "2025-11-24T02:00:00",
+    "eth_price": 2829.26,
+    "btc_price": 87025.78,
+    "eth_btc_ratio": 0.032510596285376586,
+    "market_summary": {
+      "eth_price": 2829.26,
+      "btc_price": 87025.78
+    }
+  },
+  {
+    "timestamp": "2025-11-24T03:00:00",
+    "eth_price": 2838.08,
+    "btc_price": 86934.74,
+    "eth_btc_ratio": 0.032646097520968025,
+    "market_summary": {
+      "eth_price": 2838.08,
+      "btc_price": 86934.74
+    }
+  },
+  {
+    "timestamp": "2025-11-24T04:00:00",
+    "eth_price": 2796.95,
+    "btc_price": 85922.96,
+    "eth_btc_ratio": 0.0325518348064359,
+    "market_summary": {
+      "eth_price": 2796.95,
+      "btc_price": 85922.96
+    }
+  },
+  {
+    "timestamp": "2025-11-24T05:00:00",
+    "eth_price": 2798.16,
+    "btc_price": 86025.61,
+    "eth_btc_ratio": 0.032527057930772006,
+    "market_summary": {
+      "eth_price": 2798.16,
+      "btc_price": 86025.61
+    }
+  },
+  {
+    "timestamp": "2025-11-24T06:00:00",
+    "eth_price": 2802.31,
+    "btc_price": 86236.81,
+    "eth_btc_ratio": 0.032495520184478065,
+    "market_summary": {
+      "eth_price": 2802.31,
+      "btc_price": 86236.81
+    }
+  },
+  {
+    "timestamp": "2025-11-24T07:00:00",
+    "eth_price": 2802.85,
+    "btc_price": 85975.69,
+    "eth_btc_ratio": 0.032600494395566934,
+    "market_summary": {
+      "eth_price": 2802.85,
+      "btc_price": 85975.69
+    }
+  },
+  {
+    "timestamp": "2025-11-24T08:00:00",
+    "eth_price": 2814.28,
+    "btc_price": 86122.8,
+    "eth_btc_ratio": 0.032677525579753564,
+    "market_summary": {
+      "eth_price": 2814.28,
+      "btc_price": 86122.8
+    }
+  },
+  {
+    "timestamp": "2025-11-24T09:00:00",
+    "eth_price": 2829.41,
+    "btc_price": 86113.12,
+    "eth_btc_ratio": 0.03285689799649577,
+    "market_summary": {
+      "eth_price": 2829.41,
+      "btc_price": 86113.12
+    }
+  },
+  {
+    "timestamp": "2025-11-24T10:00:00",
+    "eth_price": 2845.41,
+    "btc_price": 86585.27,
+    "eth_btc_ratio": 0.0328625180703369,
+    "market_summary": {
+      "eth_price": 2845.41,
+      "btc_price": 86585.27
+    }
+  },
+  {
+    "timestamp": "2025-11-24T11:00:00",
+    "eth_price": 2858.04,
+    "btc_price": 87157.97,
+    "eth_btc_ratio": 0.032791493422804595,
+    "market_summary": {
+      "eth_price": 2858.04,
+      "btc_price": 87157.97
+    }
+  },
+  {
+    "timestamp": "2025-11-24T12:00:00",
+    "eth_price": 2939.25,
+    "btc_price": 88354.89,
+    "eth_btc_ratio": 0.033266410042500194,
+    "market_summary": {
+      "eth_price": 2939.25,
+      "btc_price": 88354.89
+    }
+  },
+  {
+    "timestamp": "2025-11-24T13:00:00",
+    "eth_price": 2957.04,
+    "btc_price": 88707.66,
+    "eth_btc_ratio": 0.03333466354540295,
+    "market_summary": {
+      "eth_price": 2957.04,
+      "btc_price": 88707.66
+    }
+  },
+  {
+    "timestamp": "2025-11-24T14:00:00",
+    "eth_price": 2958.75,
+    "btc_price": 88322.37,
+    "eth_btc_ratio": 0.03349944074190944,
+    "market_summary": {
+      "eth_price": 2958.75,
+      "btc_price": 88322.37
+    }
+  },
+  {
+    "timestamp": "2025-11-24T15:00:00",
+    "eth_price": 2972.49,
+    "btc_price": 89095.08,
+    "eth_btc_ratio": 0.033363121734668176,
+    "market_summary": {
+      "eth_price": 2972.49,
+      "btc_price": 89095.08
+    }
+  },
+  {
+    "timestamp": "2025-11-24T16:00:00",
+    "eth_price": 2959.09,
+    "btc_price": 88765.56,
+    "eth_btc_ratio": 0.03333601455339211,
+    "market_summary": {
+      "eth_price": 2959.09,
+      "btc_price": 88765.56
+    }
+  },
+  {
+    "timestamp": "2025-11-24T17:00:00",
+    "eth_price": 2960.48,
+    "btc_price": 88632.18,
+    "eth_btc_ratio": 0.03340186374745606,
+    "market_summary": {
+      "eth_price": 2960.48,
+      "btc_price": 88632.18
+    }
+  },
+  {
+    "timestamp": "2025-11-24T18:00:00",
+    "eth_price": 2953.06,
+    "btc_price": 88288.33,
+    "eth_btc_ratio": 0.033447908687365586,
+    "market_summary": {
+      "eth_price": 2953.06,
+      "btc_price": 88288.33
+    }
+  },
+  {
+    "timestamp": "2025-11-24T19:00:00",
+    "eth_price": 2942.9,
+    "btc_price": 88090.81,
+    "eth_btc_ratio": 0.033407571118939654,
+    "market_summary": {
+      "eth_price": 2942.9,
+      "btc_price": 88090.81
+    }
+  },
+  {
+    "timestamp": "2025-11-24T20:00:00",
+    "eth_price": 2918.59,
+    "btc_price": 87725.9,
+    "eth_btc_ratio": 0.0332694221432895,
+    "market_summary": {
+      "eth_price": 2918.59,
+      "btc_price": 87725.9
+    }
+  },
+  {
+    "timestamp": "2025-11-24T21:00:00",
+    "eth_price": 2930.55,
+    "btc_price": 87897.17,
+    "eth_btc_ratio": 0.03334066386892775,
+    "market_summary": {
+      "eth_price": 2930.55,
+      "btc_price": 87897.17
+    }
+  },
+  {
+    "timestamp": "2025-11-24T22:00:00",
+    "eth_price": 2911.66,
+    "btc_price": 87802.9,
+    "eth_btc_ratio": 0.03316131927305362,
+    "market_summary": {
+      "eth_price": 2911.66,
+      "btc_price": 87802.9
+    }
+  },
+  {
+    "timestamp": "2025-11-24T23:00:00",
+    "eth_price": 2937.42,
+    "btc_price": 88329.74,
+    "eth_btc_ratio": 0.033255164115732705,
+    "market_summary": {
+      "eth_price": 2937.42,
+      "btc_price": 88329.74
+    }
+  },
+  {
+    "timestamp": "2025-11-25T00:00:00",
+    "eth_price": 2928.55,
+    "btc_price": 88106.81,
+    "eth_btc_ratio": 0.033238633880854386,
+    "market_summary": {
+      "eth_price": 2928.55,
+      "btc_price": 88106.81
+    }
+  },
+  {
+    "timestamp": "2025-11-25T01:00:00",
+    "eth_price": 2922.5,
+    "btc_price": 87998.91,
+    "eth_btc_ratio": 0.03321063863177396,
+    "market_summary": {
+      "eth_price": 2922.5,
+      "btc_price": 87998.91
+    }
+  },
+  {
+    "timestamp": "2025-11-25T02:00:00",
+    "eth_price": 2902.62,
+    "btc_price": 87392.27,
+    "eth_btc_ratio": 0.03321369269845033,
+    "market_summary": {
+      "eth_price": 2902.62,
+      "btc_price": 87392.27
+    }
+  },
+  {
+    "timestamp": "2025-11-25T03:00:00",
+    "eth_price": 2871.8,
+    "btc_price": 87008.02,
+    "eth_btc_ratio": 0.0330061527661473,
+    "market_summary": {
+      "eth_price": 2871.8,
+      "btc_price": 87008.02
+    }
+  },
+  {
+    "timestamp": "2025-11-25T04:00:00",
+    "eth_price": 2891.85,
+    "btc_price": 87226.83,
+    "eth_btc_ratio": 0.03315321673388796,
+    "market_summary": {
+      "eth_price": 2891.85,
+      "btc_price": 87226.83
+    }
+  },
+  {
+    "timestamp": "2025-11-25T05:00:00",
+    "eth_price": 2898.38,
+    "btc_price": 87398.34,
+    "eth_btc_ratio": 0.03316287242984249,
+    "market_summary": {
+      "eth_price": 2898.38,
+      "btc_price": 87398.34
+    }
+  },
+  {
+    "timestamp": "2025-11-25T06:00:00",
+    "eth_price": 2890.9,
+    "btc_price": 87350.04,
+    "eth_btc_ratio": 0.03309557728880262,
+    "market_summary": {
+      "eth_price": 2890.9,
+      "btc_price": 87350.04
+    }
+  },
+  {
+    "timestamp": "2025-11-25T07:00:00",
+    "eth_price": 2926.83,
+    "btc_price": 87498.38,
+    "eth_btc_ratio": 0.033450105019087205,
+    "market_summary": {
+      "eth_price": 2926.83,
+      "btc_price": 87498.38
+    }
+  },
+  {
+    "timestamp": "2025-11-25T08:00:00",
+    "eth_price": 2906.72,
+    "btc_price": 87051.52,
+    "eth_btc_ratio": 0.033390801217485916,
+    "market_summary": {
+      "eth_price": 2906.72,
+      "btc_price": 87051.52
+    }
+  },
+  {
+    "timestamp": "2025-11-25T09:00:00",
+    "eth_price": 2880.46,
+    "btc_price": 86715.66,
+    "eth_btc_ratio": 0.03321729892847497,
+    "market_summary": {
+      "eth_price": 2880.46,
+      "btc_price": 86715.66
+    }
+  },
+  {
+    "timestamp": "2025-11-25T10:00:00",
+    "eth_price": 2894.54,
+    "btc_price": 86960.35,
+    "eth_btc_ratio": 0.033285744595094195,
+    "market_summary": {
+      "eth_price": 2894.54,
+      "btc_price": 86960.35
+    }
+  },
+  {
+    "timestamp": "2025-11-25T11:00:00",
+    "eth_price": 2928.15,
+    "btc_price": 87085.78,
+    "eth_btc_ratio": 0.033623744312791366,
+    "market_summary": {
+      "eth_price": 2928.15,
+      "btc_price": 87085.78
+    }
+  },
+  {
+    "timestamp": "2025-11-25T12:00:00",
+    "eth_price": 2935.52,
+    "btc_price": 87592.63,
+    "eth_btc_ratio": 0.03351332183997672,
+    "market_summary": {
+      "eth_price": 2935.52,
+      "btc_price": 87592.63
+    }
+  },
+  {
+    "timestamp": "2025-11-25T13:00:00",
+    "eth_price": 2923.36,
+    "btc_price": 87209.49,
+    "eth_btc_ratio": 0.03352112252921098,
+    "market_summary": {
+      "eth_price": 2923.36,
+      "btc_price": 87209.49
+    }
+  },
+  {
+    "timestamp": "2025-11-25T14:00:00",
+    "eth_price": 2921.88,
+    "btc_price": 86854.43,
+    "eth_btc_ratio": 0.033641116521057134,
+    "market_summary": {
+      "eth_price": 2921.88,
+      "btc_price": 86854.43
+    }
+  },
+  {
+    "timestamp": "2025-11-25T15:00:00",
+    "eth_price": 2929.86,
+    "btc_price": 87380.85,
+    "eth_btc_ratio": 0.03352977225559147,
+    "market_summary": {
+      "eth_price": 2929.86,
+      "btc_price": 87380.85
+    }
+  },
+  {
+    "timestamp": "2025-11-25T16:00:00",
+    "eth_price": 2930.37,
+    "btc_price": 87021.08,
+    "eth_btc_ratio": 0.03367425455992962,
+    "market_summary": {
+      "eth_price": 2930.37,
+      "btc_price": 87021.08
+    }
+  },
+  {
+    "timestamp": "2025-11-25T17:00:00",
+    "eth_price": 2969.91,
+    "btc_price": 87621.11,
+    "eth_btc_ratio": 0.033894914136559096,
+    "market_summary": {
+      "eth_price": 2969.91,
+      "btc_price": 87621.11
+    }
+  },
+  {
+    "timestamp": "2025-11-25T18:00:00",
+    "eth_price": 2958.83,
+    "btc_price": 87340.82,
+    "eth_btc_ratio": 0.033876828726819824,
+    "market_summary": {
+      "eth_price": 2958.83,
+      "btc_price": 87340.82
+    }
+  },
+  {
+    "timestamp": "2025-11-25T19:00:00",
+    "eth_price": 2953.65,
+    "btc_price": 87553.86,
+    "eth_btc_ratio": 0.033735234517358804,
+    "market_summary": {
+      "eth_price": 2953.65,
+      "btc_price": 87553.86
+    }
+  },
+  {
+    "timestamp": "2025-11-25T20:00:00",
+    "eth_price": 2969.48,
+    "btc_price": 87901.28,
+    "eth_btc_ratio": 0.0337819881576241,
+    "market_summary": {
+      "eth_price": 2969.48,
+      "btc_price": 87901.28
+    }
+  },
+  {
+    "timestamp": "2025-11-25T21:00:00",
+    "eth_price": 2956.11,
+    "btc_price": 87692.82,
+    "eth_btc_ratio": 0.033709829379417834,
+    "market_summary": {
+      "eth_price": 2956.11,
+      "btc_price": 87692.82
+    }
+  },
+  {
+    "timestamp": "2025-11-25T22:00:00",
+    "eth_price": 2926.24,
+    "btc_price": 87101.61,
+    "eth_btc_ratio": 0.03359570506216819,
+    "market_summary": {
+      "eth_price": 2926.24,
+      "btc_price": 87101.61
+    }
+  },
+  {
+    "timestamp": "2025-11-25T23:00:00",
+    "eth_price": 2930.58,
+    "btc_price": 87212.04,
+    "eth_btc_ratio": 0.033602929136848536,
+    "market_summary": {
+      "eth_price": 2930.58,
+      "btc_price": 87212.04
+    }
+  },
+  {
+    "timestamp": "2025-11-26T00:00:00",
+    "eth_price": 2943.5,
+    "btc_price": 87500.35,
+    "eth_btc_ratio": 0.033639865440538236,
+    "market_summary": {
+      "eth_price": 2943.5,
+      "btc_price": 87500.35
+    }
+  },
+  {
+    "timestamp": "2025-11-26T01:00:00",
+    "eth_price": 2945.94,
+    "btc_price": 87783.42,
+    "eth_btc_ratio": 0.033559184638739296,
+    "market_summary": {
+      "eth_price": 2945.94,
+      "btc_price": 87783.42
+    }
+  },
+  {
+    "timestamp": "2025-11-26T02:00:00",
+    "eth_price": 2943.88,
+    "btc_price": 87916.86,
+    "eth_btc_ratio": 0.03348481736040163,
+    "market_summary": {
+      "eth_price": 2943.88,
+      "btc_price": 87916.86
+    }
+  },
+  {
+    "timestamp": "2025-11-26T03:00:00",
+    "eth_price": 2912.42,
+    "btc_price": 87398.18,
+    "eth_btc_ratio": 0.033323577218656045,
+    "market_summary": {
+      "eth_price": 2912.42,
+      "btc_price": 87398.18
+    }
+  },
+  {
+    "timestamp": "2025-11-26T04:00:00",
+    "eth_price": 2906.38,
+    "btc_price": 86812.6,
+    "eth_btc_ratio": 0.033478780729986196,
+    "market_summary": {
+      "eth_price": 2906.38,
+      "btc_price": 86812.6
+    }
+  },
+  {
+    "timestamp": "2025-11-26T05:00:00",
+    "eth_price": 2913.53,
+    "btc_price": 86934.74,
+    "eth_btc_ratio": 0.033513989919334894,
+    "market_summary": {
+      "eth_price": 2913.53,
+      "btc_price": 86934.74
+    }
+  },
+  {
+    "timestamp": "2025-11-26T06:00:00",
+    "eth_price": 2914,
+    "btc_price": 87082.65,
+    "eth_btc_ratio": 0.03346246353320667,
+    "market_summary": {
+      "eth_price": 2914,
+      "btc_price": 87082.65
+    }
+  },
+  {
+    "timestamp": "2025-11-26T07:00:00",
+    "eth_price": 2901.27,
+    "btc_price": 86634.33,
+    "eth_btc_ratio": 0.033488687452191294,
+    "market_summary": {
+      "eth_price": 2901.27,
+      "btc_price": 86634.33
+    }
+  },
+  {
+    "timestamp": "2025-11-26T08:00:00",
+    "eth_price": 2933.84,
+    "btc_price": 87106.8,
+    "eth_btc_ratio": 0.03368095257775512,
+    "market_summary": {
+      "eth_price": 2933.84,
+      "btc_price": 87106.8
+    }
+  },
+  {
+    "timestamp": "2025-11-26T09:00:00",
+    "eth_price": 2910,
+    "btc_price": 86886.5,
+    "eth_btc_ratio": 0.03349196940836609,
+    "market_summary": {
+      "eth_price": 2910,
+      "btc_price": 86886.5
+    }
+  },
+  {
+    "timestamp": "2025-11-26T10:00:00",
+    "eth_price": 2926.76,
+    "btc_price": 86959.35,
+    "eth_btc_ratio": 0.03365664531761105,
+    "market_summary": {
+      "eth_price": 2926.76,
+      "btc_price": 86959.35
+    }
+  },
+  {
+    "timestamp": "2025-11-26T11:00:00",
+    "eth_price": 2946.1,
+    "btc_price": 87812.94,
+    "eth_btc_ratio": 0.033549725131626386,
+    "market_summary": {
+      "eth_price": 2946.1,
+      "btc_price": 87812.94
+    }
+  },
+  {
+    "timestamp": "2025-11-26T12:00:00",
+    "eth_price": 3026.99,
+    "btc_price": 89834.26,
+    "eth_btc_ratio": 0.0336952739411445,
+    "market_summary": {
+      "eth_price": 3026.99,
+      "btc_price": 89834.26
+    }
+  },
+  {
+    "timestamp": "2025-11-26T13:00:00",
+    "eth_price": 3034.04,
+    "btc_price": 90142.9,
+    "eth_btc_ratio": 0.033658113950183546,
+    "market_summary": {
+      "eth_price": 3034.04,
+      "btc_price": 90142.9
+    }
+  },
+  {
+    "timestamp": "2025-11-26T14:00:00",
+    "eth_price": 3032.46,
+    "btc_price": 89965.83,
+    "eth_btc_ratio": 0.033706797347392896,
+    "market_summary": {
+      "eth_price": 3032.46,
+      "btc_price": 89965.83
+    }
+  },
+  {
+    "timestamp": "2025-11-26T15:00:00",
+    "eth_price": 3025.32,
+    "btc_price": 89870.25,
+    "eth_btc_ratio": 0.033663197776794884,
+    "market_summary": {
+      "eth_price": 3025.32,
+      "btc_price": 89870.25
+    }
+  },
+  {
+    "timestamp": "2025-11-26T16:00:00",
+    "eth_price": 3022.18,
+    "btc_price": 90194.14,
+    "eth_btc_ratio": 0.0335074983807152,
+    "market_summary": {
+      "eth_price": 3022.18,
+      "btc_price": 90194.14
+    }
+  },
+  {
+    "timestamp": "2025-11-26T17:00:00",
+    "eth_price": 3027.6,
+    "btc_price": 90381.94,
+    "eth_btc_ratio": 0.03349784259997075,
+    "market_summary": {
+      "eth_price": 3027.6,
+      "btc_price": 90381.94
+    }
+  },
+  {
+    "timestamp": "2025-11-26T18:00:00",
+    "eth_price": 3026.9,
+    "btc_price": 90487.28,
+    "eth_btc_ratio": 0.033451110476522224,
+    "market_summary": {
+      "eth_price": 3026.9,
+      "btc_price": 90487.28
+    }
+  },
+  {
+    "timestamp": "2025-11-26T19:00:00",
+    "eth_price": 3035.54,
+    "btc_price": 90476.99,
+    "eth_btc_ratio": 0.033550408783492906,
+    "market_summary": {
+      "eth_price": 3035.54,
+      "btc_price": 90476.99
+    }
+  },
+  {
+    "timestamp": "2025-11-26T20:00:00",
+    "eth_price": 3052.52,
+    "btc_price": 91148.45,
+    "eth_btc_ratio": 0.03348954370589955,
+    "market_summary": {
+      "eth_price": 3052.52,
+      "btc_price": 91148.45
+    }
+  },
+  {
+    "timestamp": "2025-11-26T21:00:00",
+    "eth_price": 3037.58,
+    "btc_price": 91383.45,
+    "eth_btc_ratio": 0.03323993567763091,
+    "market_summary": {
+      "eth_price": 3037.58,
+      "btc_price": 91383.45
+    }
+  },
+  {
+    "timestamp": "2025-11-26T22:00:00",
+    "eth_price": 3033.77,
+    "btc_price": 91090.88,
+    "eth_btc_ratio": 0.03330487091572724,
+    "market_summary": {
+      "eth_price": 3033.77,
+      "btc_price": 91090.88
+    }
+  },
+  {
+    "timestamp": "2025-11-26T23:00:00",
+    "eth_price": 3041.41,
+    "btc_price": 91272.53,
+    "eth_btc_ratio": 0.03332229313682879,
+    "market_summary": {
+      "eth_price": 3041.41,
+      "btc_price": 91272.53
+    }
+  },
+  {
+    "timestamp": "2025-11-27T00:00:00",
+    "eth_price": 3023.38,
+    "btc_price": 90965.54,
+    "eth_btc_ratio": 0.033236542101547466,
+    "market_summary": {
+      "eth_price": 3023.38,
+      "btc_price": 90965.54
+    }
+  },
+  {
+    "timestamp": "2025-11-27T01:00:00",
+    "eth_price": 3027.96,
+    "btc_price": 91235.1,
+    "eth_btc_ratio": 0.03318854256749869,
+    "market_summary": {
+      "eth_price": 3027.96,
+      "btc_price": 91235.1
+    }
+  },
+  {
+    "timestamp": "2025-11-27T02:00:00",
+    "eth_price": 3033.97,
+    "btc_price": 91406.86,
+    "eth_btc_ratio": 0.033191928920870924,
+    "market_summary": {
+      "eth_price": 3033.97,
+      "btc_price": 91406.86
+    }
+  },
+  {
+    "timestamp": "2025-11-27T03:00:00",
+    "eth_price": 3028.31,
+    "btc_price": 91494.42,
+    "eth_btc_ratio": 0.033098302606869356,
+    "market_summary": {
+      "eth_price": 3028.31,
+      "btc_price": 91494.42
+    }
+  },
+  {
+    "timestamp": "2025-11-27T04:00:00",
+    "eth_price": 3027.91,
+    "btc_price": 91563.48,
+    "eth_btc_ratio": 0.03306897029252274,
+    "market_summary": {
+      "eth_price": 3027.91,
+      "btc_price": 91563.48
+    }
+  },
+  {
+    "timestamp": "2025-11-27T05:00:00",
+    "eth_price": 3034.48,
+    "btc_price": 91612.16,
+    "eth_btc_ratio": 0.03312311378751467,
+    "market_summary": {
+      "eth_price": 3034.48,
+      "btc_price": 91612.16
+    }
+  },
+  {
+    "timestamp": "2025-11-27T06:00:00",
+    "eth_price": 3028.65,
+    "btc_price": 91381.57,
+    "eth_btc_ratio": 0.03314289741355943,
+    "market_summary": {
+      "eth_price": 3028.65,
+      "btc_price": 91381.57
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:00:00",
+    "eth_price": 2991.53,
+    "btc_price": 90981.66,
+    "eth_btc_ratio": 0.03288058274601716,
+    "market_summary": {
+      "eth_price": 2991.53,
+      "btc_price": 90981.66
+    }
+  },
+  {
+    "timestamp": "2025-11-27T08:00:00",
+    "eth_price": 2995.51,
+    "btc_price": 90852.7,
+    "eth_btc_ratio": 0.03297106194972742,
+    "market_summary": {
+      "eth_price": 2995.51,
+      "btc_price": 90852.7
+    }
+  },
+  {
+    "timestamp": "2025-11-27T09:00:00",
+    "eth_price": 2996.66,
+    "btc_price": 90786.81,
+    "eth_btc_ratio": 0.033007658271063826,
+    "market_summary": {
+      "eth_price": 2996.66,
+      "btc_price": 90786.81
+    }
+  },
+  {
+    "timestamp": "2025-11-27T10:00:00",
+    "eth_price": 3010.95,
+    "btc_price": 90956.16,
+    "eth_btc_ratio": 0.03310331042999176,
+    "market_summary": {
+      "eth_price": 3010.95,
+      "btc_price": 90956.16
+    }
+  },
+  {
+    "timestamp": "2025-11-27T11:00:00",
+    "eth_price": 3021.31,
+    "btc_price": 91459.09,
+    "eth_btc_ratio": 0.0330345512950107,
+    "market_summary": {
+      "eth_price": 3021.31,
+      "btc_price": 91459.09
+    }
+  },
+  {
+    "timestamp": "2025-11-27T12:00:00",
+    "eth_price": 3020.09,
+    "btc_price": 91474.68,
+    "eth_btc_ratio": 0.033015584203191534,
+    "market_summary": {
+      "eth_price": 3020.09,
+      "btc_price": 91474.68
+    }
+  },
+  {
+    "timestamp": "2025-11-27T13:00:00",
+    "eth_price": 3037.74,
+    "btc_price": 91789.79,
+    "eth_btc_ratio": 0.033094530448321106,
+    "market_summary": {
+      "eth_price": 3037.74,
+      "btc_price": 91789.79
+    }
+  },
+  {
+    "timestamp": "2025-11-27T14:00:00",
+    "eth_price": 3031.98,
+    "btc_price": 91532.11,
+    "eth_btc_ratio": 0.03312476900182897,
+    "market_summary": {
+      "eth_price": 3031.98,
+      "btc_price": 91532.11
+    }
+  },
+  {
+    "timestamp": "2025-11-27T15:00:00",
+    "eth_price": 3039.4,
+    "btc_price": 91442.76,
+    "eth_btc_ratio": 0.03323827933452578,
+    "market_summary": {
+      "eth_price": 3039.4,
+      "btc_price": 91442.76
+    }
+  },
+  {
+    "timestamp": "2025-11-27T16:00:00",
+    "eth_price": 3032.77,
+    "btc_price": 91422.96,
+    "eth_btc_ratio": 0.03317295786528898,
+    "market_summary": {
+      "eth_price": 3032.77,
+      "btc_price": 91422.96
+    }
+  },
+  {
+    "timestamp": "2025-11-27T17:00:00",
+    "eth_price": 3011.23,
+    "btc_price": 91326.56,
+    "eth_btc_ratio": 0.032972116764279746,
+    "market_summary": {
+      "eth_price": 3011.23,
+      "btc_price": 91326.56
+    }
+  },
+  {
+    "timestamp": "2025-11-27T18:00:00",
+    "eth_price": 3015.29,
+    "btc_price": 91327.26,
+    "eth_btc_ratio": 0.03301631955234396,
+    "market_summary": {
+      "eth_price": 3015.29,
+      "btc_price": 91327.26
+    }
+  },
+  {
+    "timestamp": "2025-11-27T19:00:00",
+    "eth_price": 3014.42,
+    "btc_price": 91203.73,
+    "eth_btc_ratio": 0.033051499099872345,
+    "market_summary": {
+      "eth_price": 3014.42,
+      "btc_price": 91203.73
+    }
+  },
+  {
+    "timestamp": "2025-11-27T20:00:00",
+    "eth_price": 2998.35,
+    "btc_price": 90793.61,
+    "eth_btc_ratio": 0.033023799802651306,
+    "market_summary": {
+      "eth_price": 2998.35,
+      "btc_price": 90793.61
+    }
+  },
+  {
+    "timestamp": "2025-11-27T21:00:00",
+    "eth_price": 3012.45,
+    "btc_price": 91075.85,
+    "eth_btc_ratio": 0.03307627653214326,
+    "market_summary": {
+      "eth_price": 3012.45,
+      "btc_price": 91075.85
+    }
+  },
+  {
+    "timestamp": "2025-11-27T22:00:00",
+    "eth_price": 3008.61,
+    "btc_price": 91203.96,
+    "eth_btc_ratio": 0.03298771237564685,
+    "market_summary": {
+      "eth_price": 3008.61,
+      "btc_price": 91203.96
+    }
+  },
+  {
+    "timestamp": "2025-11-27T23:00:00",
+    "eth_price": 3017.52,
+    "btc_price": 91425.33,
+    "eth_btc_ratio": 0.03300529514085429,
+    "market_summary": {
+      "eth_price": 3017.52,
+      "btc_price": 91425.33
+    }
+  },
+  {
+    "timestamp": "2025-11-28T00:00:00",
+    "eth_price": 3024.24,
+    "btc_price": 91615.91,
+    "eth_btc_ratio": 0.0330099870208133,
+    "market_summary": {
+      "eth_price": 3024.24,
+      "btc_price": 91615.91
+    }
+  },
+  {
+    "timestamp": "2025-11-28T01:00:00",
+    "eth_price": 3009.89,
+    "btc_price": 91299.32,
+    "eth_btc_ratio": 0.03296727730283204,
+    "market_summary": {
+      "eth_price": 3009.89,
+      "btc_price": 91299.32
+    }
+  },
+  {
+    "timestamp": "2025-11-28T02:00:00",
+    "eth_price": 3001.76,
+    "btc_price": 90910.12,
+    "eth_btc_ratio": 0.03301898622507594,
+    "market_summary": {
+      "eth_price": 3001.76,
+      "btc_price": 90910.12
+    }
+  },
+  {
+    "timestamp": "2025-11-28T03:00:00",
+    "eth_price": 3064.61,
+    "btc_price": 91690.22,
+    "eth_btc_ratio": 0.033423521069095484,
+    "market_summary": {
+      "eth_price": 3064.61,
+      "btc_price": 91690.22
+    }
+  },
+  {
+    "timestamp": "2025-11-28T04:00:00",
+    "eth_price": 3055.4,
+    "btc_price": 91602.06,
+    "eth_btc_ratio": 0.03335514506988162,
+    "market_summary": {
+      "eth_price": 3055.4,
+      "btc_price": 91602.06
+    }
+  },
+  {
+    "timestamp": "2025-11-28T05:00:00",
+    "eth_price": 3060.95,
+    "btc_price": 91845.71,
+    "eth_btc_ratio": 0.03332708735116751,
+    "market_summary": {
+      "eth_price": 3060.95,
+      "btc_price": 91845.71
+    }
+  },
+  {
+    "timestamp": "2025-11-28T06:00:00",
+    "eth_price": 3034.23,
+    "btc_price": 91436.04,
+    "eth_btc_ratio": 0.03318417989230505,
+    "market_summary": {
+      "eth_price": 3034.23,
+      "btc_price": 91436.04
+    }
+  },
+  {
+    "timestamp": "2025-11-28T07:00:00",
+    "eth_price": 3036.34,
+    "btc_price": 91516.17,
+    "eth_btc_ratio": 0.03317818042429005,
+    "market_summary": {
+      "eth_price": 3036.34,
+      "btc_price": 91516.17
+    }
+  },
+  {
+    "timestamp": "2025-11-28T08:00:00",
+    "eth_price": 3074.14,
+    "btc_price": 92372.38,
+    "eth_btc_ratio": 0.03327986136115579,
+    "market_summary": {
+      "eth_price": 3074.14,
+      "btc_price": 92372.38
+    }
+  },
+  {
+    "timestamp": "2025-11-28T09:00:00",
+    "eth_price": 3067.78,
+    "btc_price": 92259.84,
+    "eth_btc_ratio": 0.03325152092177919,
+    "market_summary": {
+      "eth_price": 3067.78,
+      "btc_price": 92259.84
+    }
+  },
+  {
+    "timestamp": "2025-11-28T10:00:00",
+    "eth_price": 3075.52,
+    "btc_price": 92378.3,
+    "eth_btc_ratio": 0.03329266721730103,
+    "market_summary": {
+      "eth_price": 3075.52,
+      "btc_price": 92378.3
+    }
+  },
+  {
+    "timestamp": "2025-11-28T11:00:00",
+    "eth_price": 3026.24,
+    "btc_price": 90948.75,
+    "eth_btc_ratio": 0.033274124163333745,
+    "market_summary": {
+      "eth_price": 3026.24,
+      "btc_price": 90948.75
+    }
+  },
+  {
+    "timestamp": "2025-11-28T12:00:00",
+    "eth_price": 3034.57,
+    "btc_price": 90684.16,
+    "eth_btc_ratio": 0.033463065655567635,
+    "market_summary": {
+      "eth_price": 3034.57,
+      "btc_price": 90684.16
+    }
+  },
+  {
+    "timestamp": "2025-11-28T13:00:00",
+    "eth_price": 3043.74,
+    "btc_price": 90851.15,
+    "eth_btc_ratio": 0.033502492813794874,
+    "market_summary": {
+      "eth_price": 3043.74,
+      "btc_price": 90851.15
+    }
+  },
+  {
+    "timestamp": "2025-11-28T14:00:00",
+    "eth_price": 3050.71,
+    "btc_price": 91172.63,
+    "eth_btc_ratio": 0.033460809455644745,
+    "market_summary": {
+      "eth_price": 3050.71,
+      "btc_price": 91172.63
+    }
+  },
+  {
+    "timestamp": "2025-11-28T15:00:00",
+    "eth_price": 3057.48,
+    "btc_price": 91229.57,
+    "eth_btc_ratio": 0.03351413363013768,
+    "market_summary": {
+      "eth_price": 3057.48,
+      "btc_price": 91229.57
+    }
+  },
+  {
+    "timestamp": "2025-11-28T16:00:00",
+    "eth_price": 3037.7,
+    "btc_price": 90918.22,
+    "eth_btc_ratio": 0.03341134483275189,
+    "market_summary": {
+      "eth_price": 3037.7,
+      "btc_price": 90918.22
+    }
+  },
+  {
+    "timestamp": "2025-11-28T17:00:00",
+    "eth_price": 3040.52,
+    "btc_price": 91144.79,
+    "eth_btc_ratio": 0.033359229858338585,
+    "market_summary": {
+      "eth_price": 3040.52,
+      "btc_price": 91144.79
+    }
+  },
+  {
+    "timestamp": "2025-11-28T18:00:00",
+    "eth_price": 3032.2,
+    "btc_price": 90917.53,
+    "eth_btc_ratio": 0.0333511040170141,
+    "market_summary": {
+      "eth_price": 3032.2,
+      "btc_price": 90917.53
+    }
+  },
+  {
+    "timestamp": "2025-11-28T19:00:00",
+    "eth_price": 3037.05,
+    "btc_price": 90912.08,
+    "eth_btc_ratio": 0.03340645159587153,
+    "market_summary": {
+      "eth_price": 3037.05,
+      "btc_price": 90912.08
+    }
+  },
+  {
+    "timestamp": "2025-11-28T20:00:00",
+    "eth_price": 3039.47,
+    "btc_price": 90907.66,
+    "eth_btc_ratio": 0.03343469626211916,
+    "market_summary": {
+      "eth_price": 3039.47,
+      "btc_price": 90907.66
+    }
+  },
+  {
+    "timestamp": "2025-11-28T21:00:00",
+    "eth_price": 3031.57,
+    "btc_price": 90820.82,
+    "eth_btc_ratio": 0.033379681002659964,
+    "market_summary": {
+      "eth_price": 3031.57,
+      "btc_price": 90820.82
+    }
+  },
+  {
+    "timestamp": "2025-11-28T22:00:00",
+    "eth_price": 3023.46,
+    "btc_price": 90701.21,
+    "eth_btc_ratio": 0.03333428517657041,
+    "market_summary": {
+      "eth_price": 3023.46,
+      "btc_price": 90701.21
+    }
+  },
+  {
+    "timestamp": "2025-11-28T23:00:00",
+    "eth_price": 3041.65,
+    "btc_price": 90920.72,
+    "eth_btc_ratio": 0.033453870580875296,
+    "market_summary": {
+      "eth_price": 3041.65,
+      "btc_price": 90920.72
+    }
+  },
+  {
+    "timestamp": "2025-11-29T00:00:00",
+    "eth_price": 3033.61,
+    "btc_price": 90773.19,
+    "eth_btc_ratio": 0.03341966939797973,
+    "market_summary": {
+      "eth_price": 3033.61,
+      "btc_price": 90773.19
+    }
+  },
+  {
+    "timestamp": "2025-11-29T01:00:00",
+    "eth_price": 3008.77,
+    "btc_price": 90586.59,
+    "eth_btc_ratio": 0.03321429805449129,
+    "market_summary": {
+      "eth_price": 3008.77,
+      "btc_price": 90586.59
+    }
+  },
+  {
+    "timestamp": "2025-11-29T02:00:00",
+    "eth_price": 3006,
+    "btc_price": 90592.75,
+    "eth_btc_ratio": 0.03318146319655822,
+    "market_summary": {
+      "eth_price": 3006,
+      "btc_price": 90592.75
+    }
+  },
+  {
+    "timestamp": "2025-11-29T03:00:00",
+    "eth_price": 3009.41,
+    "btc_price": 90658.32,
+    "eth_btc_ratio": 0.033195077958647366,
+    "market_summary": {
+      "eth_price": 3009.41,
+      "btc_price": 90658.32
+    }
+  },
+  {
+    "timestamp": "2025-11-29T04:00:00",
+    "eth_price": 3003.15,
+    "btc_price": 90601.22,
+    "eth_btc_ratio": 0.0331469046443304,
+    "market_summary": {
+      "eth_price": 3003.15,
+      "btc_price": 90601.22
+    }
+  },
+  {
+    "timestamp": "2025-11-29T05:00:00",
+    "eth_price": 2998.94,
+    "btc_price": 90590.1,
+    "eth_btc_ratio": 0.03310450038138825,
+    "market_summary": {
+      "eth_price": 2998.94,
+      "btc_price": 90590.1
+    }
+  },
+  {
+    "timestamp": "2025-11-29T06:00:00",
+    "eth_price": 3001.23,
+    "btc_price": 90702.21,
+    "eth_btc_ratio": 0.033088829919359186,
+    "market_summary": {
+      "eth_price": 3001.23,
+      "btc_price": 90702.21
+    }
+  },
+  {
+    "timestamp": "2025-11-29T07:00:00",
+    "eth_price": 2998.51,
+    "btc_price": 90656.84,
+    "eth_btc_ratio": 0.0330753862587754,
+    "market_summary": {
+      "eth_price": 2998.51,
+      "btc_price": 90656.84
+    }
+  },
+  {
+    "timestamp": "2025-11-29T08:00:00",
+    "eth_price": 3000.05,
+    "btc_price": 90823.51,
+    "eth_btc_ratio": 0.03303164566090873,
+    "market_summary": {
+      "eth_price": 3000.05,
+      "btc_price": 90823.51
+    }
+  },
+  {
+    "timestamp": "2025-11-29T09:00:00",
+    "eth_price": 2989.49,
+    "btc_price": 90662.74,
+    "eth_btc_ratio": 0.032973744230540565,
+    "market_summary": {
+      "eth_price": 2989.49,
+      "btc_price": 90662.74
+    }
+  },
+  {
+    "timestamp": "2025-11-29T10:00:00",
+    "eth_price": 3008.54,
+    "btc_price": 91106.96,
+    "eth_btc_ratio": 0.03302206549313027,
+    "market_summary": {
+      "eth_price": 3008.54,
+      "btc_price": 91106.96
+    }
+  },
+  {
+    "timestamp": "2025-11-29T11:00:00",
+    "eth_price": 3004.58,
+    "btc_price": 91037.91,
+    "eth_btc_ratio": 0.03300361354956413,
+    "market_summary": {
+      "eth_price": 3004.58,
+      "btc_price": 91037.91
+    }
+  },
+  {
+    "timestamp": "2025-11-29T12:00:00",
+    "eth_price": 2971.39,
+    "btc_price": 90472.31,
+    "eth_btc_ratio": 0.03284308757010847,
+    "market_summary": {
+      "eth_price": 2971.39,
+      "btc_price": 90472.31
+    }
+  },
+  {
+    "timestamp": "2025-11-29T13:00:00",
+    "eth_price": 2996.2,
+    "btc_price": 90729.49,
+    "eth_btc_ratio": 0.03302344144114554,
+    "market_summary": {
+      "eth_price": 2996.2,
+      "btc_price": 90729.49
+    }
+  },
+  {
+    "timestamp": "2025-11-29T14:00:00",
+    "eth_price": 2989.88,
+    "btc_price": 90675.92,
+    "eth_btc_ratio": 0.0329732524357073,
+    "market_summary": {
+      "eth_price": 2989.88,
+      "btc_price": 90675.92
+    }
+  },
+  {
+    "timestamp": "2025-11-29T15:00:00",
+    "eth_price": 2998.78,
+    "btc_price": 91001.45,
+    "eth_btc_ratio": 0.032953101296737584,
+    "market_summary": {
+      "eth_price": 2998.78,
+      "btc_price": 91001.45
+    }
+  },
+  {
+    "timestamp": "2025-11-29T16:00:00",
+    "eth_price": 2995.42,
+    "btc_price": 91038,
+    "eth_btc_ratio": 0.03290296359761858,
+    "market_summary": {
+      "eth_price": 2995.42,
+      "btc_price": 91038
+    }
+  },
+  {
+    "timestamp": "2025-11-29T17:00:00",
+    "eth_price": 2990.26,
+    "btc_price": 90793.39,
+    "eth_btc_ratio": 0.0329347764192966,
+    "market_summary": {
+      "eth_price": 2990.26,
+      "btc_price": 90793.39
+    }
+  },
+  {
+    "timestamp": "2025-11-29T18:00:00",
+    "eth_price": 2990.56,
+    "btc_price": 90842.76,
+    "eth_btc_ratio": 0.03292017988004768,
+    "market_summary": {
+      "eth_price": 2990.56,
+      "btc_price": 90842.76
+    }
+  },
+  {
+    "timestamp": "2025-11-29T19:00:00",
+    "eth_price": 2998.56,
+    "btc_price": 90917.96,
+    "eth_btc_ratio": 0.032980942379261476,
+    "market_summary": {
+      "eth_price": 2998.56,
+      "btc_price": 90917.96
+    }
+  },
+  {
+    "timestamp": "2025-11-29T20:00:00",
+    "eth_price": 3006.35,
+    "btc_price": 90941.08,
+    "eth_btc_ratio": 0.033058217474435096,
+    "market_summary": {
+      "eth_price": 3006.35,
+      "btc_price": 90941.08
+    }
+  },
+  {
+    "timestamp": "2025-11-29T21:00:00",
+    "eth_price": 2992.18,
+    "btc_price": 90823.76,
+    "eth_btc_ratio": 0.032944903404131254,
+    "market_summary": {
+      "eth_price": 2992.18,
+      "btc_price": 90823.76
+    }
+  },
+  {
+    "timestamp": "2025-11-29T22:00:00",
+    "eth_price": 3002.66,
+    "btc_price": 90944.32,
+    "eth_btc_ratio": 0.03301646545930521,
+    "market_summary": {
+      "eth_price": 3002.66,
+      "btc_price": 90944.32
+    }
+  },
+  {
+    "timestamp": "2025-11-29T23:00:00",
+    "eth_price": 2999.16,
+    "btc_price": 90880.9,
+    "eth_btc_ratio": 0.033000993608117875,
+    "market_summary": {
+      "eth_price": 2999.16,
+      "btc_price": 90880.9
+    }
+  },
+  {
+    "timestamp": "2025-11-30T00:00:00",
+    "eth_price": 2993.39,
+    "btc_price": 90814.45,
+    "eth_btc_ratio": 0.0329616046785506,
+    "market_summary": {
+      "eth_price": 2993.39,
+      "btc_price": 90814.45
+    }
+  },
+  {
+    "timestamp": "2025-11-30T01:00:00",
+    "eth_price": 2998.97,
+    "btc_price": 90919.92,
+    "eth_btc_ratio": 0.03298474085766903,
+    "market_summary": {
+      "eth_price": 2998.97,
+      "btc_price": 90919.92
+    }
+  },
+  {
+    "timestamp": "2025-11-30T02:00:00",
+    "eth_price": 3006.05,
+    "btc_price": 90995.45,
+    "eth_btc_ratio": 0.033035168241928585,
+    "market_summary": {
+      "eth_price": 3006.05,
+      "btc_price": 90995.45
+    }
+  },
+  {
+    "timestamp": "2025-11-30T03:00:00",
+    "eth_price": 3007.7,
+    "btc_price": 91208.06,
+    "eth_btc_ratio": 0.032976252318051714,
+    "market_summary": {
+      "eth_price": 3007.7,
+      "btc_price": 91208.06
+    }
+  },
+  {
+    "timestamp": "2025-11-30T04:00:00",
+    "eth_price": 3010.56,
+    "btc_price": 91417.75,
+    "eth_btc_ratio": 0.03293189779884104,
+    "market_summary": {
+      "eth_price": 3010.56,
+      "btc_price": 91417.75
+    }
+  },
+  {
+    "timestamp": "2025-11-30T05:00:00",
+    "eth_price": 3010.14,
+    "btc_price": 91251.12,
+    "eth_btc_ratio": 0.032987430729617344,
+    "market_summary": {
+      "eth_price": 3010.14,
+      "btc_price": 91251.12
+    }
+  },
+  {
+    "timestamp": "2025-11-30T06:00:00",
+    "eth_price": 3003.87,
+    "btc_price": 91072.64,
+    "eth_btc_ratio": 0.03298323184657873,
+    "market_summary": {
+      "eth_price": 3003.87,
+      "btc_price": 91072.64
+    }
+  },
+  {
+    "timestamp": "2025-11-30T07:00:00",
+    "eth_price": 3026.88,
+    "btc_price": 91484.44,
+    "eth_btc_ratio": 0.03308628221367481,
+    "market_summary": {
+      "eth_price": 3026.88,
+      "btc_price": 91484.44
+    }
+  },
+  {
+    "timestamp": "2025-11-30T08:00:00",
+    "eth_price": 3049.36,
+    "btc_price": 91774.73,
+    "eth_btc_ratio": 0.03322657555080794,
+    "market_summary": {
+      "eth_price": 3049.36,
+      "btc_price": 91774.73
+    }
+  },
+  {
+    "timestamp": "2025-11-30T09:00:00",
+    "eth_price": 3038.32,
+    "btc_price": 91504.34,
+    "eth_btc_ratio": 0.033204108133013145,
+    "market_summary": {
+      "eth_price": 3038.32,
+      "btc_price": 91504.34
+    }
+  },
+  {
+    "timestamp": "2025-11-30T10:00:00",
+    "eth_price": 3029.4,
+    "btc_price": 91456.9,
+    "eth_btc_ratio": 0.03312379929781132,
+    "market_summary": {
+      "eth_price": 3029.4,
+      "btc_price": 91456.9
+    }
+  },
+  {
+    "timestamp": "2025-11-30T11:00:00",
+    "eth_price": 3044.76,
+    "btc_price": 91838.49,
+    "eth_btc_ratio": 0.03315341966097221,
+    "market_summary": {
+      "eth_price": 3044.76,
+      "btc_price": 91838.49
+    }
+  },
+  {
+    "timestamp": "2025-11-30T12:00:00",
+    "eth_price": 3041.71,
+    "btc_price": 91503.01,
+    "eth_btc_ratio": 0.03324163871767716,
+    "market_summary": {
+      "eth_price": 3041.71,
+      "btc_price": 91503.01
+    }
+  },
+  {
+    "timestamp": "2025-11-30T13:00:00",
+    "eth_price": 3037.27,
+    "btc_price": 91472.86,
+    "eth_btc_ratio": 0.03320405637256778,
+    "market_summary": {
+      "eth_price": 3037.27,
+      "btc_price": 91472.86
+    }
+  },
+  {
+    "timestamp": "2025-11-30T14:00:00",
+    "eth_price": 3035.19,
+    "btc_price": 91478.07,
+    "eth_btc_ratio": 0.03317942759395776,
+    "market_summary": {
+      "eth_price": 3035.19,
+      "btc_price": 91478.07
+    }
+  },
+  {
+    "timestamp": "2025-11-30T15:00:00",
+    "eth_price": 3029.54,
+    "btc_price": 91329.81,
+    "eth_btc_ratio": 0.033171425627623666,
+    "market_summary": {
+      "eth_price": 3029.54,
+      "btc_price": 91329.81
+    }
+  },
+  {
+    "timestamp": "2025-11-30T16:00:00",
+    "eth_price": 3022.82,
+    "btc_price": 91187.22,
+    "eth_btc_ratio": 0.03314960144634303,
+    "market_summary": {
+      "eth_price": 3022.82,
+      "btc_price": 91187.22
+    }
+  },
+  {
+    "timestamp": "2025-11-30T17:00:00",
+    "eth_price": 3033.82,
+    "btc_price": 91239.86,
+    "eth_btc_ratio": 0.03325103743035117,
+    "market_summary": {
+      "eth_price": 3033.82,
+      "btc_price": 91239.86
+    }
+  },
+  {
+    "timestamp": "2025-11-30T18:00:00",
+    "eth_price": 2992.33,
+    "btc_price": 90381.34,
+    "eth_btc_ratio": 0.03310782955862349,
+    "market_summary": {
+      "eth_price": 2992.33,
+      "btc_price": 90381.34
+    }
+  },
+  {
+    "timestamp": "2025-11-30T19:00:00",
+    "eth_price": 2837.37,
+    "btc_price": 87023.97,
+    "eth_btc_ratio": 0.03260446518355804,
+    "market_summary": {
+      "eth_price": 2837.37,
+      "btc_price": 87023.97
+    }
+  },
+  {
+    "timestamp": "2025-11-30T20:00:00",
+    "eth_price": 2851.9,
+    "btc_price": 87191.45,
+    "eth_btc_ratio": 0.03270848231105229,
+    "market_summary": {
+      "eth_price": 2851.9,
+      "btc_price": 87191.45
+    }
+  },
+  {
+    "timestamp": "2025-11-30T21:00:00",
+    "eth_price": 2838.85,
+    "btc_price": 86740.48,
+    "eth_btc_ratio": 0.032728087278281144,
+    "market_summary": {
+      "eth_price": 2838.85,
+      "btc_price": 86740.48
+    }
+  },
+  {
+    "timestamp": "2025-11-30T22:00:00",
+    "eth_price": 2826.05,
+    "btc_price": 86364.57,
+    "eth_btc_ratio": 0.03272233046491171,
+    "market_summary": {
+      "eth_price": 2826.05,
+      "btc_price": 86364.57
+    }
+  },
+  {
+    "timestamp": "2025-11-30T23:00:00",
+    "eth_price": 2822.28,
+    "btc_price": 85809.89,
+    "eth_btc_ratio": 0.03288991513682164,
+    "market_summary": {
+      "eth_price": 2822.28,
+      "btc_price": 85809.89
+    }
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00",
+    "eth_price": 2828.27,
+    "btc_price": 86014.33,
+    "eth_btc_ratio": 0.03288138150933687,
+    "market_summary": {
+      "eth_price": 2828.27,
+      "btc_price": 86014.33
+    }
+  },
+  {
+    "timestamp": "2025-12-01T01:00:00",
+    "eth_price": 2825.08,
+    "btc_price": 86253.52,
+    "eth_btc_ratio": 0.03275321401375851,
+    "market_summary": {
+      "eth_price": 2825.08,
+      "btc_price": 86253.52
+    }
+  },
+  {
+    "timestamp": "2025-12-01T02:00:00",
+    "eth_price": 2840.61,
+    "btc_price": 86551.06,
+    "eth_btc_ratio": 0.03282004865105061,
+    "market_summary": {
+      "eth_price": 2840.61,
+      "btc_price": 86551.06
+    }
+  },
+  {
+    "timestamp": "2025-12-01T03:00:00",
+    "eth_price": 2840.97,
+    "btc_price": 86878.57,
+    "eth_btc_ratio": 0.032700469172086966,
+    "market_summary": {
+      "eth_price": 2840.97,
+      "btc_price": 86878.57
+    }
+  },
+  {
+    "timestamp": "2025-12-01T04:00:00",
+    "eth_price": 2839.5,
+    "btc_price": 86721.34,
+    "eth_btc_ratio": 0.03274280586531528,
+    "market_summary": {
+      "eth_price": 2839.5,
+      "btc_price": 86721.34
+    }
+  },
+  {
+    "timestamp": "2025-12-01T05:00:00",
+    "eth_price": 2843.9,
+    "btc_price": 86653.41,
+    "eth_btc_ratio": 0.032819250852332296,
+    "market_summary": {
+      "eth_price": 2843.9,
+      "btc_price": 86653.41
+    }
+  },
+  {
+    "timestamp": "2025-12-01T06:00:00",
+    "eth_price": 2838.28,
+    "btc_price": 86144.08,
+    "eth_btc_ratio": 0.032948056326099255,
+    "market_summary": {
+      "eth_price": 2838.28,
+      "btc_price": 86144.08
+    }
+  },
+  {
+    "timestamp": "2025-12-01T07:00:00",
+    "eth_price": 2821.12,
+    "btc_price": 85424.24,
+    "eth_btc_ratio": 0.03302481824830984,
+    "market_summary": {
+      "eth_price": 2821.12,
+      "btc_price": 85424.24
+    }
+  },
+  {
+    "timestamp": "2025-12-01T08:00:00",
+    "eth_price": 2813.27,
+    "btc_price": 85984.27,
+    "eth_btc_ratio": 0.032718426288901446,
+    "market_summary": {
+      "eth_price": 2813.27,
+      "btc_price": 85984.27
+    }
+  },
+  {
+    "timestamp": "2025-12-01T09:00:00",
+    "eth_price": 2817.96,
+    "btc_price": 86063.2,
+    "eth_btc_ratio": 0.03274291450933733,
+    "market_summary": {
+      "eth_price": 2817.96,
+      "btc_price": 86063.2
+    }
+  },
+  {
+    "timestamp": "2025-12-01T10:00:00",
+    "eth_price": 2745.61,
+    "btc_price": 84681.19,
+    "eth_btc_ratio": 0.03242290289024044,
+    "market_summary": {
+      "eth_price": 2745.61,
+      "btc_price": 84681.19
+    }
+  },
+  {
+    "timestamp": "2025-12-01T11:00:00",
+    "eth_price": 2730.07,
+    "btc_price": 84556.41,
+    "eth_btc_ratio": 0.032286966771649835,
+    "market_summary": {
+      "eth_price": 2730.07,
+      "btc_price": 84556.41
+    }
+  },
+  {
+    "timestamp": "2025-12-01T12:00:00",
+    "eth_price": 2739.77,
+    "btc_price": 84960.03,
+    "eth_btc_ratio": 0.03224775226656582,
+    "market_summary": {
+      "eth_price": 2739.77,
+      "btc_price": 84960.03
+    }
+  },
+  {
+    "timestamp": "2025-12-01T13:00:00",
+    "eth_price": 2749.92,
+    "btc_price": 85209.3,
+    "eth_btc_ratio": 0.032272533631892295,
+    "market_summary": {
+      "eth_price": 2749.92,
+      "btc_price": 85209.3
+    }
+  },
+  {
+    "timestamp": "2025-12-01T14:00:00",
+    "eth_price": 2740.76,
+    "btc_price": 85029.81,
+    "eth_btc_ratio": 0.032232931015605,
+    "market_summary": {
+      "eth_price": 2740.76,
+      "btc_price": 85029.81
+    }
+  },
+  {
+    "timestamp": "2025-12-01T15:00:00",
+    "eth_price": 2757.99,
+    "btc_price": 85526.85,
+    "eth_btc_ratio": 0.032247066272170666,
+    "market_summary": {
+      "eth_price": 2757.99,
+      "btc_price": 85526.85
+    }
+  },
+  {
+    "timestamp": "2025-12-01T16:00:00",
+    "eth_price": 2792,
+    "btc_price": 86455.71,
+    "eth_btc_ratio": 0.03229399191794272,
+    "market_summary": {
+      "eth_price": 2792,
+      "btc_price": 86455.71
+    }
+  },
+  {
+    "timestamp": "2025-12-01T17:00:00",
+    "eth_price": 2798.19,
+    "btc_price": 86611.91,
+    "eth_btc_ratio": 0.032307219642194705,
+    "market_summary": {
+      "eth_price": 2798.19,
+      "btc_price": 86611.91
+    }
+  },
+  {
+    "timestamp": "2025-12-01T18:00:00",
+    "eth_price": 2799.09,
+    "btc_price": 86302.37,
+    "eth_btc_ratio": 0.032433524131492565,
+    "market_summary": {
+      "eth_price": 2799.09,
+      "btc_price": 86302.37
+    }
+  },
+  {
+    "timestamp": "2025-12-01T19:00:00",
+    "eth_price": 2795.72,
+    "btc_price": 86526.91,
+    "eth_btc_ratio": 0.03231041071500184,
+    "market_summary": {
+      "eth_price": 2795.72,
+      "btc_price": 86526.91
+    }
+  },
+  {
+    "timestamp": "2025-12-01T20:00:00",
+    "eth_price": 2795.51,
+    "btc_price": 86465.61,
+    "eth_btc_ratio": 0.03233088854632495,
+    "market_summary": {
+      "eth_price": 2795.51,
+      "btc_price": 86465.61
+    }
+  },
+  {
+    "timestamp": "2025-12-01T21:00:00",
+    "eth_price": 2801.12,
+    "btc_price": 86557.08,
+    "eth_btc_ratio": 0.03236153530132948,
+    "market_summary": {
+      "eth_price": 2801.12,
+      "btc_price": 86557.08
+    }
+  },
+  {
+    "timestamp": "2025-12-01T22:00:00",
+    "eth_price": 2804.77,
+    "btc_price": 86986.47,
+    "eth_btc_ratio": 0.03224375009124982,
+    "market_summary": {
+      "eth_price": 2804.77,
+      "btc_price": 86986.47
+    }
+  },
+  {
+    "timestamp": "2025-12-01T23:00:00",
+    "eth_price": 2805.26,
+    "btc_price": 86988.31,
+    "eth_btc_ratio": 0.03224870100361762,
+    "market_summary": {
+      "eth_price": 2805.26,
+      "btc_price": 86988.31
+    }
+  },
+  {
+    "timestamp": "2025-12-02T00:00:00",
+    "eth_price": 2803.64,
+    "btc_price": 87027.71,
+    "eth_btc_ratio": 0.03221548630890092,
+    "market_summary": {
+      "eth_price": 2803.64,
+      "btc_price": 87027.71
+    }
+  },
+  {
+    "timestamp": "2025-12-02T01:00:00",
+    "eth_price": 2813.32,
+    "btc_price": 87105.82,
+    "eth_btc_ratio": 0.03229772706347291,
+    "market_summary": {
+      "eth_price": 2813.32,
+      "btc_price": 87105.82
+    }
+  },
+  {
+    "timestamp": "2025-12-02T02:00:00",
+    "eth_price": 2806.2,
+    "btc_price": 87029.96,
+    "eth_btc_ratio": 0.03224406859430936,
+    "market_summary": {
+      "eth_price": 2806.2,
+      "btc_price": 87029.96
+    }
+  },
+  {
+    "timestamp": "2025-12-02T03:00:00",
+    "eth_price": 2798.68,
+    "btc_price": 86484.79,
+    "eth_btc_ratio": 0.03236037226892729,
+    "market_summary": {
+      "eth_price": 2798.68,
+      "btc_price": 86484.79
+    }
+  },
+  {
+    "timestamp": "2025-12-02T04:00:00",
+    "eth_price": 2798.45,
+    "btc_price": 86776.12,
+    "eth_btc_ratio": 0.03224907958548965,
+    "market_summary": {
+      "eth_price": 2798.45,
+      "btc_price": 86776.12
+    }
+  },
+  {
+    "timestamp": "2025-12-02T05:00:00",
+    "eth_price": 2823.76,
+    "btc_price": 87292.18,
+    "eth_btc_ratio": 0.03234837301577301,
+    "market_summary": {
+      "eth_price": 2823.76,
+      "btc_price": 87292.18
+    }
+  },
+  {
+    "timestamp": "2025-12-02T06:00:00",
+    "eth_price": 2826.26,
+    "btc_price": 87381.79,
+    "eth_btc_ratio": 0.03234380984871105,
+    "market_summary": {
+      "eth_price": 2826.26,
+      "btc_price": 87381.79
+    }
+  },
+  {
+    "timestamp": "2025-12-02T07:00:00",
+    "eth_price": 2828.24,
+    "btc_price": 87284.55,
+    "eth_btc_ratio": 0.0324025271368186,
+    "market_summary": {
+      "eth_price": 2828.24,
+      "btc_price": 87284.55
+    }
+  },
+  {
+    "timestamp": "2025-12-02T08:00:00",
+    "eth_price": 2845.11,
+    "btc_price": 87740.11,
+    "eth_btc_ratio": 0.03242656066877509,
+    "market_summary": {
+      "eth_price": 2845.11,
+      "btc_price": 87740.11
+    }
+  },
+  {
+    "timestamp": "2025-12-02T09:00:00",
+    "eth_price": 2895.68,
+    "btc_price": 89280,
+    "eth_btc_ratio": 0.0324336917562724,
+    "market_summary": {
+      "eth_price": 2895.68,
+      "btc_price": 89280
+    }
+  },
+  {
+    "timestamp": "2025-12-02T10:00:00",
+    "eth_price": 3007.26,
+    "btc_price": 90868.76,
+    "eth_btc_ratio": 0.033094542062640675,
+    "market_summary": {
+      "eth_price": 3007.26,
+      "btc_price": 90868.76
+    }
+  },
+  {
+    "timestamp": "2025-12-02T11:00:00",
+    "eth_price": 2996.36,
+    "btc_price": 90775.08,
+    "eth_btc_ratio": 0.03300861866494637,
+    "market_summary": {
+      "eth_price": 2996.36,
+      "btc_price": 90775.08
+    }
+  },
+  {
+    "timestamp": "2025-12-02T12:00:00",
+    "eth_price": 3016.87,
+    "btc_price": 91485.78,
+    "eth_btc_ratio": 0.03297638168467274,
+    "market_summary": {
+      "eth_price": 3016.87,
+      "btc_price": 91485.78
+    }
+  },
+  {
+    "timestamp": "2025-12-02T13:00:00",
+    "eth_price": 3014.51,
+    "btc_price": 91977.13,
+    "eth_btc_ratio": 0.0327745603716924,
+    "market_summary": {
+      "eth_price": 3014.51,
+      "btc_price": 91977.13
+    }
+  },
+  {
+    "timestamp": "2025-12-02T14:00:00",
+    "eth_price": 3016.78,
+    "btc_price": 91928.5,
+    "eth_btc_ratio": 0.03281659115508249,
+    "market_summary": {
+      "eth_price": 3016.78,
+      "btc_price": 91928.5
+    }
+  },
+  {
+    "timestamp": "2025-12-02T15:00:00",
+    "eth_price": 2980.28,
+    "btc_price": 91072.77,
+    "eth_btc_ratio": 0.03272416112961097,
+    "market_summary": {
+      "eth_price": 2980.28,
+      "btc_price": 91072.77
+    }
+  },
+  {
+    "timestamp": "2025-12-02T16:00:00",
+    "eth_price": 2996.63,
+    "btc_price": 91612.92,
+    "eth_btc_ratio": 0.03270968767287409,
+    "market_summary": {
+      "eth_price": 2996.63,
+      "btc_price": 91612.92
+    }
+  },
+  {
+    "timestamp": "2025-12-02T17:00:00",
+    "eth_price": 3018.49,
+    "btc_price": 92008.92,
+    "eth_btc_ratio": 0.032806493109581114,
+    "market_summary": {
+      "eth_price": 3018.49,
+      "btc_price": 92008.92
+    }
+  },
+  {
+    "timestamp": "2025-12-02T18:00:00",
+    "eth_price": 2997.13,
+    "btc_price": 91315.07,
+    "eth_btc_ratio": 0.03282185514395378,
+    "market_summary": {
+      "eth_price": 2997.13,
+      "btc_price": 91315.07
+    }
+  },
+  {
+    "timestamp": "2025-12-02T19:00:00",
+    "eth_price": 3004.27,
+    "btc_price": 91686.6,
+    "eth_btc_ratio": 0.032766729271234835,
+    "market_summary": {
+      "eth_price": 3004.27,
+      "btc_price": 91686.6
+    }
+  },
+  {
+    "timestamp": "2025-12-02T20:00:00",
+    "eth_price": 3016.47,
+    "btc_price": 92267.77,
+    "eth_btc_ratio": 0.032692564261605106,
+    "market_summary": {
+      "eth_price": 3016.47,
+      "btc_price": 92267.77
+    }
+  },
+  {
+    "timestamp": "2025-12-02T21:00:00",
+    "eth_price": 3031.73,
+    "btc_price": 92837.64,
+    "eth_btc_ratio": 0.03265625881915999,
+    "market_summary": {
+      "eth_price": 3031.73,
+      "btc_price": 92837.64
+    }
+  },
+  {
+    "timestamp": "2025-12-02T22:00:00",
+    "eth_price": 3031.63,
+    "btc_price": 92656.67,
+    "eth_btc_ratio": 0.03271896130089717,
+    "market_summary": {
+      "eth_price": 3031.63,
+      "btc_price": 92656.67
+    }
+  },
+  {
+    "timestamp": "2025-12-02T23:00:00",
+    "eth_price": 3057.56,
+    "btc_price": 93375.73,
+    "eth_btc_ratio": 0.03274469714989109,
+    "market_summary": {
+      "eth_price": 3057.56,
+      "btc_price": 93375.73
+    }
+  },
+  {
+    "timestamp": "2025-12-03T00:00:00",
+    "eth_price": 3059.83,
+    "btc_price": 93662.72,
+    "eth_btc_ratio": 0.03266860069833547,
+    "market_summary": {
+      "eth_price": 3059.83,
+      "btc_price": 93662.72
+    }
+  },
+  {
+    "timestamp": "2025-12-03T01:00:00",
+    "eth_price": 3067.79,
+    "btc_price": 93464.41,
+    "eth_btc_ratio": 0.03282308206942086,
+    "market_summary": {
+      "eth_price": 3067.79,
+      "btc_price": 93464.41
+    }
+  },
+  {
+    "timestamp": "2025-12-03T02:00:00",
+    "eth_price": 3058.61,
+    "btc_price": 93033.48,
+    "eth_btc_ratio": 0.03287644405003446,
+    "market_summary": {
+      "eth_price": 3058.61,
+      "btc_price": 93033.48
+    }
+  },
+  {
+    "timestamp": "2025-12-03T03:00:00",
+    "eth_price": 3051.84,
+    "btc_price": 92798.01,
+    "eth_btc_ratio": 0.03288691212236125,
+    "market_summary": {
+      "eth_price": 3051.84,
+      "btc_price": 92798.01
+    }
+  },
+  {
+    "timestamp": "2025-12-03T04:00:00",
+    "eth_price": 3061.67,
+    "btc_price": 93211.54,
+    "eth_btc_ratio": 0.032846469439299045,
+    "market_summary": {
+      "eth_price": 3061.67,
+      "btc_price": 93211.54
+    }
+  },
+  {
+    "timestamp": "2025-12-03T05:00:00",
+    "eth_price": 3056.37,
+    "btc_price": 92969.95,
+    "eth_btc_ratio": 0.03287481600237496,
+    "market_summary": {
+      "eth_price": 3056.37,
+      "btc_price": 92969.95
+    }
+  },
+  {
+    "timestamp": "2025-12-03T06:00:00",
+    "eth_price": 3073.92,
+    "btc_price": 93031.46,
+    "eth_btc_ratio": 0.03304172588498557,
+    "market_summary": {
+      "eth_price": 3073.92,
+      "btc_price": 93031.46
+    }
+  },
+  {
+    "timestamp": "2025-12-03T07:00:00",
+    "eth_price": 3082.26,
+    "btc_price": 92960.25,
+    "eth_btc_ratio": 0.03315675248291609,
+    "market_summary": {
+      "eth_price": 3082.26,
+      "btc_price": 92960.25
+    }
+  },
+  {
+    "timestamp": "2025-12-03T08:00:00",
+    "eth_price": 3091.02,
+    "btc_price": 93164.44,
+    "eth_btc_ratio": 0.033178109587735406,
+    "market_summary": {
+      "eth_price": 3091.02,
+      "btc_price": 93164.44
+    }
+  },
+  {
+    "timestamp": "2025-12-03T09:00:00",
+    "eth_price": 3077.02,
+    "btc_price": 92382.74,
+    "eth_btc_ratio": 0.03330730394010829,
+    "market_summary": {
+      "eth_price": 3077.02,
+      "btc_price": 92382.74
+    }
+  },
+  {
+    "timestamp": "2025-12-03T10:00:00",
+    "eth_price": 3087.11,
+    "btc_price": 92397.44,
+    "eth_btc_ratio": 0.033411207063745486,
+    "market_summary": {
+      "eth_price": 3087.11,
+      "btc_price": 92397.44
+    }
+  },
+  {
+    "timestamp": "2025-12-03T11:00:00",
+    "eth_price": 3089.14,
+    "btc_price": 92264.89,
+    "eth_btc_ratio": 0.03348120829060762,
+    "market_summary": {
+      "eth_price": 3089.14,
+      "btc_price": 92264.89
+    }
+  },
+  {
+    "timestamp": "2025-12-03T12:00:00",
+    "eth_price": 3129.24,
+    "btc_price": 92989,
+    "eth_btc_ratio": 0.03365172224671735,
+    "market_summary": {
+      "eth_price": 3129.24,
+      "btc_price": 92989
+    }
+  },
+  {
+    "timestamp": "2025-12-03T13:00:00",
+    "eth_price": 3116.32,
+    "btc_price": 92634.37,
+    "eth_btc_ratio": 0.033641077280495355,
+    "market_summary": {
+      "eth_price": 3116.32,
+      "btc_price": 92634.37
+    }
+  },
+  {
+    "timestamp": "2025-12-03T14:00:00",
+    "eth_price": 3129.29,
+    "btc_price": 93046.71,
+    "eth_btc_ratio": 0.033631387934081707,
+    "market_summary": {
+      "eth_price": 3129.29,
+      "btc_price": 93046.71
+    }
+  },
+  {
+    "timestamp": "2025-12-03T15:00:00",
+    "eth_price": 3138.75,
+    "btc_price": 92987.66,
+    "eth_btc_ratio": 0.0337544788200929,
+    "market_summary": {
+      "eth_price": 3138.75,
+      "btc_price": 92987.66
+    }
+  },
+  {
+    "timestamp": "2025-12-03T16:00:00",
+    "eth_price": 3165.39,
+    "btc_price": 93733.44,
+    "eth_btc_ratio": 0.03377012515490736,
+    "market_summary": {
+      "eth_price": 3165.39,
+      "btc_price": 93733.44
+    }
+  },
+  {
+    "timestamp": "2025-12-03T17:00:00",
+    "eth_price": 3189.67,
+    "btc_price": 93810.9,
+    "eth_btc_ratio": 0.034001059578364565,
+    "market_summary": {
+      "eth_price": 3189.67,
+      "btc_price": 93810.9
+    }
+  },
+  {
+    "timestamp": "2025-12-03T18:00:00",
+    "eth_price": 3189.79,
+    "btc_price": 93464.62,
+    "eth_btc_ratio": 0.03412831507794072,
+    "market_summary": {
+      "eth_price": 3189.79,
+      "btc_price": 93464.62
+    }
+  },
+  {
+    "timestamp": "2025-12-03T19:00:00",
+    "eth_price": 3198.91,
+    "btc_price": 93081.02,
+    "eth_btc_ratio": 0.03436694183196531,
+    "market_summary": {
+      "eth_price": 3198.91,
+      "btc_price": 93081.02
+    }
+  },
+  {
+    "timestamp": "2025-12-03T20:00:00",
+    "eth_price": 3203.74,
+    "btc_price": 93218.72,
+    "eth_btc_ratio": 0.034367989605521294,
+    "market_summary": {
+      "eth_price": 3203.74,
+      "btc_price": 93218.72
+    }
+  },
+  {
+    "timestamp": "2025-12-03T21:00:00",
+    "eth_price": 3222.92,
+    "btc_price": 93956.54,
+    "eth_btc_ratio": 0.0343022422920214,
+    "market_summary": {
+      "eth_price": 3222.92,
+      "btc_price": 93956.54
+    }
+  },
+  {
+    "timestamp": "2025-12-03T22:00:00",
+    "eth_price": 3210.77,
+    "btc_price": 93556.73,
+    "eth_btc_ratio": 0.03431896347809506,
+    "market_summary": {
+      "eth_price": 3210.77,
+      "btc_price": 93556.73
+    }
+  },
+  {
+    "timestamp": "2025-12-03T23:00:00",
+    "eth_price": 3192.57,
+    "btc_price": 93372.29,
+    "eth_btc_ratio": 0.03419183571485716,
+    "market_summary": {
+      "eth_price": 3192.57,
+      "btc_price": 93372.29
+    }
+  },
+  {
+    "timestamp": "2025-12-04T00:00:00",
+    "eth_price": 3185.77,
+    "btc_price": 92993.51,
+    "eth_btc_ratio": 0.034257982089287736,
+    "market_summary": {
+      "eth_price": 3185.77,
+      "btc_price": 92993.51
+    }
+  },
+  {
+    "timestamp": "2025-12-04T01:00:00",
+    "eth_price": 3205.87,
+    "btc_price": 93166.93,
+    "eth_btc_ratio": 0.03440995640835219,
+    "market_summary": {
+      "eth_price": 3205.87,
+      "btc_price": 93166.93
+    }
+  },
+  {
+    "timestamp": "2025-12-04T02:00:00",
+    "eth_price": 3191.11,
+    "btc_price": 93418.04,
+    "eth_btc_ratio": 0.034159462133866225,
+    "market_summary": {
+      "eth_price": 3191.11,
+      "btc_price": 93418.04
+    }
+  },
+  {
+    "timestamp": "2025-12-04T03:00:00",
+    "eth_price": 3184.45,
+    "btc_price": 93274.38,
+    "eth_btc_ratio": 0.03414067185437201,
+    "market_summary": {
+      "eth_price": 3184.45,
+      "btc_price": 93274.38
+    }
+  },
+  {
+    "timestamp": "2025-12-04T04:00:00",
+    "eth_price": 3200.79,
+    "btc_price": 93474.37,
+    "eth_btc_ratio": 0.03424243458393996,
+    "market_summary": {
+      "eth_price": 3200.79,
+      "btc_price": 93474.37
+    }
+  },
+  {
+    "timestamp": "2025-12-04T05:00:00",
+    "eth_price": 3188.85,
+    "btc_price": 93280.33,
+    "eth_btc_ratio": 0.03418566379428546,
+    "market_summary": {
+      "eth_price": 3188.85,
+      "btc_price": 93280.33
+    }
+  },
+  {
+    "timestamp": "2025-12-04T06:00:00",
+    "eth_price": 3187.13,
+    "btc_price": 92955.99,
+    "eth_btc_ratio": 0.0342864402821163,
+    "market_summary": {
+      "eth_price": 3187.13,
+      "btc_price": 92955.99
+    }
+  },
+  {
+    "timestamp": "2025-12-04T07:00:00",
+    "eth_price": 3176.91,
+    "btc_price": 93006.6,
+    "eth_btc_ratio": 0.034157898471721355,
+    "market_summary": {
+      "eth_price": 3176.91,
+      "btc_price": 93006.6
+    }
+  },
+  {
+    "timestamp": "2025-12-04T08:00:00",
+    "eth_price": 3171.65,
+    "btc_price": 92541.71,
+    "eth_btc_ratio": 0.03427265392005399,
+    "market_summary": {
+      "eth_price": 3171.65,
+      "btc_price": 92541.71
+    }
+  },
+  {
+    "timestamp": "2025-12-04T09:00:00",
+    "eth_price": 3145.31,
+    "btc_price": 91913.96,
+    "eth_btc_ratio": 0.034220155458430906,
+    "market_summary": {
+      "eth_price": 3145.31,
+      "btc_price": 91913.96
+    }
+  },
+  {
+    "timestamp": "2025-12-04T10:00:00",
+    "eth_price": 3209.55,
+    "btc_price": 93012.47,
+    "eth_btc_ratio": 0.034506663461361685,
+    "market_summary": {
+      "eth_price": 3209.55,
+      "btc_price": 93012.47
+    }
+  },
+  {
+    "timestamp": "2025-12-04T11:00:00",
+    "eth_price": 3170.14,
+    "btc_price": 92463.46,
+    "eth_btc_ratio": 0.03428532741474308,
+    "market_summary": {
+      "eth_price": 3170.14,
+      "btc_price": 92463.46
+    }
+  },
+  {
+    "timestamp": "2025-12-04T12:00:00",
+    "eth_price": 3161.89,
+    "btc_price": 92459.38,
+    "eth_btc_ratio": 0.03419761196754726,
+    "market_summary": {
+      "eth_price": 3161.89,
+      "btc_price": 92459.38
+    }
+  },
+  {
+    "timestamp": "2025-12-04T13:00:00",
+    "eth_price": 3142.23,
+    "btc_price": 92166.58,
+    "eth_btc_ratio": 0.034092943450869065,
+    "market_summary": {
+      "eth_price": 3142.23,
+      "btc_price": 92166.58
+    }
+  },
+  {
+    "timestamp": "2025-12-04T14:00:00",
+    "eth_price": 3093.58,
+    "btc_price": 91313.13,
+    "eth_btc_ratio": 0.03387880800931914,
+    "market_summary": {
+      "eth_price": 3093.58,
+      "btc_price": 91313.13
+    }
+  }
+]

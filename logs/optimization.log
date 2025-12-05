@@ -1,0 +1,112 @@
+🧠 Starting Backtest Optimization Loop...
+⚡ Press Ctrl+C to stop
+
+═══════════════════════════════════════════════════════
+🔬 Optimization Cycle #1 - 10:39:49
+═══════════════════════════════════════════════════════
+
+1️⃣  Running backtest validation...
+
+> final-mariner@0.1.0 backtest
+> python3 scripts/backtester.py
+
+⏳ Backtester: Validating strategies against historical models...
+   ✅ aerodrome-slipstream-Base-WETH-USDC: Sharpe: 111.70 | Theta: 0.00734 | Vega: -0.2
+   ✅ uniswap-v3-Base-WETH-USDC: Sharpe: 104.83 | Theta: 0.0025 | Vega: -0.2
+   ✅ uniswap-v3-Polygon-WETH-USDT: Sharpe: 90.67 | Theta: 0.00251 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDT: Sharpe: 107.19 | Theta: 0.00204 | Vega: -0.2
+   ✅ uniswap-v3-Base-WETH-USDC: Sharpe: 92.73 | Theta: 0.00184 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Base-WETH-USDC: Sharpe: 91.14 | Theta: 0.00195 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WETH-USDT: Sharpe: 79.55 | Theta: 0.00161 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDC: Sharpe: 87.12 | Theta: 0.00164 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Base-WETH-USDC: Sharpe: 110.88 | Theta: 0.00159 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDC: Sharpe: 92.45 | Theta: 0.00132 | Vega: -0.2
+   ✅ cetus-clmm-Sui-USDC-ETH: Sharpe: 122.24 | Theta: 0.00207 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WETH-USDT: Sharpe: 93.80 | Theta: 0.00136 | Vega: -0.2
+   ✅ fluid-dex-Ethereum-USDC-ETH: Sharpe: 105.45 | Theta: 0.00122 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WBTC-USDT: Sharpe: 75.19 | Theta: 0.00115 | Vega: -0.2
+   ✅ fluid-dex-Arbitrum-USDC-ETH: Sharpe: 78.14 | Theta: 0.00116 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Ethereum-WETH-USDT: Sharpe: 85.96 | Theta: 0.00117 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-USDC-WETH: Sharpe: 87.16 | Theta: 0.00085 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Arbitrum-WETH-USDC: Sharpe: 86.03 | Theta: 0.00099 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WBTC-USDT: Sharpe: 72.40 | Theta: 0.0008 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-USDC-WETH: Sharpe: 117.74 | Theta: 0.00087 | Vega: -0.2
+🧠 Team Learning: Recorded 20 outcomes to Learning DB.
+
+✅ Backtest Complete. 20 strategies approved for Testnet.
+   ✅ Backtest complete
+
+2️⃣  Running parallel genetic algorithm training...
+🚀 Parallel Training: 24 cores, using up to 16 workers
+🧬 Starting Parallel Training with 12 workers...
+   Population size: 24 (12 parallel workers)
+   Spawned 2 variants.
+
+📊 Results:
+   Variant 0: ❌ Failed (Exit Code 1)
+   Variant 1: ❌ Failed (Exit Code 1)
+💾 Saved 0 entries to learning_db.json
+
+⚠️ No valid results.
+   ✅ Training complete
+
+✅ Cycle #1 complete
+📊 Strategies optimized and validated
+⏸️  Waiting 1 hour before next optimization...
+
+═══════════════════════════════════════════════════════
+🔬 Optimization Cycle #2 - 11:39:52
+═══════════════════════════════════════════════════════
+
+1️⃣  Running backtest validation...
+
+> final-mariner@0.1.0 backtest
+> python3 python/backtester.py
+
+⏳ Backtester: Validating strategies against historical models...
+   ✅ aerodrome-slipstream-Base-WETH-USDC: Sharpe: 90.08 | Theta: 0.00734 | Vega: -0.2
+   ✅ uniswap-v3-Base-WETH-USDC: Sharpe: 80.80 | Theta: 0.0025 | Vega: -0.2
+   ✅ uniswap-v3-Polygon-WETH-USDT: Sharpe: 79.80 | Theta: 0.00251 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDT: Sharpe: 78.69 | Theta: 0.00204 | Vega: -0.2
+   ✅ uniswap-v3-Base-WETH-USDC: Sharpe: 75.72 | Theta: 0.00184 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Base-WETH-USDC: Sharpe: 83.13 | Theta: 0.00195 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WETH-USDT: Sharpe: 104.44 | Theta: 0.00161 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDC: Sharpe: 81.27 | Theta: 0.00164 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Base-WETH-USDC: Sharpe: 109.28 | Theta: 0.00159 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WETH-USDC: Sharpe: 73.16 | Theta: 0.00132 | Vega: -0.2
+   ✅ cetus-clmm-Sui-USDC-ETH: Sharpe: 99.28 | Theta: 0.00207 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WETH-USDT: Sharpe: 78.53 | Theta: 0.00136 | Vega: -0.2
+   ✅ fluid-dex-Ethereum-USDC-ETH: Sharpe: 95.29 | Theta: 0.00122 | Vega: -0.2
+   ✅ uniswap-v3-Arbitrum-WBTC-USDT: Sharpe: 88.94 | Theta: 0.00115 | Vega: -0.2
+   ✅ fluid-dex-Arbitrum-USDC-ETH: Sharpe: 75.17 | Theta: 0.00116 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Ethereum-WETH-USDT: Sharpe: 90.03 | Theta: 0.00117 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-USDC-WETH: Sharpe: 99.07 | Theta: 0.00085 | Vega: -0.2
+   ✅ pancakeswap-amm-v3-Arbitrum-WETH-USDC: Sharpe: 89.26 | Theta: 0.00099 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-WBTC-USDT: Sharpe: 76.99 | Theta: 0.0008 | Vega: -0.2
+   ✅ uniswap-v3-Ethereum-USDC-WETH: Sharpe: 110.95 | Theta: 0.00087 | Vega: -0.2
+🧠 Team Learning: Recorded 20 outcomes to Learning DB.
+
+✅ Backtest Complete. 20 strategies approved for Testnet.
+   ✅ Backtest complete
+
+2️⃣  Running parallel genetic algorithm training...
+node:internal/modules/cjs/loader:1137
+  throw err;
+  ^
+
+Error: Cannot find module '/home/a/Downloads/antigravity/scripts/train_parallel.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1134:15)
+    at Module._load (node:internal/modules/cjs/loader:975:27)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)
+    at node:internal/main/run_main_module:28:49 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v18.19.1
+   ⚠️  Training had issues
+
+✅ Cycle #2 complete
+📊 Strategies optimized and validated
+⏸️  Waiting 1 hour before next optimization...
+
